@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="402,55" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <displayList>
+    <loader id="n16_sqwi" name="n16" xy="0,0" size="704,96" scale="0.57,0.57" url="ui://6rc7w3nosqwi14bg9xm" align="center" vAlign="middle" fill="scaleFree">
+      <gearIcon controller="button" pages="0" values="ui://6rc7w3nosqwi14bg9xm" default="ui://6rc7w3nosqwi14bg9xn"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </loader>
+    <text id="n17_sqwi" name="title" xy="50,6" size="137,39" fontSize="28" color="#eae1c8" vAlign="middle" autoSize="shrink" singleLine="true" text="开始游戏"/>
+  </displayList>
+  <Button/>
+</component>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1920,1080">
+  <controller name="choiceSelection" pages="0,first,1,second,2,third" selected="0"/>
+  <displayList>
+    <loader id="n0_opdg" name="portrait" xy="293,20" size="452,566" touchable="false" url="ui://6rc7w3nolc4f1uw4wmb" align="center" vAlign="middle" fill="scale"/>
+    <image id="n1_opdg" name="dialoguePanel" src="lc4f1uw4wmf" fileName="Pictures/2_openingDialogWin/panels/dialogue-panel-empty.png" xy="30,615" touchable="false"/>
+    <image id="n2_opdg" name="choicesPanel" src="lc4f1uw4wmg" fileName="Pictures/2_openingDialogWin/panels/choices-panel-empty.png" xy="1231,615" touchable="false"/>
+    <image id="n3_opdg" name="choicesHeadingMarker" src="lc4f1uw4wmi" fileName="Pictures/2_openingDialogWin/panels/choices-heading-marker.png" xy="1260,650" touchable="false"/>
+    <image id="n4_opdg" name="choicesHeadingRule" src="lc4f1uw4wmh" fileName="Pictures/2_openingDialogWin/panels/choices-heading-rule.png" xy="1465,662" touchable="false"/>
+    <text id="n5_opdg" name="txtChoicesHeading" xy="1307,644" size="155,54" text="你的回应" touchable="false" fontSize="36" color="#f1d7a4" singleLine="true" bold="true" vAlign="middle" autoSize="shrink"/>
+    <list id="n6_opdg" name="lstDialogue" xy="86,654" size="1124,339" selectionMode="none" overflow="scroll" scrollBar="visible" scrollBarRes="ui://6rc7w3noopdlg005," defaultItem="ui://6rc7w3noopdlg002" autoItemSize="false">
+      <item url="ui://6rc7w3noopdlg003" title="……你终于醒了。"/>
+      <item title="别急着问我是谁。你只要记住，我会陪你走到最后。&#10;至于这座神庙……先告诉我，你还记得自己的名字吗？"/>
+    </list>
+    <image id="n7_opdg" name="historyTopFade" src="lc4f1uw4wme" fileName="Pictures/2_openingDialogWin/panels/history-top-fade.png" xy="86,655" touchable="false"/>
+    <list id="n8_opdg" name="lstChoices" xy="1263,703" size="611,276" selectionMode="single" selectionController="choiceSelection" overflow="scroll" scrollBar="visible" scrollBarRes="ui://6rc7w3noopdlg006," defaultItem="ui://6rc7w3noopdlg004" autoItemSize="false" lineGap="-1">
+      <item title="你是谁？"/>
+      <item title="这里是什么地方？"/>
+      <item title="我什么都不记得了。"/>
+    </list>
+  </displayList>
+</component>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <component size="1753,984">
   <displayList>
-    <image id="n29_ymjr" name="n29" src="vsy2tnovjh" fileName="Pictures/common/bgBox.png" xy="0,0" size="1753,984" pkg="msb8m4n5"/>
-    <list id="n30_ymjr" name="lstCard" xy="513,107" size="1149,716" layout="flow_hz" overflow="scroll" defaultItem="ui://6rc7w3nopcqv3" autoClearItems="true">
+    <image id="n29_ymjr" name="n29" src="vsy2tnovjh" fileName="bgBox.png" xy="0,0" size="1753,984"/>
+    <list id="n30_ymjr" name="lstCard" xy="513,106" size="1149,716" layout="flow_hz" overflow="scroll" defaultItem="ui://6rc7w3nohke214bg9wv" autoClearItems="true">
       <item/>
       <item/>
       <item/>
@@ -24,10 +24,10 @@
       <item/>
       <item/>
     </list>
-    <component id="n31_ymjr" name="btnClose" src="vsy2tnovj2" fileName="Components/btnClose.xml" xy="1650,27" pkg="msb8m4n5">
+    <component id="n31_ymjr" name="btnClose" src="vsy2tnovj2" fileName="BtnClose/BtnClose.xml" xy="1650,27">
       <Button title="关闭" titleFontSize="32"/>
     </component>
-    <list id="n32_jwcx" name="lstVirtualName" xy="135,113" size="332,713" overflow="scroll" lineGap="14" defaultItem="ui://msb8m4n5fdnltnovh6" autoItemSize="false" align="center">
+    <list id="n32_jwcx" name="lstVirtualName" xy="135,113" size="332,713" overflow="scroll" lineGap="14" defaultItem="ui://6rc7w3nofdnltnovh6" autoItemSize="false" align="center">
       <item/>
       <item/>
       <item/>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="102,91" extention="Button">
+  <controller name="interactive" pages="0,,1," selected="1"/>
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <controller name="type" pages="0,active,1,passive,2,curse" selected="0"/>
+  <displayList>
+    <image id="n67_g7zu" name="n67" src="g7zu1uw4wmv" fileName="Pictures/1_debuff/active-border-white.png" xy="-2,1" size="106,87">
+      <gearDisplay controller="interactive" pages="1"/>
+      <gearDisplay2 controller="type" pages="0" condition="0"/>
+    </image>
+    <loader id="n63_w7of" name="n63" xy="2,0" size="98,88" url="ui://6rc7w3nog7zu1uw4wn0" align="center" vAlign="middle" fill="scale">
+      <gearIcon controller="type" pages="0,1,2" values="ui://6rc7w3nog7zu1uw4wn0|ui://6rc7w3nog7zu1uw4wmw|ui://6rc7w3nog7zu1uw4wn1"/>
+    </loader>
+    <loader id="n64_w7of" name="icon" xy="51,35" pivot="0.5,0.5" anchor="true" size="50,50" url="ui://6rc7w3nohke214bg9un" fill="scale"/>
+    <text id="n65_w7of" name="title" xy="9,57" size="82,24" fontSize="16" color="#ffffff" align="center" vAlign="middle" autoSize="none" autoClearText="true" text="疾风魔狼"/>
+  </displayList>
+  <Button/>
+</component>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1920,1080">
+  <controller name="result" pages="0,defeat,1,victory,2,ended" selected="2"/>
+  <controller name="showUnlocks" pages="0,shown,1,hidden" selected="0"/>
+  <controller name="allUnlocked" pages="0,inProgress,1,complete" selected="0"/>
+  <displayList>
+    <image id="n0_vfxp" name="mainPanel" src="vfxp14bga1f" fileName="Pictures/2_resultWin/frames/main-panel.png" xy="264,172" size="1393,877">
+      <gearXY controller="showUnlocks" pages="0,1" values="264,172|384,332"/>
+      <gearSize controller="showUnlocks" pages="0,1" values="1393,877,1,1|1153,420,1,1"/>
+    </image>
+    <image id="n1_vfxp" name="defeatBrush" src="vfxp14bga0x" fileName="Pictures/2_resultWin/art/result-brush-defeat.png" xy="640,1" size="640,136">
+      <gearDisplay controller="result" pages="0"/>
+      <gearXY controller="showUnlocks" pages="0,1" values="640,1|640,118"/>
+    </image>
+    <image id="n2_vfxp" name="resultDivider" src="vfxp14bga14" fileName="Pictures/2_resultWin/frames/result-divider.png" xy="528,126" size="865,26">
+      <gearXY controller="showUnlocks" pages="0,1" values="528,126|528,244"/>
+    </image>
+    <text id="n3_vfxp" name="txtResult" xy="480,0" size="960,136" fontSize="94" color="#e8d7c1" align="center" vAlign="middle" autoSize="shrink" bold="true" strokeColor="#321911" strokeSize="2" singleLine="true" text="冒险结束">
+      <gearXY controller="showUnlocks" pages="0,1" values="480,0|480,118"/>
+      <gearColor controller="result" pages="0,1,2" values="#f0d8b4,#321911|#f7d787,#321911|#e8d7c1,#321911"/>
+      <gearText controller="result" pages="0,1,2" values="战败|通关|冒险结束"/>
+    </text>
+    <text id="n4_vfxp" name="txtScenario" xy="620,158" size="680,46" fontSize="35" color="#efdfbb" align="center" vAlign="middle" autoSize="shrink" bold="true" singleLine="true" text="陨落 · 山腰">
+      <gearXY controller="showUnlocks" pages="0,1" values="620,158|620,267"/>
+    </text>
+    <text id="n5_vfxp" name="txtProgress" xy="620,207" size="680,40" fontSize="26" color="#cab999" align="center" vAlign="middle" autoSize="shrink" singleLine="true" text="已完成 8 个节点">
+      <gearXY controller="showUnlocks" pages="0,1" values="620,207|620,308"/>
+    </text>
+    <text id="n6_vfxp" name="txtXpLabel" xy="506,270" size="430,84" fontSize="53" color="#efdfbb" align="right" vAlign="middle" autoSize="shrink" singleLine="true" text="本局获得">
+      <gearXY controller="showUnlocks" pages="0,1" values="506,270|506,369"/>
+    </text>
+    <text id="n7_vfxp" name="txtXpGain" xy="949,260" size="168,104" fontSize="86" color="#f6c45e" align="center" vAlign="middle" autoSize="shrink" bold="true" singleLine="true" text="+16">
+      <gearXY controller="showUnlocks" pages="0,1" values="949,260|949,359"/>
+    </text>
+    <text id="n8_vfxp" name="txtXpUnit" xy="1135,270" size="140,84" fontSize="51" color="#efdfbb" vAlign="middle" autoSize="shrink" singleLine="true" text="XP">
+      <gearXY controller="showUnlocks" pages="0,1" values="1135,270|1135,369"/>
+    </text>
+    <component id="n9_vfxp" name="barUnlockXp" src="rslw14bga03" fileName="Windows/RunResultWin/RunResultXp.xml" xy="370,351">
+      <gearDisplay controller="allUnlocked" pages="0"/>
+      <gearXY controller="showUnlocks" pages="0,1" values="370,351|453,483"/>
+      <gearSize controller="showUnlocks" pages="0,1" values="1180,70,1,1|1180,70,0.86,1"/>
+      <ProgressBar value="30" max="50"/>
+    </component>
+    <text id="n10_vfxp" name="txtXpTotal" xy="400,430" size="470,42" fontSize="27" color="#efdfbb" vAlign="middle" autoSize="shrink" singleLine="true" text="累计 30 / 50 XP">
+      <gearDisplay controller="allUnlocked" pages="0"/>
+      <gearXY controller="showUnlocks" pages="0,1" values="400,430|400,566"/>
+    </text>
+    <text id="n11_vfxp" name="txtNextUnlock" xy="940,430" size="600,42" fontSize="25" color="#cfbd9e" align="right" vAlign="middle" autoSize="shrink" singleLine="true" text="距离下一批解锁还差 20 XP">
+      <gearDisplay controller="allUnlocked" pages="0"/>
+      <gearXY controller="showUnlocks" pages="0,1" values="940,430|940,566"/>
+    </text>
+    <image id="n12_vfxp" name="iconAllUnlocked" src="vfxp14bga19" fileName="Pictures/2_resultWin/unlocks/all-unlocked-mark.png" xy="661,365" size="68,74">
+      <gearDisplay controller="allUnlocked" pages="1"/>
+      <gearXY controller="showUnlocks" pages="0,1" values="661,365|675,515"/>
+    </image>
+    <text id="n13_vfxp" name="txtAllUnlocked" xy="746,365" size="540,74" fontSize="39" color="#f6d18b" vAlign="middle" autoSize="shrink" singleLine="true" text="全部内容已解锁">
+      <gearDisplay controller="allUnlocked" pages="1"/>
+      <gearXY controller="showUnlocks" pages="0,1" values="746,365|757,515"/>
+    </text>
+    <image id="n14_vfxp" name="unlockPanel" src="vfxp14bga15" fileName="Pictures/2_resultWin/unlocks/list-panel.png" xy="319,486" size="1283,438">
+      <gearDisplay controller="showUnlocks" pages="0"/>
+    </image>
+    <image id="n15_vfxp" name="unlockTitleOrnament" src="vfxp14bga13" fileName="Pictures/2_resultWin/unlocks/title-ornament.png" xy="487,505" size="950,31">
+      <gearDisplay controller="showUnlocks" pages="0"/>
+    </image>
+    <text id="n16_vfxp" name="txtUnlockHeading" xy="500,495" size="920,48" fontSize="32" color="#f3d298" align="center" vAlign="middle" autoSize="shrink" bold="true" singleLine="true" text="本局解锁">
+      <gearDisplay controller="showUnlocks" pages="0"/>
+    </text>
+    <list id="n17_vfxp" name="lstUnlocks" xy="353,541" size="1234,305" selectionMode="none" overflow="scroll" scrollBar="auto" scrollBarRes="ui://6rc7w3norslw14bga07," defaultItem="ui://6rc7w3norslw14bga05" autoItemSize="false">
+      <gearDisplay controller="showUnlocks" pages="0"/>
+      <item url="ui://6rc7w3norslw14bga04" title="拼点"/>
+      <item title="破势"/>
+      <item title="孤注一掷"/>
+      <item title="山道守卫"/>
+      <item title="残破赌桌"/>
+    </list>
+    <image id="n18_vfxp" name="noticeDividerLeft" src="vfxp14bga0t" fileName="Pictures/2_resultWin/unlocks/notice-divider.png" xy="567,878" size="210,10">
+      <gearDisplay controller="showUnlocks" pages="0"/>
+    </image>
+    <image id="n19_vfxp" name="noticeDividerRight" src="vfxp14bga0t" fileName="Pictures/2_resultWin/unlocks/notice-divider.png" xy="1143,878" size="210,10">
+      <gearDisplay controller="showUnlocks" pages="0"/>
+    </image>
+    <text id="n20_vfxp" name="txtUnlockNotice" xy="782,862" size="356,42" fontSize="22" color="#c9b28b" align="center" vAlign="middle" autoSize="shrink" singleLine="true" text="新内容将在下一局出现">
+      <gearDisplay controller="showUnlocks" pages="0"/>
+    </text>
+    <component id="n21_vfxp" name="btnConfirm" src="rslw14bga06" fileName="Windows/RunResultWin/RunResultConfirm.xml" xy="736,944"/>
+  </displayList>
+</component>

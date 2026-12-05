@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="100,20" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <controller name="selected" pages="0,,1," selected="0"/>
+  <displayList>
+    <text id="n3_sqwi" name="title" xy="1,1" size="98,19" fontSize="12" color="#eae1c8" align="center" vAlign="middle" autoSize="none" text="简体中文">
+      <relation target="" sidePair="width-width,height-height"/>
+    </text>
+    <graph id="n4_sqwi" name="n4" xy="1,18" size="99,2" type="rect" lineSize="0" fillColor="#ffeae1c8">
+      <gearDisplay controller="selected" pages="1"/>
+      <relation target="" sidePair="width-width,bottom-bottom"/>
+    </graph>
+  </displayList>
+  <Button/>
+</component>

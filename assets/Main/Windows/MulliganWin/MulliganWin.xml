@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1920,1080" opaque="false">
+  <controller name="hide" pages="0,,1," selected="0"/>
+  <displayList>
+    <component id="n0_jlk1" name="cont" src="gtmv14bg9xb" fileName="Windows/MulliganWin/MulliganCont.xml" xy="0,-1" size="1920,1080">
+      <gearDisplay controller="hide" pages="0"/>
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+    <component id="n3_109um" name="n0" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" xy="-82,458" controller="color,2">
+      <gearDisplay controller="hide" pages="1"/>
+      <Button title="    显示" titleFontSize="30" controller="hide" page="0"/>
+    </component>
+  </displayList>
+</component>

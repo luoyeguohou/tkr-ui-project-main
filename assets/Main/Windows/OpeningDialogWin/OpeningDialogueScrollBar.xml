@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="24,339" extention="ScrollBar">
+  <displayList>
+    <image id="n0_opdg" name="bar" src="lc4f1uw4wmn" fileName="Pictures/2_openingDialogWin/controls/dialogue-scroll-track.png" xy="0,0" touchable="false" size="24,339">
+      <relation target="" sidePair="height-height"/>
+    </image>
+    <image id="n1_opdg" name="grip" src="lc4f1uw4wmo" fileName="Pictures/2_openingDialogWin/controls/dialogue-scroll-thumb.png" xy="7,0" size="11,91"/>
+  </displayList>
+  <ScrollBar fixedGripSize="true"/>
+</component>

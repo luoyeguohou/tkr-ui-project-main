@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<component size="1920,1080">
+<component size="1920,1080" designImage="ui://6rc7w3noyzg714bg9y4" designImageAlpha="39" designImageLayer="1">
   <displayList>
-    <loader id="n10_lh0x" name="portrait" xy="997,190" size="820,820" url="ui://6rc7w3nofdnltnovh2" align="center" vAlign="middle" fill="scale" clearOnPublish="true"/>
-    <list id="n5_82hn" name="lstCharacter" xy="158,587" size="755,302" layout="row" overflow="scroll" scroll="horizontal" colGap="16" defaultItem="ui://6rc7w3no82hnl" autoItemSize="false" autoClearItems="true">
+    <image id="n16_yzg7" name="n16" src="yzg714bg9xv" fileName="Pictures/2_chooseCharacterWin/workshop.png" xy="-7,-4" size="1928,1085"/>
+    <image id="n17_yzg7" name="n17" src="yzg714bg9y0" fileName="Pictures/2_chooseCharacterWin/panel.png" xy="976,98" size="867,862"/>
+    <loader id="n10_lh0x" name="portrait" xy="141,136" size="820,820" url="ui://6rc7w3nofdnltnovh2" align="center" vAlign="middle" fill="scale" clearOnPublish="true"/>
+    <list id="n5_82hn" name="lstCharacter" xy="1044,465" size="755,302" layout="row" overflow="scroll" scroll="horizontal" colGap="16" defaultItem="ui://6rc7w3no82hnl" autoItemSize="false" autoClearItems="true">
       <item/>
       <item/>
       <item/>
@@ -10,15 +12,16 @@
       <item/>
       <item/>
     </list>
-    <component id="n6_82hn" name="btnBack" src="vsy2tnovj2" fileName="BtnClose/BtnClose.xml" pkg="msb8m4n5" xy="1840,25">
+    <component id="n6_82hn" name="btnBack" src="vsy2tnovj2" fileName="BtnClose/BtnClose.xml" xy="1840,25">
       <Button title="返回" titleFontSize="32"/>
     </component>
-    <component id="n7_82hn" name="btnConfirm" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" pkg="msb8m4n5" xy="530,950" pivot="0.5,0.5" anchor="true" size="238,78" controller="color,2">
-      <Button title="确定"/>
+    <component id="n7_82hn" name="btnConfirm" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" xy="1415,871" pivot="0.5,0.5" anchor="true" size="369,107" controller="color,2">
+      <Button title="确定" titleFontSize="47"/>
     </component>
-    <image id="n14_vsy2" name="n14" src="vsy2tnovjh" fileName="bgBox.png" pkg="msb8m4n5" xy="125,200" size="650,348"/>
-    <text id="n8_82hn" name="txtName" xy="165,230" size="540,80" fontSize="60" color="#ffffff" autoSize="none" strokeColor="#151922" singleLine="true" autoClearText="true" text="角色名字"/>
-    <text id="n12_lh0x" name="txtCont" xy="165,338" size="540,170" fontSize="28" color="#efdfbb" autoSize="shrink" strokeColor="#151922" autoClearText="true" text="角色名字&#xA;角色名字"/>
-    <text id="n13_xrqa" name="n1" xy="384,57" size="1094,82" fontSize="48" color="#ffffff" align="center" autoSize="none" strokeColor="#151922" singleLine="true" text="请选择你的角色"/>
+    <text id="n8_82hn" name="txtName" xy="1068,147" size="611,90" fontSize="60" color="#f1e4cb" vAlign="middle" autoSize="none" strokeColor="#151922" singleLine="true" autoClearText="true" text="角色名字"/>
+    <text id="n12_lh0x" name="txtCont" xy="1068,285" size="720,144" fontSize="33" color="#cfc1a2" autoSize="shrink" strokeColor="#151922" autoClearText="true" text="角色名字&#xA;角色名字"/>
+    <text id="n13_xrqa" name="n1" xy="102,18" size="407,82" fontSize="48" color="#ffffff" align="center" autoSize="none" strokeColor="#151922" singleLine="true" text="请选择你的角色"/>
+    <image id="n18_yzg7" name="n18" src="yzg714bg9y1" fileName="Pictures/2_chooseCharacterWin/panel-divider.png" xy="1087,247"/>
+    <image id="n19_yzg7" name="n19" src="yzg714bg9y2" fileName="Pictures/2_chooseCharacterWin/title-ornament.png" xy="33,20"/>
   </displayList>
 </component>

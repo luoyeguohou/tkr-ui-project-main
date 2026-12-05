@@ -2,17 +2,17 @@
 <component size="1920,1080">
   <controller name="gameMode" homePageType="specific" homePage="0" pages="0,single,1,multiplayer" selected="1"/>
   <displayList>
-    <image id="n0_jn1h" name="n0" src="vsy2tnovjh" fileName="Pictures/common/bgBox.png" xy="555,150" size="790,780" pkg="msb8m4n5"/>
+    <image id="n0_jn1h" name="n0" src="vsy2tnovjh" fileName="Pictures/common/bgBox.png" xy="555,150" size="790,780"/>
     <list id="n4_jn1h" name="lstReward" xy="693,248" size="700,617" scale="0.7,0.7" overflow="scroll" lineGap="19" defaultItem="ui://6rc7w3nojn1h10" autoItemSize="false" align="center" autoClearItems="true">
       <item/>
       <item/>
       <item/>
     </list>
-    <component id="n5_mjv1" name="btnDone" src="fdnltnovh6" fileName="Components/btnCommon1.xml" xy="579,749" pkg="msb8m4n5">
+    <component id="n5_mjv1" name="btnDone" src="fdnltnovh6" fileName="Components/btnCommon1.xml" xy="579,749">
       <gearDisplay controller="gameMode" pages="1"/>
       <Button title="完成并等待队友"/>
     </component>
-    <component id="n6_mjv1" name="btnAdjustLoadout" src="fdnltnovh6" fileName="Components/btnCommon1.xml" xy="574,820" pkg="msb8m4n5">
+    <component id="n6_mjv1" name="btnAdjustLoadout" src="fdnltnovh6" fileName="Components/btnCommon1.xml" xy="574,820">
       <gearDisplay controller="gameMode" pages="1"/>
       <Button title="打开原构筑调整界面"/>
     </component>

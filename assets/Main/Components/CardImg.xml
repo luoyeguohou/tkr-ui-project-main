@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<component size="210,132" overflow="hidden">
+<component size="210,132" mask="n19_mask">
   <displayList>
-    <loader id="n18_109um" name="img" xy="0,0" size="210,132" url="ui://6rc7w3no109umtnovkb" align="center" fill="scaleMatchHeight" clearOnPublish="true"/>
+    <loader id="n18_109um" name="img" xy="0,0" size="210,132" align="center" fill="scaleMatchHeight" clearOnPublish="true">
+      <relation target="" sidePair="width-width,height-height"/>
+    </loader>
+    <graph id="n19_mask" name="mask" xy="0,0" size="210,132" type="rect" lineSize="0" corner="8">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
   </displayList>
 </component>

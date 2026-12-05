@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="318,425">
+  <controller name="mobileMode" pages="0,,1," selected="1"/>
+  <controller name="equiping" pages="0,,1," selected="0"/>
+  <displayList>
+    <image id="n50_mt6u" name="n50" src="mt6u14bg9z9" fileName="Pictures/2_PlayerInfoWin/panels/skill-description-panel-left-blank.png" xy="0,0" size="318,425"/>
+    <component id="n56_mt6u" name="btnOpe" src="mt6u14bg9zc" fileName="Pictures/2_PlayerInfoWin/controls/Button.xml" xy="49,346">
+      <gearDisplay controller="mobileMode" pages="1"/>
+      <gearText controller="equiping" pages="1" values="卸下" default="装备"/>
+      <Button title="装备"/>
+    </component>
+    <text id="n5_incg" name="txtCont" xy="31,83" size="271,253" fontSize="34" color="#efdfbb" autoSize="shrink" strokeColor="#151922" autoClearText="true" text="技能描述技能描述技能描述技能描述技能描述技能描述技能描述技能描述技能描述技能描述技能描述技能描述技能描述技能描述技能描述技能描述技能描述">
+      <gearSize controller="mobileMode" pages="0" values="271,323,1,1" default="271,253,1,1"/>
+    </text>
+    <text id="n51_mt6u" name="txtTitle" xy="28,14" size="271,53" fontSize="34" color="#efdfbb" vAlign="middle" autoSize="shrink" strokeColor="#151922" autoClearText="true" text="技能名字"/>
+  </displayList>
+</component>

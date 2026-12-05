@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="20,302" extention="ScrollBar">
+  <displayList>
+    <image id="n0_vfxp" name="bar" xy="0,0" size="20,302" src="vfxp14bga0u" fileName="Pictures/2_resultWin/controls/scroll-track.png" touchable="false">
+      <relation target="" sidePair="height-height"/>
+    </image>
+    <image id="n1_vfxp" name="grip" xy="3,5" size="14,123" src="vfxp14bga0v" fileName="Pictures/2_resultWin/controls/scroll-thumb.png"/>
+  </displayList>
+  <ScrollBar/>
+</component>

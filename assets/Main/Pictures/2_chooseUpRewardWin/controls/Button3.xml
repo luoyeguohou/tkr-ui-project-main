@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="373,91" extention="Button" designImage="ui://6rc7w3no81t314bg9zz" designImageOffsetX="-92" designImageOffsetY="-853" designImageAlpha="91">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <displayList>
+    <image id="n0_81t3" name="n0" src="81t314bg9zt" fileName="Pictures/2_chooseUpRewardWin/controls/refresh-blank.png" xy="0,0" size="372,90"/>
+    <text id="n1_81t3" name="title" xy="34,4" size="305,80" fontSize="22" color="#eee8c7" align="center" vAlign="middle" vars="true" autoSize="none" text="刷新&#xA;{need=1}/{have=2} 神力">
+      <relation target="" sidePair="width-width,height-height"/>
+    </text>
+  </displayList>
+  <Button/>
+</component>

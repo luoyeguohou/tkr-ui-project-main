@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <component size="1920,1080">
   <displayList>
-    <image id="n0_gbqg" name="n0" src="vsy2tnovjh" fileName="bgBox.png" pkg="msb8m4n5" xy="192,97" size="1594,861"/>
-    <image id="n9_gu8z" name="n9" src="vsy2tnovjh" fileName="bgBox.png" pkg="msb8m4n5" xy="235,155" size="589,420"/>
-    <image id="n10_gu8z" name="n10" src="vsy2tnovjh" fileName="bgBox.png" pkg="msb8m4n5" xy="1152,156" size="580,417"/>
+    <image id="n0_gbqg" name="n0" src="vsy2tnovjh" fileName="bgBox.png" xy="192,97" size="1594,861"/>
+    <image id="n9_gu8z" name="n9" src="vsy2tnovjh" fileName="bgBox.png" xy="235,155" size="589,420"/>
+    <image id="n10_gu8z" name="n10" src="vsy2tnovjh" fileName="bgBox.png" xy="1152,156" size="580,417"/>
     <text id="n4_gbqg" name="txtBefore" xy="249,168" size="558,390" fontSize="51" color="#efdfbb" autoSize="shrink" strokeColor="#151922" autoClearText="true" text="11"/>
     <text id="n5_gbqg" name="txtAfter" xy="1166,165" size="548,391" fontSize="51" color="#efdfbb" autoSize="shrink" strokeColor="#151922" autoClearText="true" text=""/>
     <list id="n6_gbqg" name="lstSkill" xy="366,595" size="501,100" scale="2.5,2.5" layout="flow_hz" overflow="scroll" lineGap="4" colGap="4" defaultItem="ui://6rc7w3nofdnltnovh5" autoItemSize="true" autoClearItems="true">
@@ -14,10 +14,10 @@
       <item/>
       <item/>
     </list>
-    <component id="n7_gbqg" name="btnConfirm" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" pkg="msb8m4n5" xy="881,844">
+    <component id="n7_gbqg" name="btnConfirm" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" xy="881,844">
       <Button title="确定"/>
     </component>
-    <component id="n8_gbqg" name="btnClose" src="vsy2tnovj2" fileName="BtnClose/BtnClose.xml" pkg="msb8m4n5" xy="1708,106">
+    <component id="n8_gbqg" name="btnClose" src="vsy2tnovj2" fileName="BtnClose/BtnClose.xml" xy="1708,106">
       <Button title="关闭" titleFontSize="29"/>
     </component>
     <image id="n11_petg" name="n11" src="lvf7tnovid" fileName="Pictures/New/arrow.png" xy="840,491" size="280,280" rotation="-90"/>

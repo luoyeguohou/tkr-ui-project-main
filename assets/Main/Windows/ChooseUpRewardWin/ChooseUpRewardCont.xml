@@ -1,18 +1,37 @@
 <?xml version="1.0" encoding="utf-8"?>
-<component size="1753,984">
+<component size="1920,960" designImage="ui://6rc7w3no81t314bg9zz" designImageAlpha="9" designImageLayer="1">
   <displayList>
-    <image id="n38_vsy2" name="n38" src="vsy2tnovjh" fileName="bgBox.png" pkg="msb8m4n5" xy="0,0" size="1753,984"/>
-    <component id="n31_ymjr" name="btnConfirm" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" pkg="msb8m4n5" xy="800,798" pivot="0.5,0.5" anchor="true" scale="1.5,1.5" controller="color,2">
-      <Button title="确定"/>
-    </component>
-    <list id="n35_nwpf" name="lstRewards" xy="25,185" size="1147,478" layout="row" colGap="13" defaultItem="ui://6rc7w3nol3attnovf1" autoItemSize="false" align="center" vAlign="middle">
+    <image id="n42_81t3" name="n42" src="81t314bg9zy" fileName="Pictures/2_chooseUpRewardWin/art/background-clean.png" xy="0,0" size="1920,960"/>
+    <image id="n46_81t3" name="n46" src="81t314bg9zn" fileName="Pictures/2_chooseUpRewardWin/panels/reward-panel-blank.png" xy="49,118" size="752,770"/>
+    <list id="n45_81t3" name="lstRewards" xy="82,229" size="704,480" overflow="scroll" defaultItem="ui://6rc7w3no81t314bga00" autoItemSize="false">
       <item/>
       <item/>
       <item/>
     </list>
-    <component id="n36_nwpf" name="btnRefresh" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" pkg="msb8m4n5" xy="340,800" pivot="0.5,0.5" anchor="true" size="288,78" scale="1.5,1.5">
-      <Button title="刷新({cost=1}/{have=5}{curr=神力})"/>
-    </component>
-    <text id="n37_jbtm" name="txtProp" xy="1177,166" size="565,709" fontSize="24" color="#efdfbb" leading="8" ubb="true" autoSize="none" autoClearText="true" text="敏捷2(加成0.7)：当前每回合攻击次数2（+1）。"/>
+    <image id="n48_81t3" name="n48" src="81t314bg9zs" fileName="Pictures/2_chooseUpRewardWin/controls/reward-selected-mark.png" xy="82,147" size="32,32"/>
+    <text id="n49_81t3" name="n5" xy="129,135" size="278,48" fontSize="35" color="#efdfbb" vAlign="middle" leading="8" ubb="true" vars="true" autoSize="shrink" text="选择1个奖励"/>
+    <image id="n51_81t3" name="n51" src="81t314bg9zf" fileName="Pictures/2_chooseUpRewardWin/panels/reward-divider.png" xy="91,190"/>
+    <component id="n52_81t3" name="btnConfirm" src="81t314bga01" fileName="Pictures/2_chooseUpRewardWin/controls/Button.xml" xy="478,758"/>
+    <component id="n53_81t3" name="btnRefresh" src="81t314bga02" fileName="Pictures/2_chooseUpRewardWin/controls/Button3.xml" xy="86,746"/>
+    <text id="n54_81t3" name="n6" xy="145,27" size="278,48" fontSize="35" color="#efdfbb" vAlign="middle" leading="8" ubb="true" vars="true" autoSize="shrink" text="属性奖励"/>
+    <image id="n55_81t3" name="n55" src="81t314bg9zg" fileName="Pictures/2_chooseUpRewardWin/panels/header-divider.png" xy="486,43" size="1210,20"/>
+    <image id="n56_81t3" name="n56" src="81t314bg9zh" fileName="Pictures/2_chooseUpRewardWin/panels/attributes-panel-blank.png" xy="825,119" size="1052,769"/>
+    <image id="n57_81t3" name="n57" src="81t314bg9zs" fileName="Pictures/2_chooseUpRewardWin/controls/reward-selected-mark.png" xy="858,144" size="32,32"/>
+    <text id="n58_81t3" name="n7" xy="901,135" size="278,48" fontSize="35" color="#efdfbb" vAlign="middle" leading="8" ubb="true" vars="true" autoSize="shrink" text="属性"/>
+    <image id="n59_81t3" name="n59" src="81t314bg9zi" fileName="Pictures/2_chooseUpRewardWin/panels/attribute-divider.png" xy="872,182" size="965,10"/>
+    <image id="n61_81t3" name="n61" src="81t314bg9zm" fileName="Pictures/2_chooseUpRewardWin/table/table-header.png" xy="850,205" size="1004,45"/>
+    <list id="n63_81t3" name="lstAttr" xy="850,251" size="1010,602" overflow="scroll" defaultItem="ui://6rc7w3no81t314bga03">
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <text id="n64_81t3" name="n64" xy="886,212" size="120,34" fontSize="24" color="#f3e8bf" vAlign="middle" autoSize="none" text="属性"/>
+    <text id="n65_81t3" name="n65" xy="1185,211" size="120,34" fontSize="24" color="#f3e8bf" vAlign="middle" autoSize="none" text="当前"/>
+    <text id="n66_81t3" name="n66" xy="1363,211" size="120,34" fontSize="24" color="#f3e8bf" vAlign="middle" autoSize="none" text="加成"/>
+    <text id="n67_81t3" name="n67" xy="1536,210" size="120,34" fontSize="24" color="#f3e8bf" vAlign="middle" autoSize="none" text="属性"/>
   </displayList>
 </component>

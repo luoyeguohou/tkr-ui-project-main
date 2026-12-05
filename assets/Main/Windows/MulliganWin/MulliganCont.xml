@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1920,1080" opaque="false">
+  <controller name="buttonNum" homePageType="specific" homePage="2" pages="0,,1,,2," selected="2"/>
+  <displayList>
+    <image id="n0_jlk1" name="n0" src="vsy2tnovjh" fileName="bgBox.png" xy="182,90" size="1508,259"/>
+    <text id="n1_jlk1" name="txtCont" xy="440,107" size="1031,81" fontSize="50" color="#efdfbb" autoSize="shrink" strokeColor="#151922" autoClearText="true" text="你不是人间体"/>
+    <component id="n2_jlk1" name="btn1" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" xy="609,239">
+      <gearDisplay controller="buttonNum" pages="1,2"/>
+      <gearXY controller="buttonNum" pages="2" values="609,239" default="856,670"/>
+    </component>
+    <component id="n3_jlk1" name="btn2" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" xy="1056,242">
+      <gearDisplay controller="buttonNum" pages="2"/>
+      <gearXY controller="buttonNum" pages="2" values="1056,242" default="999,679"/>
+    </component>
+    <component id="n4_gtmv" name="hands" src="pcqv1" fileName="Windows/CombatWin/MainHand.xml" xy="-1,517"/>
+  </displayList>
+</component>

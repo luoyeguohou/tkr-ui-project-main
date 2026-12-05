@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<component size="1753,984">
+<component size="1920,1080" designImage="ui://6rc7w3noyzg714bg9yi" designImageAlpha="3" designImageLayer="1">
   <displayList>
-    <image id="n39_vsy2" name="n39" src="vsy2tnovjh" fileName="bgBox.png" pkg="msb8m4n5" xy="0,0" size="1753,984">
-      <relation target="" sidePair="width-width,height-height"/>
-    </image>
-    <list id="n30_ymjr" name="lstScripts" xy="189,99" size="243,716" overflow="scroll" defaultItem="ui://msb8m4n5petgtnovjp" autoItemSize="false" autoClearItems="true">
+    <image id="n40_yzg7" name="n40" src="yzg714bg9y5" fileName="Pictures/2_chooseScript/bookshelf-empty.png" xy="0,0" size="1920,1080"/>
+    <image id="n43_yzg7" name="n43" src="yzg714bg9yf" fileName="Pictures/2_chooseScript/heading-ornament.png" xy="150,63" size="548,90"/>
+    <image id="n41_yzg7" name="n41" src="yzg714bg9y7" fileName="Pictures/2_chooseScript/open-book-empty.png" xy="28,623" size="1874,449"/>
+    <list id="n30_ymjr" name="lstScripts" xy="187,158" size="1572,443" layout="row" overflow="scroll" defaultItem="ui://6rc7w3noyzg714bg9yj" autoItemSize="false" align="center" vAlign="middle" autoClearItems="true">
       <item/>
       <item/>
       <item/>
@@ -26,21 +26,20 @@
       <item/>
       <item/>
     </list>
-    <component id="n31_ymjr" name="btnConfirm" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" pkg="msb8m4n5" xy="1350,880" pivot="0.5,0.5" anchor="true" scale="1.5,1.5" controller="color,2">
-      <Button title="确定" titleFontSize="32"/>
+    <component id="n31_ymjr" name="btnConfirm" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" xy="1522,880" pivot="0.5,0.5" anchor="true" size="197,78" scale="1.5,1.5" controller="color,2">
+      <Button title="确定" titleFontSize="19"/>
     </component>
-    <component id="n32_e01k" name="btnBack" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" pkg="msb8m4n5" xy="850,880" pivot="0.5,0.5" anchor="true" scale="1.5,1.5" controller="color,1">
-      <Button title="返回" titleFontSize="32"/>
+    <component id="n32_e01k" name="btnBack" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" xy="1243,878" pivot="0.5,0.5" anchor="true" size="180,72" scale="1.5,1.5" controller="color,1">
+      <Button title="返回" titleFontSize="19"/>
     </component>
-    <text id="n33_xrqa" name="n1" xy="1100,120" pivot="0.5,0.5" anchor="true" size="1107,80" fontSize="48" color="#d3ae66" align="center" autoSize="none" strokeColor="#151922" singleLine="true" text="请选择你的剧本"/>
-    <text id="n34_xrqa" name="txtTitle" xy="1100,220" pivot="0.5,0.5" anchor="true" size="1107,80" fontSize="48" color="#d3ae66" align="center" autoSize="none" strokeColor="#151922" singleLine="true" autoClearText="true" text="请选择你的剧本"/>
-    <text id="n35_xrqa" name="txtCont" xy="1100,480" pivot="0.5,0.5" anchor="true" size="1107,420" fontSize="30" color="#d3ae66" autoSize="none" strokeColor="#151922" autoClearText="true" text="请选择你的剧本"/>
-    <component id="n36_de1q" name="btnMinusDiff" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" pkg="msb8m4n5" xy="871,760" pivot="0.5,0.5" anchor="true" size="148,66">
-      <Button title="&lt;=" titleFontSize="32"/>
-    </component>
-    <component id="n37_de1q" name="btnAddDiff" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" pkg="msb8m4n5" xy="1332,760" pivot="0.5,0.5" anchor="true" size="148,66">
-      <Button title="=&gt;" titleFontSize="32"/>
-    </component>
-    <text id="n38_de1q" name="txtDiff" xy="1100,760" pivot="0.5,0.5" anchor="true" size="287,80" fontSize="36" color="#d3ae66" align="center" vAlign="middle" vars="true" autoSize="none" strokeColor="#151922" singleLine="true" text="进阶{diff=0}"/>
+    <text id="n33_xrqa" name="n1" xy="522,114" pivot="0.5,0.5" anchor="true" size="529,80" fontSize="47" color="#d3ae66" autoSize="none" strokeColor="#151922" singleLine="true" text="请选择你的剧本"/>
+    <text id="n34_xrqa" name="txtCont" xy="568,805" pivot="0.5,0.5" anchor="true" size="588,80" fontSize="27" color="#2f281e" autoSize="shrink" autoClearText="true" text="请选择你的剧本"/>
+    <text id="n35_xrqa" name="txtTitle" xy="584,704" pivot="0.5,0.5" anchor="true" size="605,75" fontSize="57" color="#4b4539" autoSize="none" singleLine="true" autoClearText="true" text="堕落之神"/>
+    <text id="n38_de1q" name="txtDiff" xy="1417,742" pivot="0.5,0.5" anchor="true" size="287,80" fontSize="36" color="#2f281e" align="center" vAlign="middle" leading="8" vars="true" autoSize="none" singleLine="true" text="进阶{diff=0}"/>
+    <loader id="n36_de1q" name="btnMinusDiff" xy="1240,740" pivot="0.5,0.5" anchor="true" size="49,76" url="ui://6rc7w3noyzg714bg9yc" align="center" vAlign="middle" fill="scaleFree"/>
+    <loader id="n37_de1q" name="btnAddDiff" xy="1592,741" pivot="0.5,0.5" anchor="true" size="58,93" url="ui://6rc7w3noyzg714bg9yd" align="center" vAlign="middle" fill="scaleFree"/>
+    <image id="n44_yzg7" name="n44" src="yzg714bg9yh" fileName="Pictures/2_chooseScript/scrollbar-track.png" xy="262,736" size="618,24"/>
+    <image id="n45_yzg7" name="n45" src="yzg714bg9y6" fileName="Pictures/2_chooseScript/fallen-god-page-illustration.png" xy="155,817" size="784,156"/>
+    <image id="n47_yzg7" name="n47" src="yzg714bg9yh" fileName="Pictures/2_chooseScript/scrollbar-track.png" xy="1064,797" size="612,24"/>
   </displayList>
 </component>

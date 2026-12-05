@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="199,58" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <controller name="hiden" pages="0,,1," selected="0"/>
+  <displayList>
+    <image id="n0_hqaj" name="n0" src="hqaj14bga0a" fileName="Pictures/2_chooseCardFromDeckWin/hide-button-blank.png" xy="0,0">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <loader id="n1_hqaj" name="n1" xy="24,11" size="50,36" url="ui://6rc7w3nohqaj14bga0k" align="center" vAlign="middle" fill="scale">
+      <gearIcon controller="hiden" pages="0,1" values="ui://6rc7w3nohqaj14bga0k|ui://6rc7w3nohqaj14bga0l"/>
+    </loader>
+    <text id="n2_hqaj" name="n2" xy="76,10" size="92,39" fontSize="24" color="#f3e4b9" align="center" vAlign="middle" autoSize="none" text="显示">
+      <gearText controller="hiden" pages="0" values="显示" default="隐藏"/>
+    </text>
+  </displayList>
+  <Button/>
+</component>

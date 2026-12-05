@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1920,1080">
+  <displayList>
+    <loader id="n0_vfxp" name="bg" xy="0,0" size="1920,1080" touchable="false" url="ui://6rc7w3novfxp14bga0y" align="center" vAlign="middle" fill="scaleNoBorder">
+      <relation target="" sidePair="width-width,height-height"/>
+    </loader>
+    <component id="n1_vfxp" name="cont" src="rslw14bga02" fileName="Windows/RunResultWin/RunResultCont.xml" xy="0,-1">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+  </displayList>
+</component>

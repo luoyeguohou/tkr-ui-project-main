@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <component size="1920,420">
   <controller name="choosingCard" pages="0,,1," selected="1"/>
-  <controller name="playerTurn" pages="0,,1," selected="0"/>
+  <controller name="playerTurn" homePageType="specific" homePage="1" pages="0,,1," selected="0"/>
   <controller name="longChoice" pages="0,,1," selected="0"/>
   <controller name="autoPlay" pages="0,,1," selected="0"/>
   <displayList>
-    <image id="n99_701g" name="n99" src="vsy2tnovjh" fileName="bgBox.png" pkg="msb8m4n5" xy="518,-109" size="880,114" alpha="0.256">
-      <gearDisplay controller="choosingCard" pages="1"/>
-      <gearXY controller="longChoice" pages="0" values="518,-109" default="669,-316"/>
-      <gearSize controller="longChoice" pages="1" values="586,323,1,1" default="880,114,1,1"/>
-    </image>
-    <graph id="n84_gie4" name="handBegin" xy="45,142" pivot="0.5,0.5" anchor="true" size="100,100" visible="false" touchable="false" type="rect" lineSize="2" lineColor="#ff987744" fillColor="#f0262932" corner="8"/>
-    <graph id="n85_gie4" name="handsEnd" xy="1867,142" pivot="0.5,0.5" anchor="true" size="100,100" visible="false" touchable="false" type="rect" lineSize="2" lineColor="#ff987744" fillColor="#f0262932" corner="8">
+    <graph id="n84_gie4" name="handBegin" xy="45,126" pivot="0.5,0.5" anchor="true" size="100,100" visible="false" touchable="false" type="rect" lineSize="2" lineColor="#ff987744" fillColor="#f0262932" corner="8"/>
+    <graph id="n85_gie4" name="handsEnd" xy="1867,126" pivot="0.5,0.5" anchor="true" size="100,100" visible="false" touchable="false" type="rect" lineSize="2" lineColor="#ff987744" fillColor="#f0262932" corner="8">
       <relation target="" sidePair="right-right"/>
     </graph>
-    <list id="n92_fl4x" name="lstChoice" xy="960,0" pivot="0.5,1" anchor="true" size="1566,72" scale="0.75,0.75" layout="row" overflow="scroll" scroll="horizontal" colGap="9" defaultItem="ui://msb8m4n5fdnltnovh6" autoItemSize="false" align="center" autoClearItems="true">
+    <image id="n99_701g" name="n99" src="vsy2tnovjh" fileName="bgBox.png" xy="420,-196" size="1082,114">
+      <gearDisplay controller="choosingCard" pages="1"/>
+      <gearXY controller="longChoice" pages="0,1" values="420,-196|669,-373"/>
+      <gearSize controller="longChoice" pages="0,1" values="1082,114,1,1|586,323,1,1"/>
+    </image>
+    <list id="n92_fl4x" name="lstChoice" xy="960,-87" pivot="0.5,1" anchor="true" size="1566,72" scale="0.75,0.75" layout="row" overflow="scroll" scroll="horizontal" colGap="9" defaultItem="ui://6rc7w3nofdnltnovh6" autoItemSize="false" align="center" autoClearItems="true">
       <gearDisplay controller="choosingCard" pages="1"/>
       <gearDisplay2 controller="longChoice" pages="0" condition="0"/>
       <item/>
@@ -22,7 +22,7 @@
       <item/>
       <item/>
     </list>
-    <list id="n93_efe6" name="lstChoiceLong" xy="960,0" pivot="0.5,1" anchor="true" size="583,264" overflow="scroll" lineGap="-15" defaultItem="ui://msb8m4n5fdnltnovh6" align="center" vAlign="middle" autoClearItems="true">
+    <list id="n93_efe6" name="lstChoiceLong" xy="960,-57" pivot="0.5,1" anchor="true" size="583,264" overflow="scroll" lineGap="-15" defaultItem="ui://6rc7w3nofdnltnovh6" align="center" vAlign="middle" autoClearItems="true">
       <gearDisplay controller="choosingCard" pages="1"/>
       <gearDisplay2 controller="longChoice" pages="1" condition="0"/>
       <item/>
@@ -42,19 +42,9 @@
       <gearDisplay controller="playerTurn" pages="0"/>
       <relation target="" sidePair="center-center,bottom-bottom"/>
     </text>
-    <component id="n86_fl4x" name="btnEndTurn" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" pkg="msb8m4n5" xy="1798,35" pivot="0.5,0.5" anchor="true" size="238,78" controller="color,1">
-      <gearDisplay controller="playerTurn" pages="1"/>
-      <relation target="" sidePair="center-center,middle-middle"/>
-      <Button title="结束回合" titleFontSize="24"/>
-    </component>
-    <component id="n94_igs5" name="btnAutoPlay" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" pkg="msb8m4n5" xy="1800,380" pivot="0.5,0.5" anchor="true" size="238,78">
-      <gearText controller="autoPlay" pages="0" values="自动打牌：关" default="自动打牌：开"/>
-      <relation target="" sidePair="right-right,bottom-bottom"/>
-      <Button title="自动打牌：关" titleFontSize="24"/>
-    </component>
-    <text id="n98_109um" name="txtChoice" xy="430,-100" size="1051,43" fontSize="30" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="选择一个目标">
+    <text id="n98_109um" name="txtChoice" xy="430,-187" size="1051,43" fontSize="30" color="#ffffff" align="center" vAlign="middle" autoSize="shrink" text="选择一个目标">
       <gearDisplay controller="choosingCard" pages="1"/>
-      <gearXY controller="longChoice" pages="1" values="436,-312" default="430,-100"/>
+      <gearXY controller="longChoice" pages="0,1" values="430,-187|436,-369"/>
     </text>
   </displayList>
 </component>

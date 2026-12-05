@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1180,70" extention="ProgressBar">
+  <displayList>
+    <image id="n0_vfxp" name="track" xy="0,10" size="1180,61" src="vfxp14bga1a" fileName="Pictures/2_resultWin/xp/track.png" touchable="false"/>
+    <image id="n1_vfxp" name="bar" xy="14,23" size="1154,38" src="vfxp14bga1d" fileName="Pictures/2_resultWin/xp/fill.png" touchable="false" fillMethod="hz" fillOrigin="0" fillAmount="60"/>
+    <image id="n2_vfxp" name="milestone" xy="445,0" size="25,70" src="vfxp14bga1b" fileName="Pictures/2_resultWin/xp/milestone.png" touchable="false"/>
+  </displayList>
+  <ProgressBar titleType="valueAndmax"/>
+</component>

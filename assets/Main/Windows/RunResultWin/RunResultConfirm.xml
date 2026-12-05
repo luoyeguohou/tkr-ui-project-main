@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="448,85" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <displayList>
+    <image id="n0_vfxp" name="background" xy="0,0" size="448,85" src="vfxp14bga0w" fileName="Pictures/2_resultWin/controls/confirm-button-blank.png" touchable="false">
+      <gearColor controller="button" pages="1,2,3" values="#ddc19b|#fff1c0|#fff1c0" default="#ffffff"/>
+    </image>
+    <text id="n1_vfxp" name="title" xy="26,8" size="396,65" fontSize="36" color="#27190f" align="center" vAlign="middle" autoSize="shrink" singleLine="true" text="返回主界面" bold="true"/>
+  </displayList>
+  <Button title="返回主界面"/>
+</component>

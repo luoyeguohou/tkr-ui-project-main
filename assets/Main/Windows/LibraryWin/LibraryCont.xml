@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <component size="1920,1080">
-  <controller name="type" pages="0,card,1,skill" selected="1"/>
-  <controller name="upgrade" pages="0,,1," selected="1"/>
+  <controller name="type" pages="0,card,1,skill" selected="0"/>
+  <controller name="upgrade" pages="0,,1," selected="0"/>
   <displayList>
-    <image id="n0_hprj" name="n0" src="vsy2tnovjh" fileName="Pictures/common/bgBox.png" xy="62,47" size="1816,964" pkg="msb8m4n5"/>
-    <component id="n1_hprj" name="btnClose" src="vsy2tnovj2" fileName="Components/btnClose.xml" xy="1763,74" pkg="msb8m4n5">
+    <image id="n0_hprj" name="n0" src="vsy2tnovjh" fileName="bgBox.png" xy="62,47" size="1816,964"/>
+    <component id="n1_hprj" name="btnClose" src="vsy2tnovj2" fileName="BtnClose/BtnClose.xml" xy="1763,74">
       <Button title="关闭" titleFontSize="34"/>
     </component>
-    <component id="n2_hprj" name="btnSkill" src="fdnltnovh6" fileName="Components/btnCommon1.xml" xy="126,69" pkg="msb8m4n5">
+    <component id="n2_hprj" name="btnSkill" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" xy="126,69">
       <Button title="技能" controller="type" page="1"/>
     </component>
-    <component id="n3_hprj" name="btnCard" src="fdnltnovh6" fileName="Components/btnCommon1.xml" xy="623,73" pkg="msb8m4n5">
+    <component id="n3_hprj" name="btnCard" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" xy="623,73">
       <Button title="卡牌" controller="type" page="0"/>
     </component>
-    <list id="n4_hprj" name="lstCard" xy="175,194" size="1623,796" layout="flow_hz" overflow="scroll" defaultItem="ui://6rc7w3nopcqv3" autoClearItems="true">
+    <list id="n4_hprj" name="lstCard" xy="175,194" size="1623,796" layout="flow_hz" overflow="scroll" defaultItem="ui://6rc7w3nohke214bg9wv" autoClearItems="true">
       <gearDisplay controller="type" pages="0"/>
       <item/>
       <item/>
@@ -44,11 +44,11 @@
       <item/>
       <item/>
     </list>
-    <component id="n9_hprj" name="btnSkillUpgradeTrue" src="fdnltnovh6" fileName="Components/btnCommon1.xml" xy="371,73" pkg="msb8m4n5">
+    <component id="n9_hprj" name="btnSkillUpgradeTrue" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" xy="371,73">
       <gearDisplay controller="upgrade" pages="1"/>
       <Button title="技能升级：true" controller="upgrade" page="0"/>
     </component>
-    <component id="n10_hprj" name="btnSkillUpgradeFalse" src="fdnltnovh6" fileName="Components/btnCommon1.xml" xy="371,73" pkg="msb8m4n5">
+    <component id="n10_hprj" name="btnSkillUpgradeFalse" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" xy="371,73">
       <gearDisplay controller="upgrade" pages="0"/>
       <Button title="技能升级：false" controller="upgrade" page="1"/>
     </component>

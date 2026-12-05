@@ -6,7 +6,7 @@
     <component id="pcqv2" name="CombatCont.xml" path="/Windows/CombatWin/"/>
     <component id="pcqv6" name="HP.xml" path="/Windows/CombatWin/"/>
     <component id="pcqv7" name="Equipment.xml" path="/Components/"/>
-    <component id="pcqv8" name="Enemy.xml" path="/Windows/CombatWin/"/>
+    <component id="pcqv8" name="Enemy.xml" path="/Windows/CombatWin/" exported="true"/>
     <component id="ymjrb" name="CardListCont.xml" path="/Windows/CardListWin/"/>
     <component id="ymjrc" name="CardListWin.xml" path="/Windows/CardListWin/" exported="true"/>
     <component id="o5tmh" name="ForeseeWin.xml" path="/Windows/ForeseeWin/" exported="true"/>
@@ -28,7 +28,6 @@
     <component id="jlk11a" name="PopupCont.xml" path="/Windows/PopupWin/"/>
     <component id="jlk11b" name="ChooseCardFromUnitWin.xml" path="/Windows/ChooseCardFromUnitWin/" exported="true"/>
     <component id="jlk11c" name="ChooseCardFromUnitCont.xml" path="/Windows/ChooseCardFromUnitWin/"/>
-    <component id="jlk11d" name="SelectableNormalButton.xml" path="/Components/" exported="true"/>
     <component id="jlk11e" name="CardBack.xml" path="/Windows/ChooseCardFromUnitWin/"/>
     <component id="hprj1f" name="LibraryWin.xml" path="/Windows/LibraryWin/" exported="true"/>
     <component id="hprj1g" name="LibraryCont.xml" path="/Windows/LibraryWin/"/>
@@ -51,14 +50,14 @@
     <component id="j46g3h" name="ComboBox1_item.xml" path="/Windows/SettingWin/"/>
     <component id="j46g3i" name="ComboBox1_popup.xml" path="/Windows/SettingWin/"/>
     <component id="j46g3j" name="ComboBox1.xml" path="/Windows/SettingWin/"/>
-    <component id="ufuj3k" name="ExplainText.xml" path="/Components/" exported="true"/>
+    <component id="ufuj3k" name="CommonTextAndTitle.xml" path="/Components/" exported="true"/>
     <component id="nwpftnovey" name="ChooseUpRewardCont.xml" path="/Windows/ChooseUpRewardWin/"/>
     <component id="nwpftnovez" name="ChooseUpRewardWin.xml" path="/Windows/ChooseUpRewardWin/" exported="true"/>
     <component id="l3attnovf1" name="LvUpReward.xml" path="/Windows/ChooseUpRewardWin/"/>
     <component id="tmcrtnovf2" name="MapTopBar.xml" path="/Windows/MapTopBarWin/"/>
     <component id="tmcrtnovf3" name="MapTopBarEle.xml" path="/Windows/MapTopBarWin/"/>
     <component id="tmcrtnovf4" name="MapTopBarWin.xml" path="/Windows/MapTopBarWin/" exported="true"/>
-    <image id="jwcxtnovf5" name="card_glow_white.png" path="/Pictures/New/"/>
+    <image id="jwcxtnovf5" name="card_glow_white.png" path="/Pictures/1_card/"/>
     <component id="jwcxtnovf6" name="VirtualCardCont.xml" path="/Windows/VirtualCardWin/"/>
     <component id="jwcxtnovf7" name="VirtualCardWin.xml" path="/Windows/VirtualCardWin/" exported="true"/>
     <component id="e01ktnovf8" name="ChooseScriptCont.xml" path="/Windows/ChooseScriptWin/"/>
@@ -71,7 +70,7 @@
     <component id="gu8ztnovfh" name="ChooseCardCont.xml" path="/Windows/ChooseCardWin/"/>
     <component id="gu8ztnovfi" name="ChooseCardWin.xml" path="/Windows/ChooseCardWin/" exported="true"/>
     <component id="hx92tnovfl" name="Keyword.xml" path="/Components/" exported="true"/>
-    <component id="hx92tnovfm" name="SkillDesc.xml" path="/Windows/CombatWin/" exported="true"/>
+    <component id="hx92tnovfm" name="CommonText.xml" path="/Components/" exported="true"/>
     <component id="xrqatnovfn" name="CombatReadyCont.xml" path="/Windows/CombatReadyWin/"/>
     <component id="xrqatnovfo" name="CombatReadyWin.xml" path="/Windows/CombatReadyWin/" exported="true"/>
     <component id="xrqatnovfp" name="EnemyReview.xml" path="/Windows/CombatReadyWin/"/>
@@ -89,85 +88,422 @@
     <component id="mjv1tnovg2" name="ConnectPage.xml" path="/Windows/MultiplayerLobbyWin/"/>
     <component id="mjv1tnovg3" name="LobbySeatItem.xml" path="/Windows/MultiplayerLobbyWin/"/>
     <component id="j1h0tnovg5" name="RoomPage.xml" path="/Windows/MultiplayerLobbyWin/"/>
-    <image id="fdnltnovg6" name="bgIconEnemySkill.png" path="/Pictures/btn/"/>
-    <image id="fdnltnovg7" name="bgMaskTurnOut.png" path="/Pictures/common/"/>
-    <image id="fdnltnovg8" name="bgMaskBottom.png" path="/Pictures/common/" scale="9grid" scale9grid="200,0,1520,80"/>
-    <image id="fdnltnovga" name="bgIconEnemyInfo.png" path="/Pictures/common/"/>
-    <image id="fdnltnovgb" name="iconHp1.png" path="/Pictures/icon/"/>
-    <image id="fdnltnovgc" name="iconHp0.png" path="/Pictures/icon/"/>
-    <image id="fdnltnovge" name="bgIconRole_frame.png" path="/Pictures/roleHead/"/>
-    <image id="fdnltnovgf" name="bgIconRoleLv.png" path="/Pictures/roleHead/"/>
-    <image id="fdnltnovgg" name="bgIconRoleInfo.png" path="/Pictures/roleHead/"/>
-    <image id="fdnltnovgh" name="bgIconRole.png" path="/Pictures/roleHead/"/>
-    <image id="fdnltnovgr" name="bgIconRoleSkill_frame.png" path="/Pictures/btn/"/>
-    <image id="fdnltnovgs" name="bgIconRoleSkill.png" path="/Pictures/btn/"/>
-    <image id="fdnltnovgt" name="bgIconEnemySkill_frame.png" path="/Pictures/btn/"/>
-    <image id="fdnltnovgu" name="bgMaskTop.png" path="/Pictures/common/" scale="9grid" scale9grid="200,0,1520,54"/>
-    <image id="fdnltnovgv" name="bgTurnNum.png" path="/Pictures/common/"/>
+    <image id="fdnltnovg6" name="bgIconEnemySkill.png" path="/Pictures/1_common/btn/"/>
+    <image id="fdnltnovg7" name="bgMaskTurnOut.png" path="/Pictures/1_common/"/>
+    <image id="fdnltnovg8" name="bgMaskBottom.png" path="/Pictures/1_common/" scale="9grid" scale9grid="200,0,1520,80"/>
+    <image id="fdnltnovga" name="bgIconEnemyInfo.png" path="/Pictures/0_unused/common/"/>
+    <image id="fdnltnovgb" name="iconHp1.png" path="/Pictures/1_combat/icon/"/>
+    <image id="fdnltnovgc" name="iconHp0.png" path="/Pictures/1_combat/icon/"/>
+    <image id="fdnltnovge" name="bgIconRole_frame.png" path="/Pictures/0_unused/roleHead/"/>
+    <image id="fdnltnovgf" name="bgIconRoleLv.png" path="/Pictures/0_unused/roleHead/"/>
+    <image id="fdnltnovgg" name="bgIconRoleInfo.png" path="/Pictures/0_unused/roleHead/"/>
+    <image id="fdnltnovgh" name="bgIconRole.png" path="/Pictures/0_unused/roleHead/"/>
+    <image id="fdnltnovgr" name="bgIconRoleSkill_frame.png" path="/Pictures/1_common/btn/"/>
+    <image id="fdnltnovgs" name="bgIconRoleSkill.png" path="/Pictures/1_common/btn/"/>
+    <image id="fdnltnovgt" name="bgIconEnemySkill_frame.png" path="/Pictures/1_common/btn/"/>
+    <image id="fdnltnovgu" name="bgMaskTop.png" path="/Pictures/1_common/" scale="9grid" scale9grid="200,0,1520,54"/>
+    <image id="fdnltnovgv" name="bgTurnNum.png" path="/Pictures/0_unused/common/"/>
     <component id="fdnltnovgw" name="CommonMask.xml" path="/Components/"/>
     <component id="fdnltnovgz" name="Player.xml" path="/Windows/CombatWin/"/>
     <component id="fdnltnovh0" name="IconHP.xml" path="/Components/"/>
     <component id="fdnltnovh1" name="HeadRole.xml" path="/Components/"/>
-    <image id="fdnltnovh2" name="mechanical_poisoner.png" path="/Pictures/New/"/>
+    <image id="fdnltnovh2" name="mechanical_poisoner.png" path="/Pictures/1_common/" scale9grid="0,0,-37,-12"/>
     <component id="fdnltnovh5" name="IconSkill.xml" path="/Components/"/>
     <font id="h2rntnovhc" name="舟方日明体.otf" path="/" renderMode="smooth" samplePointSize="16"/>
-    <image id="h2rntnovhx" name="aniSel01.png" path="/Pictures/Animation/"/>
-    <image id="h2rntnovhy" name="aniSel02.png" path="/Pictures/Animation/"/>
-    <image id="h2rntnovhz" name="aniSel03.png" path="/Pictures/Animation/"/>
-    <image id="h2rntnovi0" name="aniSel04.png" path="/Pictures/Animation/"/>
+    <image id="h2rntnovhx" name="aniSel01.png" path="/Pictures/1_combat/selected/"/>
+    <image id="h2rntnovhy" name="aniSel02.png" path="/Pictures/1_combat/selected/"/>
+    <image id="h2rntnovhz" name="aniSel03.png" path="/Pictures/1_combat/selected/"/>
+    <image id="h2rntnovi0" name="aniSel04.png" path="/Pictures/1_combat/selected/"/>
     <component id="h2rntnovi1" name="AniSel.xml" path="/Components/"/>
-    <image id="h2rntnovi2" name="iconShield1.png" path="/Pictures/icon/"/>
-    <image id="h2rntnovi3" name="iconShield0.png" path="/Pictures/icon/"/>
+    <image id="h2rntnovi2" name="iconShield1.png" path="/Pictures/1_combat/icon/"/>
+    <image id="h2rntnovi3" name="iconShield0.png" path="/Pictures/1_combat/icon/"/>
     <component id="h2rntnovi5" name="IconInfo.xml" path="/Components/"/>
-    <image id="h2rntnovi6" name="iconAttackNum.png" path="/Pictures/icon/"/>
-    <image id="h2rntnovi7" name="iconCardNum.png" path="/Pictures/icon/"/>
-    <image id="h2rntnovi8" name="iconDamage.png" path="/Pictures/icon/"/>
-    <image id="h2rntnovi9" name="iconHealth.png" path="/Pictures/icon/"/>
-    <image id="h2rntnovia" name="iconRage.png" path="/Pictures/icon/"/>
-    <image id="lvf7tnovic" name="robot.png" path="/Pictures/New/"/>
-    <image id="lvf7tnovid" name="arrow.png" path="/Pictures/New/"/>
-    <image id="lvf7tnovie" name="club.png" path="/Pictures/New/"/>
-    <image id="lvf7tnovif" name="diamond.png" path="/Pictures/New/"/>
-    <image id="lvf7tnovig" name="heart.png" path="/Pictures/New/"/>
-    <image id="lvf7tnovih" name="hp-damaged.png" path="/Pictures/New/"/>
-    <image id="lvf7tnovii" name="hp.png" path="/Pictures/New/"/>
-    <image id="lvf7tnovij" name="idle.png" path="/Pictures/New/"/>
-    <image id="lvf7tnovik" name="shield.png" path="/Pictures/New/"/>
-    <image id="lvf7tnovil" name="spade.png" path="/Pictures/New/"/>
+    <image id="h2rntnovi6" name="iconAttackNum.png" path="/Pictures/1_combat/icon/"/>
+    <image id="h2rntnovi7" name="iconCardNum.png" path="/Pictures/1_combat/icon/"/>
+    <image id="h2rntnovi8" name="iconDamage.png" path="/Pictures/1_combat/icon/"/>
+    <image id="h2rntnovi9" name="iconHealth.png" path="/Pictures/1_combat/icon/"/>
+    <image id="h2rntnovia" name="iconRage.png" path="/Pictures/1_combat/icon/"/>
+    <image id="lvf7tnovic" name="robot.png" path="/Pictures/1_newbie/"/>
+    <image id="lvf7tnovid" name="arrow.png" path="/Pictures/1_common/"/>
+    <image id="lvf7tnovie" name="club.png" path="/Pictures/1_suits/v1/"/>
+    <image id="lvf7tnovif" name="diamond.png" path="/Pictures/1_suits/v1/"/>
+    <image id="lvf7tnovig" name="heart.png" path="/Pictures/1_suits/v1/"/>
+    <image id="lvf7tnovih" name="hp-damaged.png" path="/Pictures/0_unused/"/>
+    <image id="lvf7tnovii" name="hp.png" path="/Pictures/0_unused/"/>
+    <image id="lvf7tnovij" name="idle.png" path="/Pictures/0_unused/"/>
+    <image id="lvf7tnovik" name="shield.png" path="/Pictures/0_unused/"/>
+    <image id="lvf7tnovil" name="spade.png" path="/Pictures/1_suits/v1/"/>
     <component id="lvf7tnovim" name="HpUnit.xml" path="/Windows/CombatWin/"/>
     <component id="lvf7tnovin" name="Arrow.xml" path="/Windows/TutorialPopupWin/" exported="true"/>
     <component id="lvf7tnovio" name="TutorialPopupCont.xml" path="/Windows/TutorialPopupWin/"/>
     <component id="lvf7tnovip" name="TutorialPopupWin.xml" path="/Windows/TutorialPopupWin/" exported="true"/>
-    <component id="pcqv3" name="Card.xml" path="/Components/" exported="true"/>
-    <image id="vsy2tnovir" name="line01.png" path="/Pictures/common/"/>
+    <component id="pcqv3" name="Card.xml" path="/Components/"/>
+    <image id="vsy2tnovir" name="line01.png" path="/Pictures/1_common/"/>
     <component id="vsy2tnovis" name="turnNum.xml" path="/Windows/CombatWin/"/>
-    <image id="vsy2tnovit" name="btnHelp.png" path="/Pictures/btn/"/>
-    <image id="vsy2tnoviu" name="btnHelp_dis.png" path="/Pictures/btn/"/>
-    <image id="vsy2tnoviv" name="btnHelp_over.png" path="/Pictures/btn/"/>
-    <image id="vsy2tnoviw" name="btnSetting.png" path="/Pictures/btn/"/>
-    <image id="vsy2tnovix" name="btnSetting_dis.png" path="/Pictures/btn/"/>
-    <image id="vsy2tnoviy" name="btnSetting_over.png" path="/Pictures/btn/"/>
-    <component id="vsy2tnovj3" name="BtnHelp.xml" path="/Components/" exported="true"/>
-    <component id="vsy2tnovj4" name="BtnSetting.xml" path="/Components/" exported="true"/>
-    <image id="vsy2tnovj5" name="iconCommonCardInitial.png" path="/Pictures/icon/"/>
-    <image id="vsy2tnovj6" name="iconCommonCardTurn.png" path="/Pictures/icon/"/>
-    <image id="vsy2tnovj7" name="iconSelfCardInitial.png" path="/Pictures/icon/"/>
-    <image id="vsy2tnovj8" name="iconSelfCardTurn.png" path="/Pictures/icon/"/>
-    <image id="vsy2tnovj9" name="bgTips.png" path="/Pictures/common/" scale="9grid" scale9grid="0,0,47,40"/>
-    <image id="vsy2tnovja" name="bgIcon.png" path="/Pictures/common/"/>
-    <image id="vsy2tnovjb" name="iconEquipActive.png" path="/Pictures/icon/"/>
-    <image id="vsy2tnovjc" name="iconEquipPassive.png" path="/Pictures/icon/"/>
-    <image id="vsy2tnovjd" name="btnInfo.png" path="/Pictures/btn/"/>
-    <image id="vsy2tnovje" name="btnInfo_dis.png" path="/Pictures/btn/"/>
-    <image id="vsy2tnovjf" name="btnInfo_over.png" path="/Pictures/btn/"/>
-    <component id="vsy2tnovjg" name="BtnInfo.xml" path="/Components/" exported="true"/>
-    <image id="109umtnovjs" name="MainWin.png" path="/Pictures/NewBg/"/>
-    <image id="109umtnovk8" name="combatwin2.png" path="/Pictures/NewBg/"/>
-    <image id="109umtnovka" name="card_back.png" path="/Pictures/New/"/>
-    <image id="109umtnovkb" name="test.png" path="/Pictures/New/"/>
+    <image id="vsy2tnovit" name="btnHelp.png" path="/Pictures/1_common/btn/"/>
+    <image id="vsy2tnoviu" name="btnHelp_dis.png" path="/Pictures/1_common/btn/"/>
+    <image id="vsy2tnoviv" name="btnHelp_over.png" path="/Pictures/1_common/btn/"/>
+    <image id="vsy2tnoviw" name="btnSetting.png" path="/Pictures/1_common/btn/"/>
+    <image id="vsy2tnovix" name="btnSetting_dis.png" path="/Pictures/1_common/btn/"/>
+    <image id="vsy2tnoviy" name="btnSetting_over.png" path="/Pictures/1_common/btn/"/>
+    <component id="vsy2tnovj3" name="BtnHelp.xml" path="/Components/Buttons/" exported="true"/>
+    <component id="vsy2tnovj4" name="BtnSetting.xml" path="/Components/Buttons/" exported="true"/>
+    <image id="vsy2tnovj5" name="iconCommonCardInitial.png" path="/Pictures/1_combat/icon/"/>
+    <image id="vsy2tnovj6" name="iconCommonCardTurn.png" path="/Pictures/1_combat/icon/"/>
+    <image id="vsy2tnovj7" name="iconSelfCardInitial.png" path="/Pictures/1_combat/icon/"/>
+    <image id="vsy2tnovj8" name="iconSelfCardTurn.png" path="/Pictures/1_combat/icon/"/>
+    <image id="vsy2tnovj9" name="bgTips.png" path="/Pictures/0_unused/common/" scale="9grid" scale9grid="0,0,47,40"/>
+    <image id="vsy2tnovja" name="bgIcon.png" path="/Pictures/0_unused/common/"/>
+    <image id="vsy2tnovjb" name="iconEquipActive.png" path="/Pictures/1_combat/icon/"/>
+    <image id="vsy2tnovjc" name="iconEquipPassive.png" path="/Pictures/1_combat/icon/"/>
+    <image id="vsy2tnovjd" name="btnInfo.png" path="/Pictures/1_common/btn/"/>
+    <image id="vsy2tnovje" name="btnInfo_dis.png" path="/Pictures/1_common/btn/"/>
+    <image id="vsy2tnovjf" name="btnInfo_over.png" path="/Pictures/1_common/btn/"/>
+    <component id="vsy2tnovjg" name="BtnInfo.xml" path="/Components/Buttons/" exported="true"/>
+    <image id="109umtnovka" name="card_back.png" path="/Pictures/1_card/"/>
+    <image id="109umtnovkb" name="test.png" path="/Pictures/0_unused/"/>
     <component id="109umtnovkd" name="CardImg.xml" path="/Components/"/>
-    <image id="109umtnovke" name="card_front.png" path="/Pictures/New/"/>
+    <image id="109umtnovke" name="card_front.png" path="/Pictures/0_unused/"/>
     <component id="petg14bg9u7" name="TextInfo.xml" path="/Windows/CombatWin/"/>
+    <image id="nak214bg9u8" name="iconWeaponActive.png" path="/Pictures/1_combat/icon/"/>
+    <image id="nak214bg9u9" name="iconWeaponPassive.png" path="/Pictures/1_combat/icon/"/>
+    <image id="nak214bg9ua" name="bgIconHighlight-100.png" path="/Pictures/1_common/"/>
+    <image id="wass14bg9ub" name="exec-810902ea-eb4e-4a76-94fe-036878131a28.png" path="/Pictures/0_unused/"/>
+    <component id="vo7514bg9uc" name="IntroCont.xml" path="/Windows/IntroWin/"/>
+    <component id="vo7514bg9ud" name="IntroWin.xml" path="/Windows/IntroWin/" exported="true"/>
+    <image id="hke214bg9ue" name="bgBuff.png" path="/Pictures/1_combat/buff/"/>
+    <image id="hke214bg9uf" name="2.psd" path="/Pictures/0_unused/Formal/skill/"/>
+    <image id="hke214bg9ug" name="1.psd" path="/Pictures/0_unused/Formal/skill/"/>
+    <image id="hke214bg9uh" name="mechanical_poisoner.png" path="/Pictures/0_unused/Formal/role/"/>
+    <image id="hke214bg9ui" name="iconShield.png" path="/Pictures/1_combat/"/>
+    <image id="hke214bg9uj" name="iconHP_self.png" path="/Pictures/1_combat/"/>
+    <image id="hke214bg9uk" name="iconHand.png" path="/Pictures/1_combat/"/>
+    <image id="hke214bg9ul" name="iconElite.png" path="/Pictures/1_combat/"/>
+    <image id="hke214bg9um" name="btnEndTurn_over.png" path="/Pictures/1_combat/"/>
+    <image id="hke214bg9un" name="skill1001.png" path="/Pictures/1_common/"/>
+    <image id="hke214bg9uo" name="btnEndTurn_dis.png" path="/Pictures/1_combat/"/>
+    <image id="hke214bg9up" name="btnDrawPile_over.png" path="/Pictures/1_combat/"/>
+    <image id="hke214bg9uq" name="btnDrawPile_dis.png" path="/Pictures/1_combat/"/>
+    <image id="hke214bg9ur" name="btnDrawPile.png" path="/Pictures/1_combat/"/>
+    <image id="hke214bg9us" name="btnDiscardPile_over.png" path="/Pictures/1_combat/"/>
+    <image id="hke214bg9ut" name="btnDiscardPile_dis.png" path="/Pictures/1_combat/"/>
+    <image id="hke214bg9uu" name="btnDiscardPile.png" path="/Pictures/1_combat/"/>
+    <image id="hke214bg9uv" name="btnAuto_over.png" path="/Pictures/1_combat/"/>
+    <image id="hke214bg9uw" name="btnAuto_on.png" path="/Pictures/1_combat/"/>
+    <image id="hke214bg9ux" name="btnEndTurn.png" path="/Pictures/1_combat/"/>
+    <image id="hke214bg9uy" name="skill1002.png" path="/Pictures/0_unused/Formal/skill/"/>
+    <image id="hke214bg9uz" name="skill1003.png" path="/Pictures/0_unused/Formal/skill/"/>
+    <image id="hke214bg9v0" name="skill1004.png" path="/Pictures/0_unused/Formal/skill/"/>
+    <image id="hke214bg9v1" name="heart.png" path="/Pictures/1_suits/v2/"/>
+    <image id="hke214bg9v2" name="diamond.png" path="/Pictures/1_suits/v2/"/>
+    <image id="hke214bg9v3" name="club.png" path="/Pictures/1_suits/v2/"/>
+    <image id="hke214bg9v4" name="skill1020.png" path="/Pictures/0_unused/Formal/skill/"/>
+    <image id="hke214bg9v5" name="skill1019.png" path="/Pictures/0_unused/Formal/skill/"/>
+    <image id="hke214bg9v6" name="skill1018.png" path="/Pictures/0_unused/Formal/skill/"/>
+    <image id="hke214bg9v7" name="skill1017.png" path="/Pictures/0_unused/Formal/skill/"/>
+    <image id="hke214bg9v8" name="skill1016.png" path="/Pictures/0_unused/Formal/skill/"/>
+    <image id="hke214bg9v9" name="skill1015.png" path="/Pictures/0_unused/Formal/skill/"/>
+    <image id="hke214bg9va" name="skill1014.png" path="/Pictures/0_unused/Formal/skill/"/>
+    <image id="hke214bg9vb" name="skill1013.png" path="/Pictures/0_unused/Formal/skill/"/>
+    <image id="hke214bg9vc" name="skill1012.png" path="/Pictures/0_unused/Formal/skill/"/>
+    <image id="hke214bg9vd" name="skill1011.png" path="/Pictures/0_unused/Formal/skill/"/>
+    <image id="hke214bg9ve" name="skill1010.png" path="/Pictures/0_unused/Formal/skill/"/>
+    <image id="hke214bg9vf" name="skill1009.png" path="/Pictures/0_unused/Formal/skill/"/>
+    <image id="hke214bg9vg" name="skill1008.png" path="/Pictures/0_unused/Formal/skill/"/>
+    <image id="hke214bg9vh" name="skill1007.png" path="/Pictures/0_unused/Formal/skill/"/>
+    <image id="hke214bg9vi" name="skill1006.png" path="/Pictures/0_unused/Formal/skill/"/>
+    <image id="hke214bg9vj" name="skill1005.png" path="/Pictures/0_unused/Formal/skill/"/>
+    <image id="hke214bg9vk" name="btnAuto_off.png" path="/Pictures/1_combat/"/>
+    <image id="hke214bg9vl" name="spade.png" path="/Pictures/1_suits/v2/"/>
+    <image id="hke214bg9vm" name="bgTurnNum.png" path="/Pictures/1_combat/"/>
+    <image id="hke214bg9vn" name="bgSkillActive.png" path="/Pictures/1_combat/"/>
+    <image id="hke214bg9vo" name="btnBack_over.png" path="/Pictures/1_common/"/>
+    <image id="hke214bg9vp" name="btnBack.png" path="/Pictures/1_common/"/>
+    <image id="hke214bg9vq" name="bgTag03.png" path="/Pictures/1_common/"/>
+    <image id="hke214bg9vr" name="bgTag02.png" path="/Pictures/1_common/"/>
+    <image id="hke214bg9vs" name="bgTag01.png" path="/Pictures/1_common/"/>
+    <image id="hke214bg9vt" name="bgListInfo_sel.png" path="/Pictures/1_common/"/>
+    <image id="hke214bg9vu" name="bgListInfo.png" path="/Pictures/1_common/"/>
+    <image id="hke214bg9vw" name="btnInfo.png" path="/Pictures/1_common/"/>
+    <image id="hke214bg9vx" name="arrow01.png" path="/Pictures/1_common/"/>
+    <image id="hke214bg9vy" name="bgCardName_equip.png" path="/Pictures/1_card/"/>
+    <image id="hke214bg9vz" name="bgCardName_effect.png" path="/Pictures/1_card/"/>
+    <image id="hke214bg9w0" name="bgCardFrame_nomal.png" path="/Pictures/1_card/"/>
+    <image id="hke214bg9w1" name="bgCardFrame_equip.png" path="/Pictures/1_card/"/>
+    <image id="hke214bg9w2" name="bgCardFrame_effect.png" path="/Pictures/1_card/"/>
+    <image id="hke214bg9w3" name="bgAffix.png" path="/Pictures/1_card/"/>
+    <image id="hke214bg9w4" name="iconBuff_atk.png" path="/Pictures/1_combat/buff/"/>
+    <image id="hke214bg9w5" name="bgDebuff.png" path="/Pictures/1_combat/buff/"/>
+    <image id="hke214bg9w6" name="bgCardName_nomal.png" path="/Pictures/1_card/"/>
+    <image id="hke214bg9w7" name="btnInfo_over.png" path="/Pictures/1_common/"/>
+    <image id="hke214bg9w8" name="btnL_sel.png" path="/Pictures/1_common/"/>
+    <image id="hke214bg9w9" name="btnSetting.png" path="/Pictures/1_common/"/>
+    <image id="hke214bg9wa" name="bgShield.png" path="/Pictures/1_combat/"/>
+    <image id="hke214bg9wb" name="bgEquipFrame.png" path="/Pictures/1_combat/"/>
+    <image id="hke214bg9wc" name="bgEquipEmpty.png" path="/Pictures/1_combat/"/>
+    <image id="hke214bg9wd" name="bgCombatFrame.png" path="/Pictures/1_combat/"/>
+    <image id="hke214bg9we" name="bgBarHP_self.png" path="/Pictures/1_combat/"/>
+    <image id="hke214bg9wf" name="bgBarHP.png" path="/Pictures/1_combat/"/>
+    <image id="hke214bg9wg" name="bgAllyLine.png" path="/Pictures/1_combat/"/>
+    <image id="hke214bg9wh" name="bgAlly.png" path="/Pictures/1_combat/"/>
+    <image id="hke214bg9wi" name="lineList.png" path="/Pictures/1_common/"/>
+    <image id="hke214bg9wj" name="iconP4.png" path="/Pictures/1_common/"/>
+    <image id="hke214bg9wk" name="iconP3.png" path="/Pictures/1_common/"/>
+    <image id="hke214bg9wl" name="iconP2.png" path="/Pictures/1_common/"/>
+    <image id="hke214bg9wm" name="iconP1.png" path="/Pictures/1_common/"/>
+    <image id="hke214bg9wn" name="btnTurt_over.png" path="/Pictures/1_common/"/>
+    <image id="hke214bg9wo" name="btnTurt_dis.png" path="/Pictures/1_common/"/>
+    <image id="hke214bg9wp" name="btnTurt.png" path="/Pictures/1_common/"/>
+    <image id="hke214bg9wq" name="btnS_sel.png" path="/Pictures/1_common/"/>
+    <image id="hke214bg9wr" name="btnSetting_over.png" path="/Pictures/1_common/"/>
+    <image id="hke214bg9ws" name="btnSetting_dis.png" path="/Pictures/1_common/"/>
+    <image id="hke214bg9wt" name="bgSkillPassive.png" path="/Pictures/1_combat/"/>
+    <image id="hke214bg9wu" name="iconValue101.png" path="/Pictures/0_unused/Formal/"/>
+    <component id="hke214bg9wv" name="CardNew.xml" path="/Components/" exported="true"/>
+    <image id="hke214bg9ww" name="微信图片_20261026040305_1358_154.png" path="/Pictures/0_unused/Formal/"/>
+    <component id="hke214bg9wx" name="HpBarInsert.xml" path="/Windows/CombatWin/" exported="true"/>
+    <component id="hke214bg9wy" name="BtnEndTurn.xml" path="/Components/Buttons/"/>
+    <component id="hke214bg9wz" name="BtnDrawPile.xml" path="/Components/Buttons/"/>
+    <component id="hke214bg9x0" name="BtnDiscardPile.xml" path="/Components/Buttons/"/>
+    <component id="hke214bg9x1" name="BtnAutoPlay.xml" path="/Components/Buttons/"/>
+    <component id="w7of14bg9x2" name="CombatSkillItem.xml" path="/Components/"/>
+    <image id="w7of14bg9x3" name="微信图片_20261026040305_1359_154.png" path="/Pictures/0_unused/Formal/"/>
+    <image id="rxdy14bg9x4" name="微信图片_20261026040305_1358_154(1).png" path="/Pictures/0_unused/Formal/"/>
+    <image id="rxdy14bg9x5" name="bg.png" path="/Pictures/1_bgs/"/>
+    <component id="rxdy14bg9x6" name="BtnBack.xml" path="/Components/"/>
+    <component id="rxdy14bg9x7" name="CombatReadyItem.xml" path="/Windows/CombatReadyWin/"/>
+    <component id="rxdy14bg9x8" name="CombatReadyItemRole.xml" path="/Windows/CombatReadyWin/"/>
+    <component id="gtmv14bg9x9" name="Camp.xml" path="/Components/"/>
+    <component id="gtmv14bg9xa" name="SkillDesc.xml" path="/Windows/CombatReadyWin/"/>
+    <component id="gtmv14bg9xb" name="MulliganCont.xml" path="/Windows/MulliganWin/"/>
+    <component id="gtmv14bg9xc" name="MulliganWin.xml" path="/Windows/MulliganWin/" exported="true"/>
+    <image id="oav114bg9xd" name="spade.png" path="/Pictures/1_suits/v0/"/>
+    <image id="oav114bg9xe" name="club.png" path="/Pictures/1_suits/v0/"/>
+    <image id="oav114bg9xf" name="diamond.png" path="/Pictures/1_suits/v0/"/>
+    <image id="oav114bg9xg" name="heart.png" path="/Pictures/1_suits/v0/"/>
+    <image id="oav114bg9xh" name="mask.png" path="/Pictures/1_suits/"/>
+    <image id="sqwi14bg9xi" name="bg-combat.png" path="/Pictures/1_bgs/"/>
+    <image id="sqwi14bg9xj" name="shadow.png" path="/Pictures/0_unused/"/>
+    <image id="sqwi14bg9xk" name="shadow2.png" path="/Pictures/1_combat/"/>
+    <image id="sqwi14bg9xl" name="background.png" path="/Pictures/2_mainWin/"/>
+    <image id="sqwi14bg9xm" name="button-normal.png" path="/Pictures/2_mainWin/" scale="9grid" scale9grid="87,45,575,3"/>
+    <image id="sqwi14bg9xn" name="button-selected.png" path="/Pictures/2_mainWin/"/>
+    <image id="sqwi14bg9xo" name="title.png" path="/Pictures/2_mainWin/"/>
+    <image id="sqwi14bg9xp" name="ref.png" path="/Pictures/2_mainWin/"/>
+    <image id="sqwi14bg9xr" name="godslayer-main-menu-concept-v3.png" path="/Pictures/2_mainWin/"/>
+    <image id="sqwi14bg9xs" name="新建项目.png" path="/Pictures/2_mainWin/"/>
+    <component id="sqwi14bg9xt" name="BtnMain.xml" path="/Windows/MainWin/"/>
+    <component id="sqwi14bg9xu" name="BtnMainI18n.xml" path="/Windows/MainWin/"/>
+    <image id="yzg714bg9xv" name="workshop.png" path="/Pictures/2_chooseCharacterWin/"/>
+    <image id="yzg714bg9xw" name="confirm-button.png" path="/Pictures/2_chooseCharacterWin/"/>
+    <image id="yzg714bg9xx" name="card-frame-normal.png" path="/Pictures/2_chooseCharacterWin/"/>
+    <image id="yzg714bg9xy" name="card-frame-selected.png" path="/Pictures/2_chooseCharacterWin/"/>
+    <image id="yzg714bg9xz" name="close-button.png" path="/Pictures/2_chooseCharacterWin/"/>
+    <image id="yzg714bg9y0" name="panel.png" path="/Pictures/2_chooseCharacterWin/"/>
+    <image id="yzg714bg9y1" name="panel-divider.png" path="/Pictures/2_chooseCharacterWin/"/>
+    <image id="yzg714bg9y2" name="title-ornament.png" path="/Pictures/2_chooseCharacterWin/"/>
+    <image id="yzg714bg9y3" name="panel-character.png" path="/Pictures/2_chooseCharacterWin/"/>
+    <image id="yzg714bg9y4" name="ref.png" path="/Pictures/2_chooseCharacterWin/"/>
+    <image id="yzg714bg9y5" name="bookshelf-empty.png" path="/Pictures/2_chooseScript/"/>
+    <image id="yzg714bg9y6" name="fallen-god-page-illustration.png" path="/Pictures/2_chooseScript/"/>
+    <image id="yzg714bg9y7" name="open-book-empty.png" path="/Pictures/2_chooseScript/"/>
+    <image id="yzg714bg9y8" name="fallen-god.png" path="/Pictures/2_chooseScript/"/>
+    <image id="yzg714bg9y9" name="selected-diamond.png" path="/Pictures/2_chooseScript/"/>
+    <image id="yzg714bg9ya" name="advancement-arrow.png" path="/Pictures/2_chooseScript/"/>
+    <image id="yzg714bg9yb" name="back.png" path="/Pictures/2_chooseScript/"/>
+    <image id="yzg714bg9yc" name="browse-left.png" path="/Pictures/2_chooseScript/"/>
+    <image id="yzg714bg9yd" name="browse-right.png" path="/Pictures/2_chooseScript/"/>
+    <image id="yzg714bg9ye" name="confirm.png" path="/Pictures/2_chooseScript/"/>
+    <image id="yzg714bg9yf" name="heading-ornament.png" path="/Pictures/2_chooseScript/"/>
+    <image id="yzg714bg9yg" name="scrollbar-thumb.png" path="/Pictures/2_chooseScript/"/>
+    <image id="yzg714bg9yh" name="scrollbar-track.png" path="/Pictures/2_chooseScript/" scale="9grid" scale9grid="293,6,586,12"/>
+    <image id="yzg714bg9yi" name="ref.png" path="/Pictures/2_chooseScript/"/>
+    <component id="yzg714bg9yj" name="BtnBook.xml" path="/Windows/ChooseScriptWin/"/>
+    <image id="h8bc14bg9yk" name="attribute-header.png" path="/Pictures/2_PlayerInfoWin/panels/"/>
+    <image id="h8bc14bg9yl" name="scroll-track.png" path="/Pictures/2_PlayerInfoWin/controls/"/>
+    <image id="h8bc14bg9ym" name="scroll-thumb.png" path="/Pictures/2_PlayerInfoWin/controls/"/>
+    <image id="h8bc14bg9yn" name="organize-skills-blank.png" path="/Pictures/2_PlayerInfoWin/controls/"/>
+    <image id="h8bc14bg9yo" name="organize-deck-blank.png" path="/Pictures/2_PlayerInfoWin/controls/"/>
+    <image id="h8bc14bg9ys" name="background-clean.png" path="/Pictures/2_PlayerInfoWin/art/"/>
+    <image id="h8bc14bg9yt" name="top-divider.png" path="/Pictures/2_PlayerInfoWin/panels/"/>
+    <image id="h8bc14bg9yu" name="skills-panel-blank.png" path="/Pictures/2_PlayerInfoWin/panels/"/>
+    <image id="h8bc14bg9yv" name="section-marker.png" path="/Pictures/2_PlayerInfoWin/panels/"/>
+    <image id="h8bc14bg9yw" name="section-divider.png" path="/Pictures/2_PlayerInfoWin/panels/"/>
+    <image id="h8bc14bg9yx" name="deck-panel-blank.png" path="/Pictures/2_PlayerInfoWin/panels/"/>
+    <image id="h8bc14bg9yy" name="attributes-table-blank.png" path="/Pictures/2_PlayerInfoWin/panels/"/>
+    <image id="h8bc14bg9yz" name="attributes-panel-blank.png" path="/Pictures/2_PlayerInfoWin/panels/"/>
+    <image id="h8bc14bg9z0" name="attribute-row-light.png" path="/Pictures/2_PlayerInfoWin/panels/"/>
+    <image id="h8bc14bg9z1" name="attribute-row-dark.png" path="/Pictures/2_PlayerInfoWin/panels/"/>
+    <image id="h8bc14bg9z2" name="skill-glyph.png" path="/Pictures/2_PlayerInfoWin/controls/"/>
+    <image id="h8bc14bg9z4" name="ref.png" path="/Pictures/2_PlayerInfoWin/"/>
+    <image id="h8bc14bg9z5" name="skill-slot.png" path="/Pictures/2_PlayerInfoWin/controls/"/>
+    <component id="h8bc14bg9z6" name="AttrItem.xml" path="/Windows/PlayerInfoWin/"/>
+    <image id="mt6u14bg9z7" name="skill-subsection-marker-hollow.png" path="/Pictures/2_PlayerInfoWin/controls/"/>
+    <image id="mt6u14bg9z8" name="skill-equipped-row-background.png" path="/Pictures/2_PlayerInfoWin/panels/"/>
+    <image id="mt6u14bg9z9" name="skill-description-panel-left-blank.png" path="/Pictures/2_PlayerInfoWin/panels/"/>
+    <component id="mt6u14bg9za" name="Skill.xml" path="/Windows/PlayerInfoWin/"/>
+    <image id="mt6u14bg9zb" name="skill-slot-empty.png" path="/Pictures/2_PlayerInfoWin/controls/"/>
+    <component id="mt6u14bg9zc" name="Button.xml" path="/Pictures/2_PlayerInfoWin/controls/"/>
+    <component id="mt6u14bg9zd" name="SkillDesc.xml" path="/Windows/PlayerInfoWin/"/>
+    <image id="81t314bg9zf" name="reward-divider.png" path="/Pictures/2_chooseUpRewardWin/panels/"/>
+    <image id="81t314bg9zg" name="header-divider.png" path="/Pictures/2_chooseUpRewardWin/panels/"/>
+    <image id="81t314bg9zh" name="attributes-panel-blank.png" path="/Pictures/2_chooseUpRewardWin/panels/"/>
+    <image id="81t314bg9zi" name="attribute-divider.png" path="/Pictures/2_chooseUpRewardWin/panels/"/>
+    <image id="81t314bg9zj" name="table-row-light.png" path="/Pictures/2_chooseUpRewardWin/table/"/>
+    <image id="81t314bg9zk" name="table-row-highlight.png" path="/Pictures/2_chooseUpRewardWin/table/"/>
+    <image id="81t314bg9zl" name="table-row-dark.png" path="/Pictures/2_chooseUpRewardWin/table/"/>
+    <image id="81t314bg9zm" name="table-header.png" path="/Pictures/2_chooseUpRewardWin/table/"/>
+    <image id="81t314bg9zn" name="reward-panel-blank.png" path="/Pictures/2_chooseUpRewardWin/panels/"/>
+    <image id="81t314bg9zo" name="attributes-table-blank.png" path="/Pictures/2_chooseUpRewardWin/table/"/>
+    <image id="81t314bg9zp" name="reward-normal-blank.png" path="/Pictures/2_chooseUpRewardWin/rewards/"/>
+    <image id="81t314bg9zq" name="level-badge-blank.png" path="/Pictures/2_chooseUpRewardWin/rewards/"/>
+    <image id="81t314bg9zr" name="section-marker.png" path="/Pictures/2_chooseUpRewardWin/controls/"/>
+    <image id="81t314bg9zs" name="reward-selected-mark.png" path="/Pictures/2_chooseUpRewardWin/controls/"/>
+    <image id="81t314bg9zt" name="refresh-blank.png" path="/Pictures/2_chooseUpRewardWin/controls/"/>
+    <image id="81t314bg9zu" name="confirm-blank.png" path="/Pictures/2_chooseUpRewardWin/controls/"/>
+    <image id="81t314bg9zx" name="reward-selected-blank.png" path="/Pictures/2_chooseUpRewardWin/rewards/"/>
+    <image id="81t314bg9zy" name="background-clean.png" path="/Pictures/2_chooseUpRewardWin/art/"/>
+    <image id="81t314bg9zz" name="ref.png" path="/Pictures/2_chooseUpRewardWin/"/>
+    <component id="81t314bga00" name="AttrRewardItem.xml" path="/Windows/ChooseUpRewardWin/"/>
+    <component id="81t314bga01" name="Button.xml" path="/Pictures/2_chooseUpRewardWin/controls/"/>
+    <component id="81t314bga02" name="Button3.xml" path="/Pictures/2_chooseUpRewardWin/controls/"/>
+    <component id="81t314bga03" name="AttrRewardAttrItem.xml" path="/Windows/ChooseUpRewardWin/"/>
+    <image id="81t314bga04" name="titleEng.png" path="/Pictures/2_mainWin/"/>
+    <image id="fsv014bga05" name="weapon.png" path="/Pictures/1_card/"/>
+    <image id="fsv014bga06" name="armor.png" path="/Pictures/1_card/"/>
+    <image id="fsv014bga07" name="type-armor.png" path="/Pictures/1_card/"/>
+    <image id="fsv014bga08" name="type-weapon.png" path="/Pictures/1_card/"/>
+    <image id="hqaj14bga09" name="confirm-button-blank.png" path="/Pictures/2_chooseCardFromDeckWin/"/>
+    <image id="hqaj14bga0a" name="hide-button-blank.png" path="/Pictures/2_chooseCardFromDeckWin/"/>
+    <image id="hqaj14bga0c" name="modal-panel-empty.png" path="/Pictures/2_chooseCardFromDeckWin/"/>
+    <image id="hqaj14bga0d" name="footer-rule.png" path="/Pictures/2_chooseCardFromDeckWin/"/>
+    <image id="hqaj14bga0e" name="header-rule.png" path="/Pictures/2_chooseCardFromDeckWin/"/>
+    <image id="hqaj14bga0f" name="title-divider.png" path="/Pictures/2_chooseCardFromDeckWin/"/>
+    <image id="hqaj14bga0g" name="title-marker.png" path="/Pictures/2_chooseCardFromDeckWin/"/>
+    <component id="hqaj14bga0h" name="ChooseCardFromDeckCont.xml" path="/Windows/ChooseCardFromDeckWin/"/>
+    <component id="hqaj14bga0i" name="ChooseCardFromDeckWin.xml" path="/Windows/ChooseCardFromDeckWin/" exported="true"/>
+    <component id="hqaj14bga0j" name="BtnHide.xml" path="/Components/Buttons/"/>
+    <image id="hqaj14bga0k" name="shown-eye.png" path="/Pictures/2_chooseCardFromDeckWin/"/>
+    <image id="hqaj14bga0l" name="hiden-eye.png" path="/Pictures/2_chooseCardFromDeckWin/"/>
+    <component id="hqaj14bga0m" name="BtnCommon.xml" path="/Components/Buttons/"/>
+    <component id="hqaj14bga0o" name="CardAni.xml" path="/Windows/CardTransAniWin/" exported="true"/>
+    <component id="hqaj14bga0q" name="CardTransAniWin.xml" path="/Windows/CardTransAniWin/" exported="true"/>
+    <component id="s0sj14bga0r" name="MapWin.xml" path="/Windows/MapWin/" exported="true"/>
+    <component id="s0sj14bga0s" name="MapCont.xml" path="/Windows/MapWin/"/>
+    <image id="vfxp14bga0t" name="notice-divider.png" path="/Pictures/2_resultWin/unlocks/"/>
+    <image id="vfxp14bga0u" name="scroll-track.png" path="/Pictures/2_resultWin/controls/"/>
+    <image id="vfxp14bga0v" name="scroll-thumb.png" path="/Pictures/2_resultWin/controls/"/>
+    <image id="vfxp14bga0w" name="confirm-button-blank.png" path="/Pictures/2_resultWin/controls/"/>
+    <image id="vfxp14bga0x" name="result-brush-defeat.png" path="/Pictures/2_resultWin/art/"/>
+    <image id="vfxp14bga0y" name="mountain-background.png" path="/Pictures/2_resultWin/art/"/>
+    <image id="vfxp14bga0z" name="type-skill.png" path="/Pictures/2_resultWin/unlocks/"/>
+    <image id="vfxp14bga10" name="type-event.png" path="/Pictures/2_resultWin/unlocks/"/>
+    <image id="vfxp14bga11" name="type-card.png" path="/Pictures/2_resultWin/unlocks/"/>
+    <image id="vfxp14bga12" name="type-battle.png" path="/Pictures/2_resultWin/unlocks/"/>
+    <image id="vfxp14bga13" name="title-ornament.png" path="/Pictures/2_resultWin/unlocks/"/>
+    <image id="vfxp14bga14" name="result-divider.png" path="/Pictures/2_resultWin/frames/"/>
+    <image id="vfxp14bga15" name="list-panel.png" path="/Pictures/2_resultWin/unlocks/" scale="9grid" scale9grid="24,24,1235,390"/>
+    <image id="vfxp14bga16" name="inspect.png" path="/Pictures/2_resultWin/unlocks/"/>
+    <image id="vfxp14bga17" name="content-row-blank.png" path="/Pictures/2_resultWin/unlocks/"/>
+    <image id="vfxp14bga18" name="batch-badge-blank.png" path="/Pictures/2_resultWin/unlocks/"/>
+    <image id="vfxp14bga19" name="all-unlocked-mark.png" path="/Pictures/2_resultWin/unlocks/"/>
+    <image id="vfxp14bga1a" name="track.png" path="/Pictures/2_resultWin/xp/"/>
+    <image id="vfxp14bga1b" name="milestone.png" path="/Pictures/2_resultWin/xp/"/>
+    <image id="vfxp14bga1c" name="frame.png" path="/Pictures/2_resultWin/xp/"/>
+    <image id="vfxp14bga1d" name="fill.png" path="/Pictures/2_resultWin/xp/"/>
+    <image id="vfxp14bga1e" name="fill-mask.png" path="/Pictures/2_resultWin/xp/"/>
+    <image id="vfxp14bga1f" name="main-panel.png" path="/Pictures/2_resultWin/frames/" scale="9grid" scale9grid="24,24,1345,829"/>
+    <misc id="vfxp14bga1g" name="layout.json" path="/Pictures/2_resultWin/"/>
+    <image id="vfxp14bga1h" name="RunResultWin-no-unlocks-1920x1080.png" path="/Pictures/2_resultWin/"/>
+    <image id="vfxp14bga1i" name="RunResultWin-main-1920x1080.png" path="/Pictures/2_resultWin/"/>
+    <image id="vfxp14bga1j" name="RunResultWin-all-unlocked-1920x1080.png" path="/Pictures/2_resultWin/"/>
+    <component id="rslw14bga01" name="RunResultWin.xml" path="/Windows/RunResultWin/" exported="true"/>
+    <component id="rslw14bga02" name="RunResultCont.xml" path="/Windows/RunResultWin/"/>
+    <component id="rslw14bga03" name="RunResultXp.xml" path="/Windows/RunResultWin/"/>
+    <component id="rslw14bga04" name="RunUnlockBatch.xml" path="/Windows/RunResultWin/"/>
+    <component id="rslw14bga05" name="RunUnlockItem.xml" path="/Windows/RunResultWin/"/>
+    <component id="rslw14bga06" name="RunResultConfirm.xml" path="/Windows/RunResultWin/"/>
+    <component id="rslw14bga07" name="RunResultScrollBar.xml" path="/Windows/RunResultWin/"/>
+    <component id="vsy2tnovj2" name="BtnClose.xml" path="/Components/Buttons/" exported="true"/>
+    <image id="vsy2tnoviz" name="btnClose.png" path="/Pictures/BtnClose/"/>
+    <image id="vsy2tnovj0" name="btnClose_dis.png" path="/Pictures/BtnClose/"/>
+    <image id="vsy2tnovj1" name="btnClose_over.png" path="/Pictures/BtnClose/"/>
+    <component id="fdnltnovh6" name="BtnCommon2.xml" path="/Components/Buttons/" exported="true"/>
+    <image id="fdnltnovgq" name="btnCommon1B.png" path="/Pictures/BtnCommon/" scale="9grid" scale9grid="45,21,148,36"/>
+    <image id="fdnltnovha" name="btnCommon1B_over.png" path="/Pictures/BtnCommon/" scale="9grid" scale9grid="45,21,148,36"/>
+    <image id="fdnltnovgp" name="btnCommon1B_sel.png" path="/Pictures/BtnCommon/" scale="9grid" scale9grid="45,21,148,36"/>
+    <image id="fdnltnovgo" name="btnCommon1G.png" path="/Pictures/BtnCommon/" scale="9grid" scale9grid="45,21,148,36"/>
+    <image id="fdnltnovh9" name="btnCommon1G_over.png" path="/Pictures/BtnCommon/" scale="9grid" scale9grid="45,21,148,36"/>
+    <image id="fdnltnovgn" name="btnCommon1G_sel.png" path="/Pictures/BtnCommon/" scale="9grid" scale9grid="45,21,148,36"/>
+    <image id="fdnltnovgm" name="btnCommon1R.png" path="/Pictures/BtnCommon/" scale="9grid" scale9grid="45,21,148,36"/>
+    <image id="fdnltnovh8" name="btnCommon1R_over.png" path="/Pictures/BtnCommon/" scale="9grid" scale9grid="45,21,148,36"/>
+    <image id="fdnltnovgl" name="btnCommon1R_sel.png" path="/Pictures/BtnCommon/" scale="9grid" scale9grid="45,21,148,36"/>
+    <image id="fdnltnovgk" name="btnCommon1Y.png" path="/Pictures/BtnCommon/" scale="9grid" scale9grid="45,21,148,36"/>
+    <image id="fdnltnovhb" name="btnCommon1Y_over.png" path="/Pictures/BtnCommon/" scale="9grid" scale9grid="45,21,148,36"/>
+    <image id="fdnltnovgj" name="btnCommon1Y_sel.png" path="/Pictures/BtnCommon/" scale="9grid" scale9grid="45,21,148,36"/>
+    <image id="fdnltnovh7" name="btnCommon1_dis.png" path="/Pictures/BtnCommon/" scale="9grid" scale9grid="45,21,148,36"/>
+    <image id="fdnltnovgi" name="btnCommon1_mask.png" path="/Pictures/BtnCommon/" scale="9grid" scale9grid="45,21,118,10"/>
+    <image id="vsy2tnovjh" name="bgBox.png" path="/Pictures/1_common/" exported="true" scale="9grid" scale9grid="44,44,16,16" gridTile="16"/>
+    <component id="hprj2a" name="MapIcon.xml" path="/Components/"/>
+    <component id="lh0xw" name="MapPoint.xml" path="/Components/" exported="true"/>
+    <component id="petgtnovjp" name="BtnCommonSingle.xml" path="/Components/Buttons/" exported="true"/>
+    <component id="petgtnovjq" name="BtnCommonMulti.xml" path="/Components/Buttons/" exported="true"/>
+    <image id="sqwitnovkb" name="campfire.png" path="/Pictures/1_mapPoint/"/>
+    <image id="tfqttnovkc" name="combat.png" path="/Pictures/1_mapPoint/"/>
+    <image id="tfqttnovkd" name="elite.png" path="/Pictures/1_mapPoint/"/>
+    <image id="tfqttnovke" name="event.png" path="/Pictures/1_mapPoint/"/>
+    <image id="tfqttnovkf" name="boss.png" path="/Pictures/1_mapPoint/"/>
+    <component id="gbqg13" name="CampfireWin.xml" path="/Windows/CampfireWin/" exported="true"/>
+    <component id="gbqg14" name="CampfireCont.xml" path="/Windows/CampfireWin/"/>
+    <component id="efe62i" name="SmallCampfireWin.xml" path="/Windows/CampfireWin/" exported="true"/>
+    <component id="efe62j" name="SmallCampfireCont.xml" path="/Windows/CampfireWin/"/>
+    <image id="fu4gtnovf5" name="campfire.png" path="/Pictures/1_bgs/"/>
+    <component id="tutorialMapWin" name="TutorialMapWin.xml" path="/Windows/TutorialMapWin/" exported="true"/>
+    <component id="tutorialMap" name="TutorialMap.xml" path="/Windows/TutorialMapWin/"/>
+    <component id="tutorialMapContainer" name="TutorialMapContainer.xml" path="/Windows/TutorialMapWin/"/>
+    <component id="tutorialMapPoint" name="TutorialMapPoint.xml" path="/Windows/TutorialMapWin/"/>
+    <image id="tutorialIcon2" name="normal_combat_icon.png" path="/Pictures/1_tutorial/" exported="true"/>
+    <image id="tutorialIcon3" name="campfire_icon.png" path="/Pictures/1_tutorial/" exported="true"/>
+    <image id="tutorialIcon4" name="elite_combat_icon.png" path="/Pictures/1_tutorial/" exported="true"/>
+    <image id="tutorialIcon5" name="event_icon.png" path="/Pictures/1_tutorial/" exported="true"/>
+    <image id="tutorialIcon6" name="campfire_icon_white_thick.png" path="/Pictures/1_tutorial/" exported="true"/>
+    <image id="tutorialIcon7" name="elite_combat_icon_white_thick.png" path="/Pictures/1_tutorial/" exported="true"/>
+    <image id="tutorialIcon8" name="event_icon_white_thick.png" path="/Pictures/1_tutorial/" exported="true"/>
+    <image id="tutorialIcon9" name="normal_combat_icon_white_thick.png" path="/Pictures/1_tutorial/" exported="true"/>
+    <component id="tutorialMapIcon" name="TutorialMapIcon.xml" path="/Windows/TutorialMapWin/"/>
+    <image id="tutorialMapBackground" name="map_lower.png" path="/Pictures/1_tutorial/" exported="true"/>
+    <image id="lc4f1uw4wma" name="choices-scroll-thumb.png" path="/Pictures/2_openingDialogWin/controls/"/>
+    <image id="lc4f1uw4wmb" name="teal-companion.png" path="/Pictures/2_openingDialogWin/art/"/>
+    <image id="lc4f1uw4wmc" name="speaker-nameplate-blank.png" path="/Pictures/2_openingDialogWin/panels/"/>
+    <image id="lc4f1uw4wmd" name="speaker-divider.png" path="/Pictures/2_openingDialogWin/panels/"/>
+    <image id="lc4f1uw4wme" name="history-top-fade.png" path="/Pictures/2_openingDialogWin/panels/"/>
+    <image id="lc4f1uw4wmf" name="dialogue-panel-empty.png" path="/Pictures/2_openingDialogWin/panels/" scale="9grid" scale9grid="24,24,1160,369"/>
+    <image id="lc4f1uw4wmg" name="choices-panel-empty.png" path="/Pictures/2_openingDialogWin/panels/" scale="9grid" scale9grid="24,24,615,369"/>
+    <image id="lc4f1uw4wmh" name="choices-heading-rule.png" path="/Pictures/2_openingDialogWin/panels/"/>
+    <image id="lc4f1uw4wmi" name="choices-heading-marker.png" path="/Pictures/2_openingDialogWin/panels/"/>
+    <image id="lc4f1uw4wmj" name="option-selected-blank.png" path="/Pictures/2_openingDialogWin/controls/" scale="9grid" scale9grid="24,16,526,59"/>
+    <image id="lc4f1uw4wmk" name="option-normal-blank.png" path="/Pictures/2_openingDialogWin/controls/" scale="9grid" scale9grid="24,16,526,59"/>
+    <image id="lc4f1uw4wml" name="option-marker-selected.png" path="/Pictures/2_openingDialogWin/controls/"/>
+    <image id="lc4f1uw4wmm" name="option-marker-normal.png" path="/Pictures/2_openingDialogWin/controls/"/>
+    <image id="lc4f1uw4wmn" name="dialogue-scroll-track.png" path="/Pictures/2_openingDialogWin/controls/"/>
+    <image id="lc4f1uw4wmo" name="dialogue-scroll-thumb.png" path="/Pictures/2_openingDialogWin/controls/"/>
+    <image id="lc4f1uw4wmp" name="choices-scroll-track.png" path="/Pictures/2_openingDialogWin/controls/"/>
+    <image id="lc4f1uw4wmq" name="temple-background.png" path="/Pictures/2_openingDialogWin/art/"/>
+    <misc id="lc4f1uw4wmr" name="layout.json" path="/Pictures/2_openingDialogWin/"/>
+    <image id="lc4f1uw4wms" name="ref.png" path="/Pictures/2_openingDialogWin/panels/"/>
+    <component id="opdlg000" name="OpeningDialogWin.xml" path="/Windows/OpeningDialogWin/" exported="true"/>
+    <component id="opdlg001" name="OpeningDialogCont.xml" path="/Windows/OpeningDialogWin/"/>
+    <component id="opdlg002" name="OpeningDialogueLine.xml" path="/Windows/OpeningDialogWin/"/>
+    <component id="opdlg003" name="OpeningDialogueHistoryLine.xml" path="/Windows/OpeningDialogWin/"/>
+    <component id="opdlg004" name="OpeningDialogChoice.xml" path="/Windows/OpeningDialogWin/"/>
+    <component id="opdlg005" name="OpeningDialogueScrollBar.xml" path="/Windows/OpeningDialogWin/"/>
+    <component id="opdlg006" name="OpeningChoicesScrollBar.xml" path="/Windows/OpeningDialogWin/"/>
+    <image id="qt1n1uw4wmt" name="buff.png" path="/Pictures/1_debuff/" scale9grid="0,0,-18,-47"/>
+    <image id="g7zu1uw4wmu" name="skill.png" path="/Pictures/1_debuff/"/>
+    <image id="g7zu1uw4wmv" name="active-border-white.png" path="/Pictures/1_debuff/"/>
+    <image id="g7zu1uw4wmw" name="exec-797cf0f4-3f60-4121-9b82-450a899126ac.png" path="/Pictures/1_debuff/"/>
+    <image id="g7zu1uw4wn0" name="exec-49756d5a-0f3e-44cd-933c-fd029cfb0f3f.png" path="/Pictures/1_debuff/"/>
+    <image id="g7zu1uw4wn1" name="exec-ed2817e2-a0bc-44bb-8143-b232d7815b5b.png" path="/Pictures/1_debuff/"/>
   </resources>
   <publish name="" genCode="true"/>
 </packageDescription>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="335,81">
+  <controller name="status" pages="0,empty,1," selected="0"/>
+  <displayList>
+    <image id="n53_mt6u" name="n53" src="mt6u14bg9z8" fileName="Pictures/2_PlayerInfoWin/panels/skill-equipped-row-background.png" xy="31,6" size="285,69"/>
+    <loader id="n49_mt6u" name="n49" xy="0,0" size="80,81" url="ui://6rc7w3nomt6u14bg9zb" fill="scale">
+      <gearIcon controller="status" pages="0" values="ui://6rc7w3nomt6u14bg9zb" default="ui://6rc7w3noh8bc14bg9z5"/>
+    </loader>
+    <text id="n54_mt6u" name="title" xy="92,18" size="206,42" fontSize="30" color="#efdfbb" vAlign="middle" leading="8" ubb="true" vars="true" autoSize="shrink" autoClearText="true" text="风暴毁灭">
+      <gearDisplay controller="status" pages="1"/>
+    </text>
+    <loader id="n52_mt6u" name="img" xy="13,14" size="50,50" url="ui://6rc7w3nohke214bg9un" align="center" vAlign="middle" fill="scale">
+      <gearDisplay controller="status" pages="1"/>
+    </loader>
+  </displayList>
+</component>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="220,220" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <displayList>
+    <image id="n0_hke2" name="n0" src="hke214bg9ux" fileName="Pictures/Formal/conbat/btnEndTurn.png" xy="0,0">
+      <gearDisplay controller="button" pages="0,1,3"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <image id="n1_hke2" name="n1" src="hke214bg9um" fileName="Pictures/Formal/conbat/btnEndTurn_over.png" xy="0,0">
+      <gearDisplay controller="button" pages="2"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <text id="n2_hke2" name="title" xy="2,36" size="216,149" fontSize="41" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="结束&#xA;回合"/>
+  </displayList>
+  <Button/>
+</component>

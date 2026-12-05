@@ -1,53 +1,72 @@
 <?xml version="1.0" encoding="utf-8"?>
-<component size="1920,1080">
+<component size="1920,961" designImage="ui://6rc7w3noh8bc14bg9z4" designImageOffsetY="-1" designImageAlpha="0" designImageLayer="1">
   <controller name="showTutorial" pages="0,,1," selected="0"/>
+  <controller name="skillDesc" pages="0,,1," selected="0"/>
   <displayList>
-    <image id="n0_incg" name="n0" src="vsy2tnovjh" fileName="Pictures/common/bgBox.png" xy="8,104" size="1905,975" pkg="msb8m4n5"/>
-    <list id="n1_incg" name="lstSkillEquiping" xy="66,484" size="102,245" scale="1.9,1.9" overflow="scroll" lineGap="9" defaultItem="ui://6rc7w3nofdnltnovh5" autoItemSize="false" autoClearItems="true">
-      <item/>
-      <item/>
-      <item/>
-    </list>
-    <list id="n2_incg" name="lstCardEquipping" xy="373,240" size="928,785" layout="flow_hz" overflow="scroll" defaultItem="ui://6rc7w3nopcqv3" autoClearItems="true">
-      <item/>
-      <item/>
-      <item/>
-      <item/>
-      <item/>
-      <item/>
-      <item/>
-      <item/>
-      <item/>
-      <item/>
-    </list>
-    <component id="n3_incg" name="btnClose" src="vsy2tnovj2" fileName="Components/btnClose.xml" xy="1813,127" pkg="msb8m4n5">
+    <image id="n25_h8bc" name="n25" src="h8bc14bg9ys" fileName="Pictures/2_PlayerInfoWin/art/background-clean.png" xy="0,0" size="1920,961"/>
+    <component id="n3_incg" name="btnClose" src="rxdy14bg9x6" fileName="Components/BtnBack.xml" xy="40,6">
       <Button title="关闭" titleFontSize="33"/>
     </component>
-    <text id="n5_incg" name="txtSkillDesc" xy="18,127" size="320,253" fontSize="34" color="#efdfbb" autoSize="shrink" strokeColor="#151922" autoClearText="true" text="技能描述技能描述技能描述技能描述技能描述技能描述技能描述技能描述技能描述技能描述技能描述技能描述技能描述技能描述技能描述技能描述技能描述"/>
-    <text id="n7_ew4m" name="txtProp" xy="1369,233" size="535,822" fontSize="22" color="#efdfbb" leading="8" ubb="true" autoSize="shrink" autoClearText="true" text="力量2：+0攻击伤害，每级+0.4攻击伤害&#xA;敏捷3：+2攻击次数，每级+0.7攻击次数  "/>
-    <text id="n12_aiaf" name="txtSkillEquipping" xy="52,412" size="232,55" fontSize="23" color="#efdfbb" align="center" vAlign="middle" leading="8" ubb="true" vars="true" autoSize="shrink" text="装备的技能({curr=1}/{max=10})"/>
-    <text id="n13_aiaf" name="txtCardEquipping" xy="385,156" size="278,78" fontSize="24" color="#efdfbb" vAlign="middle" leading="8" ubb="true" vars="true" autoSize="shrink" text="使用中的牌组({curr=1}/{max=10})"/>
-    <component id="n15_aiaf" name="n15" src="hprj2f" fileName="Components/Line.xml" xy="311,412" size="22,639"/>
-    <component id="n17_aiaf" name="n17" src="hprj2f" fileName="Components/Line.xml" xy="1337,146" size="22,907"/>
-    <component id="n18_xrqa" name="btnCheckDeck" src="fdnltnovh6" fileName="Components/btnCommon1.xml" xy="666,155" pkg="msb8m4n5">
-      <Button title="整理牌库"/>
+    <image id="n26_h8bc" name="n26" src="h8bc14bg9yk" fileName="Pictures/2_PlayerInfoWin/panels/attribute-header.png" xy="1114,206" size="508,44"/>
+    <image id="n27_h8bc" name="n27" src="h8bc14bg9yt" fileName="Pictures/2_PlayerInfoWin/panels/top-divider.png" xy="424,42" size="1314,21"/>
+    <image id="n37_mt6u" name="n37" src="h8bc14bg9yz" fileName="Pictures/2_PlayerInfoWin/panels/attributes-panel-blank.png" xy="1095,112" size="550,789"/>
+    <text id="n28_h8bc" name="n5" xy="142,12" size="278,78" fontSize="35" color="#efdfbb" vAlign="middle" leading="8" ubb="true" vars="true" autoSize="shrink" text="玩家预览"/>
+    <list id="n33_h8bc" name="lstAttr" xy="1112,250" size="515,633" overflow="scroll" defaultItem="ui://6rc7w3noh8bc14bg9z6">
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <text id="n34_h8bc" name="n4" xy="1129,211" size="167,38" fontSize="27" color="#efdfbb" vAlign="middle" leading="8" ubb="true" vars="true" autoSize="shrink" text="属性"/>
+    <text id="n35_h8bc" name="n3" xy="1301,210" size="87,38" fontSize="27" color="#efdfbb" align="center" vAlign="middle" leading="8" ubb="true" vars="true" autoSize="shrink" text="点数"/>
+    <text id="n36_h8bc" name="n2" xy="1410,209" size="205,38" fontSize="27" color="#efdfbb" vAlign="middle" leading="8" ubb="true" vars="true" autoSize="shrink" text="效果"/>
+    <image id="n38_mt6u" name="n38" src="h8bc14bg9yv" fileName="Pictures/2_PlayerInfoWin/panels/section-marker.png" xy="1112,141" size="28,31"/>
+    <text id="n39_mt6u" name="n10" xy="1152,133" size="177,42" fontSize="30" color="#efdfbb" vAlign="middle" leading="8" ubb="true" vars="true" autoSize="shrink" text="属性"/>
+    <image id="n43_mt6u" name="n43" src="h8bc14bg9yu" fileName="Pictures/2_PlayerInfoWin/panels/skills-panel-blank.png" xy="305,111" size="385,797"/>
+    <image id="n44_mt6u" name="n44" src="h8bc14bg9yv" fileName="Pictures/2_PlayerInfoWin/panels/section-marker.png" xy="327,141" size="28,31"/>
+    <text id="n45_mt6u" name="n0" xy="366,132" size="139,42" fontSize="30" color="#efdfbb" vAlign="middle" leading="8" ubb="true" vars="true" autoSize="shrink" text="技能"/>
+    <image id="n46_mt6u" name="n46" src="mt6u14bg9z7" fileName="Pictures/2_PlayerInfoWin/controls/skill-subsection-marker-hollow.png" xy="338,205" size="20,20"/>
+    <text id="n12_aiaf" name="txtSkillEquipping" xy="350,185" size="232,55" fontSize="23" color="#efdfbb" align="center" vAlign="middle" leading="8" ubb="true" vars="true" autoSize="shrink" text="装备的技能({curr=1}/{max=10})"/>
+    <image id="n47_mt6u" name="n47" src="mt6u14bg9z7" fileName="Pictures/2_PlayerInfoWin/controls/skill-subsection-marker-hollow.png" xy="339,467" size="20,20"/>
+    <text id="n48_mt6u" name="n90" xy="365,457" size="189,40" fontSize="23" color="#efdfbb" vAlign="middle" leading="8" ubb="true" vars="true" autoSize="shrink" text="拥有的技能"/>
+    <list id="n1_incg" name="lstSkillEquiping" xy="338,239" size="325,217" overflow="scroll" lineGap="9" defaultItem="ui://6rc7w3nomt6u14bg9za" autoItemSize="false" autoClearItems="true">
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <component id="n50_mt6u" name="desc" src="mt6u14bg9zd" fileName="Windows/PlayerInfoWin/SkillDesc.xml" xy="737,199">
+      <gearDisplay controller="skillDesc" pages="1"/>
     </component>
-    <component id="n19_xrqa" name="btnCheckSkill" src="fdnltnovh6" fileName="Components/btnCommon1.xml" xy="75,965" pkg="msb8m4n5">
-      <Button title="整理技能"/>
-    </component>
-    <component id="n20_esox" name="btnTurt" src="vsy2tnovj3" fileName="Components/btnHelp.xml" xy="1720,123">
+    <list id="n55_mt6u" name="lstSkillUnEquiping" xy="333,507" size="325,379" overflow="scroll" lineGap="9" defaultItem="ui://6rc7w3nomt6u14bg9za" autoItemSize="false" autoClearItems="true">
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <image id="n21_esox" name="n21" src="vsy2tnovjh" fileName="bgBox.png" xy="416,367" size="833,521">
+      <gearDisplay controller="showTutorial" pages="1"/>
+    </image>
+    <text id="n22_esox" name="n22" xy="431,385" size="794,480" fontSize="28" color="#efdfbb" autoSize="none" strokeColor="#151922" text="这里是玩家状态界面的教程&#xA;1. 玩家的技能有数量限制，未装备的技能会留在库里。&#xA;2. 玩家拥有各项属性，每个属性增加不同的能力，拥有不同的加成。&#xA;3. 加成会向下取整。比如每点力量增加0.4攻击伤害，只有3点力量时，攻击伤害才会从0提升到1。&#xA;4. 智力会增加玩家的技能栏位。">
+      <gearDisplay controller="showTutorial" pages="1"/>
+    </text>
+    <component id="n20_esox" name="btnTurt" src="vsy2tnovj3" fileName="Components/Buttons/BtnHelp.xml" xy="1747,22">
       <gearDisplay controller="showTutorial" pages="0"/>
       <Button title="教程" titleFontSize="33" controller="showTutorial" page="1"/>
     </component>
-    <component id="n23_esox" name="btnTurt1" src="vsy2tnovj3" fileName="Components/btnHelp.xml" xy="1720,123">
+    <component id="n23_esox" name="btnTurt1" src="vsy2tnovj3" fileName="Components/Buttons/BtnHelp.xml" xy="1747,22">
       <gearDisplay controller="showTutorial" pages="1"/>
       <Button title="教程" titleFontSize="33" controller="showTutorial" page="0"/>
     </component>
-    <image id="n21_esox" name="n21" src="vsy2tnovjh" fileName="Pictures/common/bgBox.png" xy="416,367" size="833,521" pkg="msb8m4n5">
-      <gearDisplay controller="showTutorial" pages="1"/>
-    </image>
-    <text id="n22_esox" name="n22" xy="431,385" size="794,480" fontSize="28" color="#efdfbb" autoSize="none" strokeColor="#151922" text="这里是玩家状态界面的教程&#xA;1. 玩家的技能与专属牌库有数量限制，多出来的会放在备用区。&#xA;2. 玩家拥有各项属性，每个属性增加不同的能力，拥有不同的加成。&#xA;3. 加成会向下取整。比如每点力量增加0.4攻击伤害，只有3点力量时，攻击伤害才会从0提升到1。&#xA;4. 智力会增加玩家的技能栏位，奇巧可以减少玩家的专属牌库栏位，帮助你更快抽到核心牌。">
-      <gearDisplay controller="showTutorial" pages="1"/>
-    </text>
+    <graph id="n56_d2kq" name="skillTips" xy="360,129" size="188,49" visible="false" type="rect"/>
+    <graph id="n58_d2kq" name="attrTips" xy="1149,131" size="138,49" visible="false" type="rect"/>
   </displayList>
 </component>

@@ -2,12 +2,15 @@
 <component size="380,560" extention="Button">
   <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
   <displayList>
-    <image id="n5_vsy2" name="n5" src="vsy2tnovjh" fileName="Pictures/common/bgBox.png" xy="0,0" size="380,460" pkg="msb8m4n5"/>
+    <image id="n5_vsy2" name="n5" src="vsy2tnovjh" fileName="Pictures/1_common/bgBox.png" xy="0,0" size="380,460"/>
     <text id="n2_aywa" name="txtName" xy="190,20" pivot="0.5,0" anchor="true" size="301,58" fontSize="36" color="#efdfbb" align="center" vAlign="middle" autoSize="shrink" strokeColor="#151922" singleLine="true" autoClearText="true" text="龙胆"/>
-    <text id="n3_aywa" name="txtCont" xy="189,270" pivot="0.5,0.5" anchor="true" size="320,350" fontSize="24" color="#efdfbb" autoSize="shrink" strokeColor="#151922" autoClearText="true" text="你的啥砀山，山当杀"/>
-    <component id="n4_cyck" name="btnViewUpgrade" src="fdnltnovh6" fileName="Components/btnCommon1.xml" xy="190,510" pivot="0.5,0.5" anchor="true" pkg="msb8m4n5">
+    <text id="n3_aywa" name="txtCont" xy="189,270" pivot="0.5,0.5" anchor="true" size="320,350" fontSize="24" color="#efdfbb" ubb="true" autoSize="shrink" strokeColor="#151922" autoClearText="true" text="你的啥砀山，山当杀"/>
+    <component id="n4_cyck" name="btnViewUpgrade" src="fdnltnovh6" fileName="Components/Buttons/BtnCommon2.xml" xy="190,510" pivot="0.5,0.5" anchor="true">
       <Button title="查看升级"/>
     </component>
+    <graph id="n6_nak2" name="n6" xy="0,0" size="379,461" type="rect" lineSize="4" lineColor="#ffffcc00" fillColor="#03ffcc00">
+      <gearDisplay controller="button" pages="1,3"/>
+    </graph>
   </displayList>
   <Button mode="Radio"/>
 </component>

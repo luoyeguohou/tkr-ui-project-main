@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1205,62" extention="Button">
+  <controller name="type" pages="0,card,1,skill,2,combat,3,event" selected="0"/>
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <displayList>
+    <image id="n0_vfxp" name="rowBackground" xy="0,0" size="1205,62" src="vfxp14bga17" fileName="Pictures/2_resultWin/unlocks/content-row-blank.png" touchable="false">
+      <gearColor controller="button" pages="1,2,3" values="#bd9e79|#e1cfad|#e1cfad" default="#ffffff"/>
+    </image>
+    <image id="n1_vfxp" name="iconCard" xy="62,1" size="71,60" src="vfxp14bga11" fileName="Pictures/2_resultWin/unlocks/type-card.png" touchable="false">
+      <gearDisplay controller="type" pages="0"/>
+    </image>
+    <image id="n2_vfxp" name="iconSkill" xy="60,2" size="74,57" src="vfxp14bga0z" fileName="Pictures/2_resultWin/unlocks/type-skill.png" touchable="false">
+      <gearDisplay controller="type" pages="1"/>
+    </image>
+    <image id="n3_vfxp" name="iconBattle" xy="61,1" size="73,59" src="vfxp14bga12" fileName="Pictures/2_resultWin/unlocks/type-battle.png" touchable="false">
+      <gearDisplay controller="type" pages="2"/>
+    </image>
+    <image id="n4_vfxp" name="iconEvent" xy="57,1" size="77,60" src="vfxp14bga10" fileName="Pictures/2_resultWin/unlocks/type-event.png" touchable="false">
+      <gearDisplay controller="type" pages="3"/>
+    </image>
+    <text id="n5_vfxp" name="txtType" xy="152,2" size="150,58" fontSize="25" color="#c6a876" align="left" vAlign="middle" autoSize="shrink" singleLine="true" text="卡牌">
+      <gearText controller="type" pages="0,1,2,3" values="卡牌|技能|战斗|事件"/>
+    </text>
+    <text id="n6_vfxp" name="title" xy="312,2" size="792,58" fontSize="28" color="#efdfbb" align="left" vAlign="middle" autoSize="shrink" singleLine="true" text="拼点卡牌"/>
+    <text id="n7_vfxp" name="txtInspect" xy="984,2" size="150,58" fontSize="23" color="#e3c493" align="right" vAlign="middle" autoSize="shrink" singleLine="true" text="查看描述" underline="true">
+      <gearDisplay controller="type" pages="0,1"/>
+    </text>
+    <image id="n8_vfxp" name="inspect" xy="1144,11" size="38,40" src="vfxp14bga16" fileName="Pictures/2_resultWin/unlocks/inspect.png" touchable="false">
+      <gearDisplay controller="type" pages="0,1"/>
+    </image>
+  </displayList>
+  <Button title="拼点卡牌"/>
+</component>

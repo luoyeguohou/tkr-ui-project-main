@@ -1,25 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
 <component size="997,571">
   <displayList>
-    <image id="n30_mjv1" name="n30" src="vsy2tnovjh" fileName="bgBox.png" pkg="msb8m4n5" xy="0,0" size="658,126"/>
-    <image id="n31_mjv1" name="n31" src="vsy2tnovjh" fileName="bgBox.png" pkg="msb8m4n5" xy="11,139" size="633,105"/>
+    <image id="n30_mjv1" name="n30" src="vsy2tnovjh" fileName="bgBox.png" xy="0,0" size="658,126"/>
+    <image id="n31_mjv1" name="n31" src="vsy2tnovjh" fileName="bgBox.png" xy="11,139" size="633,105"/>
     <text id="n28_mjv1" name="inpAddress" xy="15,152" size="643,75" fontSize="50" color="#efdfbb" align="center" autoSize="shrink" strokeColor="#151922" text="战斗预览" input="true"/>
     <text id="n29_mjv1" name="inpPort" xy="12,13" size="635,94" fontSize="50" color="#efdfbb" align="center" vAlign="middle" autoSize="shrink" strokeColor="#151922" text="战斗预览" input="true"/>
-    <component id="n32_mjv1" name="btnConnect" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" pkg="msb8m4n5" xy="42,269">
+    <component id="n32_mjv1" name="btnConnect" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" xy="42,269">
       <Button title="连接服务器"/>
     </component>
-    <component id="n33_mjv1" name="btnHost" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" pkg="msb8m4n5" xy="315,275">
+    <component id="n33_mjv1" name="btnHost" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" xy="315,275">
       <Button title="本机开服并连接"/>
     </component>
-    <component id="n34_mjv1" name="btnCreateRoom" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" pkg="msb8m4n5" xy="688,264">
+    <component id="n34_mjv1" name="btnCreateRoom" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" xy="688,264">
       <Button title="创建房间"/>
     </component>
-    <image id="n35_mjv1" name="n36" src="vsy2tnovjh" fileName="bgBox.png" pkg="msb8m4n5" xy="0,370" size="633,105"/>
+    <image id="n35_mjv1" name="n36" src="vsy2tnovjh" fileName="bgBox.png" xy="0,370" size="633,105"/>
     <text id="n36_mjv1" name="inpRoomId" xy="4,383" size="643,75" fontSize="50" color="#efdfbb" align="center" autoSize="shrink" strokeColor="#151922" text="战斗预览" input="true"/>
-    <component id="n37_mjv1" name="btnJoinRoom" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" pkg="msb8m4n5" xy="33,494">
+    <component id="n37_mjv1" name="btnJoinRoom" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" xy="33,494">
       <Button title="加入房间"/>
     </component>
-    <component id="n38_mjv1" name="btnContinue" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" pkg="msb8m4n5" xy="378,489">
+    <component id="n38_mjv1" name="btnContinue" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" xy="378,489">
       <Button title="房主继续多人存档"/>
     </component>
   </displayList>

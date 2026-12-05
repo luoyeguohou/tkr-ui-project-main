@@ -27,6 +27,8 @@ function genCode(handler) {
     let classes = handler.CollectClasses(settings.ignoreNoname, settings.ignoreNoname, null);
     handler.SetupCodeFolder(exportCodePath, "cs"); //check if target folder exists, and delete old files
     let getMemberByName = settings.getMemberByName;
+    // These Lua and multiplayer views own their layers and close handlers.
+    const managedRoots = new Set(["UI_CampfireWin", "UI_SmallCampfireWin", "UI_TutorialMapWin"]);
     let classCnt = classes.Count;
     let writer = new CodeWriter_1.default();
     for (let i = 0; i < classCnt; i++) {
@@ -38,7 +40,7 @@ function genCode(handler) {
         writer.writeln();
         writer.writeln('namespace %s', namespaceName);
         writer.startBlock();
-        if(classInfo.className.includes("Win")){
+        if (classInfo.superClassName === "GComponent" && classInfo.className.endsWith("Win") && !managedRoots.has(classInfo.className)) {
             writer.writeln('public partial class %s : %s', classInfo.className, "FairyWindow");
         }else{
             writer.writeln('public partial class %s : %s', classInfo.className, classInfo.superClassName);

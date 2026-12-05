@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="574,91" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <displayList>
+    <image id="n0_opdg" name="bgNormal" src="lc4f1uw4wmk" fileName="Pictures/2_openingDialogWin/controls/option-normal-blank.png" xy="0,0" touchable="false">
+      <gearDisplay controller="button" pages="0"/>
+    </image>
+    <image id="n1_opdg" name="markNormal" src="lc4f1uw4wmm" fileName="Pictures/2_openingDialogWin/controls/option-marker-normal.png" xy="27,16" touchable="false">
+      <gearDisplay controller="button" pages="0"/>
+    </image>
+    <image id="n2_opdg" name="bgSelected" src="lc4f1uw4wmj" fileName="Pictures/2_openingDialogWin/controls/option-selected-blank.png" xy="0,0" touchable="false">
+      <gearDisplay controller="button" pages="1,2,3"/>
+    </image>
+    <image id="n3_opdg" name="markSelected" src="lc4f1uw4wml" fileName="Pictures/2_openingDialogWin/controls/option-marker-selected.png" xy="27,16" touchable="false">
+      <gearDisplay controller="button" pages="1,2,3"/>
+    </image>
+    <text id="n4_opdg" name="title" xy="74,14" size="445,56" text="选项" touchable="false" fontSize="36" color="#f1d7a4" autoSize="shrink" vAlign="middle"/>
+  </displayList>
+  <Button mode="Radio"/>
+</component>

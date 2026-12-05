@@ -42,7 +42,7 @@ function genCode(handler: FairyEditor.PublishHandler) {
         writer.writeln();
         writer.writeln('namespace %s', namespaceName);
         writer.startBlock();
-        if(classInfo.className.includes("Win")){
+        if (classInfo.superClassName === "GComponent" && classInfo.className.endsWith("Win")) {
             writer.writeln('public partial class %s : %s', classInfo.className, "FairyWindow");
         }else{
             writer.writeln('public partial class %s : %s', classInfo.className, classInfo.superClassName);

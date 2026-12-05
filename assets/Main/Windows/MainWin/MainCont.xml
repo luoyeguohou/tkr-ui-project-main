@@ -1,36 +1,41 @@
 <?xml version="1.0" encoding="utf-8"?>
-<component size="1920,1080">
+<component size="1920,1080" designImage="ui://6rc7w3nosqwi14bg9xs" designImageAlpha="0">
   <controller name="hasOldGame" pages="0,,1," selected="0"/>
+  <controller name="language" pages="0,chinese,1,english" selected="0"/>
   <displayList>
-    <component id="n0_ar7m" name="btnPlay" src="fdnltnovh6" fileName="Components/btnCommon1.xml" xy="163,387" pkg="msb8m4n5">
-      <Button title="开始游戏"/>
-    </component>
-    <component id="n1_ar7m" name="btnSetting" src="fdnltnovh6" fileName="Components/btnCommon1.xml" xy="160,649" pkg="msb8m4n5">
-      <Button title="设置"/>
-    </component>
-    <component id="n2_ar7m" name="btnQuit" src="fdnltnovh6" fileName="Components/btnCommon1.xml" xy="160,746" pkg="msb8m4n5">
-      <Button title="退出"/>
-    </component>
-    <component id="n3_ar7m" name="btnContinue" src="fdnltnovh6" fileName="Components/btnCommon1.xml" xy="166,304" pkg="msb8m4n5">
-      <gearDisplay controller="hasOldGame" pages="1"/>
-      <Button title="继续游戏"/>
-    </component>
-    <text id="n4_ar7m" name="n4" xy="378,43" size="1164,170" fontSize="112" color="#efdfbb" align="center" vAlign="middle" autoSize="none" bold="true" strokeColor="#151922" strokeSize="3" text="弑神之路"/>
-    <component id="n5_hprj" name="btnLibrary" src="fdnltnovh6" fileName="Components/btnCommon1.xml" xy="1621,885" pkg="msb8m4n5">
-      <Button title="资料"/>
-    </component>
-    <component id="n8_fkqv" name="btnChinese" src="jlk11d" fileName="Components/SelectableNormalButton.xml" xy="160,927" size="160,42">
-      <Button title="简体中文"/>
-    </component>
-    <component id="n9_fkqv" name="btnEnglish" src="jlk11d" fileName="Components/SelectableNormalButton.xml" xy="346,925" size="160,42">
-      <Button title="English"/>
-    </component>
-    <text id="n10_e01k" name="txtResult" xy="919,50" size="943,789" touchable="false" fontSize="12" autoSize="none" text="" input="true"/>
-    <component id="n11_mjv1" name="btnMultiplayer" src="fdnltnovh6" fileName="Components/btnCommon1.xml" xy="161,557" pkg="msb8m4n5">
+    <component id="n11_mjv1" name="btnMultiplayer" src="sqwi14bg9xt" fileName="Windows/MainWin/BtnMain.xml" xy="120,496">
       <Button title="多人游戏"/>
     </component>
-    <component id="n12_lp7w" name="btnTutorial" src="fdnltnovh6" fileName="Components/btnCommon1.xml" xy="161,468" pkg="msb8m4n5">
+    <component id="n5_hprj" name="btnLibrary" src="sqwi14bg9xt" fileName="Windows/MainWin/BtnMain.xml" xy="1628,959" size="169,55">
+      <Button title="资料"/>
+    </component>
+    <component id="n3_ar7m" name="btnContinue" src="sqwi14bg9xt" fileName="Windows/MainWin/BtnMain.xml" xy="117,299">
+      <gearDisplay controller="hasOldGame" pages="1"/>
+      <Button title="继续"/>
+    </component>
+    <component id="n2_ar7m" name="btnQuit" src="sqwi14bg9xt" fileName="Windows/MainWin/BtnMain.xml" xy="119,633">
+      <Button title="退出"/>
+    </component>
+    <component id="n1_ar7m" name="btnSetting" src="sqwi14bg9xt" fileName="Windows/MainWin/BtnMain.xml" xy="119,566">
+      <Button title="设置"/>
+    </component>
+    <component id="n0_ar7m" name="btnPlay" src="sqwi14bg9xt" fileName="Windows/MainWin/BtnMain.xml" xy="118,365">
+      <Button title="开始游戏"/>
+    </component>
+    <component id="n12_lp7w" name="btnTutorial" src="sqwi14bg9xt" fileName="Windows/MainWin/BtnMain.xml" xy="118,433">
       <Button title="教程"/>
     </component>
+    <component id="n8_fkqv" name="btnChinese" src="sqwi14bg9xu" fileName="Windows/MainWin/BtnMainI18n.xml" xy="114,968" size="106,40">
+      <Button title="简体中文" titleFontSize="23"/>
+    </component>
+    <component id="n9_fkqv" name="btnEnglish" src="sqwi14bg9xu" fileName="Windows/MainWin/BtnMainI18n.xml" xy="237,968" size="109,38">
+      <Button title="English" titleColor="#eae1c8" titleFontSize="21"/>
+    </component>
+    <text id="n10_e01k" name="txtResult" xy="919,50" size="943,789" touchable="false" fontSize="12" autoSize="none" text="" input="true"/>
+    <loader id="n14_sqwi" name="n14" xy="83,84" size="571,185" url="ui://6rc7w3nosqwi14bg9xo" fill="scale">
+      <gearIcon controller="language" pages="1" values="ui://6rc7w3no81t314bga04" default="ui://6rc7w3nosqwi14bg9xo"/>
+    </loader>
+    <graph id="n15_sqwi" name="n15" xy="123,959" size="229,2" type="rect" lineSize="0" fillColor="#ffeae1c8"/>
+    <graph id="n16_sqwi" name="n16" xy="126,252" size="388,2" type="rect" lineSize="0" fillColor="#ffeae1c8"/>
   </displayList>
 </component>

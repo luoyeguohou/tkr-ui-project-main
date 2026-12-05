@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="43,43">
+  <controller name="camp" pages="0,p1,1,p2,2,p3,3,p4,4,normal_enemy,5,elite" selected="5"/>
+  <displayList>
+    <loader id="n36_rxdy" name="n36" xy="0,0" size="43,43" url="ui://6rc7w3nohke214bg9ul" align="center" vAlign="middle">
+      <gearDisplay controller="camp" pages="0,1,2,3,5"/>
+      <gearIcon controller="camp" pages="1,2,3,5" values="ui://6rc7w3nohke214bg9wl|ui://6rc7w3nohke214bg9wk|ui://6rc7w3nohke214bg9wj|ui://6rc7w3nohke214bg9ul" default="ui://6rc7w3nohke214bg9wm"/>
+    </loader>
+  </displayList>
+</component>

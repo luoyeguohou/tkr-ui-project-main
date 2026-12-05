@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="155,155">
+  <controller name="type" exported="true" pages="1,combat,2,elite,3,event,0,campfire,4,boss" selected="0"/>
+  <displayList>
+    <loader id="n2_hprj" name="n2" xy="0,0" size="155,155" url="ui://6rc7w3notfqttnovkc" align="center" vAlign="middle" fill="scale">
+      <gearIcon controller="type" pages="1,2,3,0,4" values="ui://6rc7w3notfqttnovkc|ui://6rc7w3notfqttnovkd|ui://6rc7w3notfqttnovke|ui://6rc7w3nosqwitnovkb|ui://6rc7w3notfqttnovkf"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </loader>
+  </displayList>
+</component>

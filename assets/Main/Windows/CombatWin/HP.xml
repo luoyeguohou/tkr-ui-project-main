@@ -1,27 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
-<component size="201,32">
-  <controller name="type" pages="0,lst,1,text" selected="1"/>
+<component size="209,47" extention="ProgressBar" designImage="ui://6rc7w3nohke214bg9ww" designImageOffsetX="-367" designImageOffsetY="-275" designImageAlpha="73">
+  <controller name="hasArmor" pages="0,,1," selected="0"/>
   <displayList>
-    <text id="n15_pcqv" name="txtHp" xy="120,-3" size="74,37" fontSize="21" color="#d32e3e" align="center" vAlign="middle" vars="true" autoSize="none" strokeColor="#151922" text="X{num=18}/{max=18}">
-      <gearDisplay controller="type" pages="1"/>
+    <text id="n15_pcqv" name="txtHp" xy="22,-13" size="74,43" fontSize="30" color="#3ea068" vAlign="middle" vars="true" autoSize="none" bold="true" strokeColor="#91ffffff" strokeSize="2" text="{num=8}/{max=10}"/>
+    <text id="n25_109um" name="txtArmor" xy="95,-5" size="53,30" fontSize="21" color="#8abdd0" vAlign="middle" vars="true" autoSize="none" strokeColor="#151922" text="{num=18}">
+      <gearDisplay controller="hasArmor" pages="1"/>
     </text>
-    <list id="n23_109um" name="lstHp" xy="0,0" size="201,33" layout="row" defaultItem="ui://6rc7w3nolvf7tnovim" autoItemSize="false" align="center" vAlign="middle">
-      <gearDisplay controller="type" pages="0"/>
-      <item/>
-      <item/>
-      <item/>
-      <item/>
-      <item/>
-      <item/>
-    </list>
-    <text id="n25_109um" name="txtArmor" xy="30,0" size="53,30" fontSize="21" color="#8abdd0" align="center" vAlign="middle" vars="true" autoSize="none" strokeColor="#151922" text="X{num=18}">
-      <gearDisplay controller="type" pages="1"/>
-    </text>
-    <image id="n26_109um" name="n26" src="fdnltnovgb" fileName="Pictures/icon/iconHp1.png" xy="84,-1">
-      <gearDisplay controller="type" pages="1"/>
-    </image>
-    <image id="n27_109um" name="n27" src="h2rntnovi2" fileName="Pictures/icon/iconShield1.png" xy="-1,-2">
-      <gearDisplay controller="type" pages="1"/>
+    <image id="n28_hke2" name="n28" src="hke214bg9wf" fileName="Pictures/Formal/conbat/bgBarHP.png" xy="-1,22"/>
+    <image id="n29_hke2" name="bar" src="hke214bg9we" fileName="Pictures/Formal/conbat/bgBarHP_self.png" xy="4,27"/>
+    <image id="n32_hke2" name="n32" src="hke214bg9uj" fileName="Pictures/Formal/conbat/iconHP_self.png" xy="1,0"/>
+    <image id="n33_hke2" name="n33" src="hke214bg9ui" fileName="Pictures/Formal/conbat/iconShield.png" xy="80,0" size="16,21">
+      <gearDisplay controller="hasArmor" pages="1"/>
     </image>
   </displayList>
+  <ProgressBar titleType="valueAndmax"/>
 </component>

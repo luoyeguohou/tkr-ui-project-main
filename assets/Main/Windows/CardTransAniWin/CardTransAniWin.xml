@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1920,1080" opaque="false">
+  <displayList>
+    <list id="n6_hqaj" name="lstCard" xy="0,0" size="1920,1080" layout="flow_hz" overflow="scroll" colGap="17" defaultItem="ui://6rc7w3nohqaj14bga0o" align="center" vAlign="middle">
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+  </displayList>
+</component>

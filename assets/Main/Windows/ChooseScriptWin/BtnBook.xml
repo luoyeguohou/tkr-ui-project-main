@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="100,312" pivot="0.5,0.5" extention="Button" designImage="ui://6rc7w3noyzg714bg9yi" designImageOffsetX="-741" designImageOffsetY="-271" designImageAlpha="3">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <displayList>
+    <image id="n0_yzg7" name="n0" src="yzg714bg9y8" fileName="Pictures/2_chooseScript/fallen-god.png" xy="0,0">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <text id="n1_yzg7" name="title" xy="73,46" size="186,49" rotation="90" fontSize="23" color="#fab451" align="center" vAlign="middle" autoSize="shrink" bold="true" autoClearText="true" text="堕落之神"/>
+  </displayList>
+  <Button mode="Radio" downEffect="scale" downEffectValue="1.2"/>
+</component>

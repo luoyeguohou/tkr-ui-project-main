@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="513,43" designImage="ui://6rc7w3noh8bc14bg9z4" designImageOffsetX="-1375" designImageOffsetY="-253" designImageLayer="1">
+  <controller name="type" pages="0,odd,1,even" selected="0"/>
+  <displayList>
+    <image id="n29_h8bc" name="n29" src="h8bc14bg9z1" fileName="Pictures/2_PlayerInfoWin/panels/attribute-row-dark.png" xy="0,0" size="512,42"/>
+    <text id="n30_h8bc" name="txtName" xy="20,5" size="125,32" fontSize="22" color="#efdfbb" vAlign="middle" leading="8" ubb="true" vars="true" autoSize="shrink" text="玩家预览"/>
+    <text id="n31_h8bc" name="txtNum" xy="192,6" size="79,32" fontSize="22" color="#efdfbb" align="center" vAlign="middle" leading="8" ubb="true" vars="true" autoSize="shrink" text="1"/>
+    <text id="n32_h8bc" name="txtEffect" xy="283,6" size="218,32" fontSize="22" color="#efdfbb" align="center" vAlign="middle" leading="8" ubb="true" vars="true" autoSize="shrink" text="Attack Damage 0"/>
+  </displayList>
+</component>

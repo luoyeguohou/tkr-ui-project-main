@@ -10,11 +10,11 @@
       <gearDisplay controller="hide" pages="0"/>
       <relation target="" sidePair="center-center,middle-middle"/>
     </component>
-    <component id="n5_109um" name="n0" src="fdnltnovh6" fileName="Components/btnCommon1.xml" xy="-85,482" controller="color,2" pkg="msb8m4n5">
+    <component id="n5_109um" name="n0" src="fdnltnovh6" fileName="Components/btnCommon1.xml" xy="-85,482" controller="color,2">
       <gearDisplay controller="hide" pages="1"/>
       <Button title="    显示" titleFontSize="30" controller="hide" page="0"/>
     </component>
-    <component id="n6_109um" name="n1" src="fdnltnovh6" fileName="Components/btnCommon1.xml" xy="-85,482" controller="color,2" pkg="msb8m4n5">
+    <component id="n6_109um" name="n1" src="fdnltnovh6" fileName="Components/btnCommon1.xml" xy="-85,482" controller="color,2">
       <gearDisplay controller="hide" pages="0"/>
       <Button title="    隐藏" titleFontSize="30" controller="hide" page="1"/>
     </component>

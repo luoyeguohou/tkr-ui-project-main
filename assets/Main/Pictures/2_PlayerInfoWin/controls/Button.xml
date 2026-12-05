@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="241,49" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <displayList>
+    <image id="n0_mt6u" name="n0" src="h8bc14bg9yo" fileName="Pictures/2_PlayerInfoWin/controls/organize-deck-blank.png" xy="0,0">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <text id="n1_mt6u" name="title" xy="31,7" size="182,37" fontSize="24" color="#ffffff" align="center" vAlign="middle" autoSize="none" text="名称"/>
+  </displayList>
+  <Button/>
+</component>

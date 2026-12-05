@@ -1,18 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
-<component size="1920,1080">
+<component size="1920,1080" designImage="ui://6rc7w3now7of14bg9x3">
   <displayList>
-    <image id="n28_vsy2" name="n28" src="vsy2tnovjh" fileName="Pictures/common/bgBox.png" xy="30,93" size="1860,975" pkg="msb8m4n5"/>
-    <list id="n23_xrqa" name="lstEnemy" xy="128,240" size="1694,787" layout="row" overflow="scroll" defaultItem="ui://6rc7w3noxrqatnovfp" autoItemSize="false" align="center">
+    <component id="n25_xrqa" name="btnAdjust" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" xy="1762,1024" pivot="0.5,0.5" anchor="true">
+      <Button title="整理技能"/>
+    </component>
+    <component id="n30_rxdy" name="btnStart" src="rxdy14bg9x6" fileName="Components/BtnBack.xml" xy="44,44"/>
+    <text id="n31_rxdy" name="n31" xy="150,66" size="161,51" fontSize="36" color="#ffffff" autoSize="none" text="查看详情"/>
+    <list id="n37_rxdy" name="lstUnits" xy="57,127" size="311,909" overflow="scroll" defaultItem="ui://6rc7w3norxdy14bg9x7" autoItemSize="false" vAlign="middle">
+      <item/>
+      <item/>
+      <item/>
+      <item/>
       <item/>
       <item/>
       <item/>
     </list>
-    <text id="n24_xrqa" name="txtCont" xy="453,136" size="949,75" fontSize="48" color="#efdfbb" align="center" autoSize="shrink" strokeColor="#151922" text="战斗预览"/>
-    <component id="n25_xrqa" name="btnAdjust" src="fdnltnovh6" fileName="Components/btnCommon1.xml" xy="1740,901" pivot="0.5,0.5" anchor="true" pkg="msb8m4n5">
-      <Button title="整理牌组技能"/>
+    <loader id="n38_rxdy" name="icon" xy="569,332" size="346,428" url="ui://6rc7w3nofdnltnovh2" align="center" vAlign="middle" fill="scale"/>
+    <component id="n39_gtmv" name="hpBar" src="pcqv6" fileName="Windows/CombatWin/HP.xml" xy="633,272">
+      <ProgressBar value="50" max="100"/>
     </component>
-    <component id="n26_xrqa" name="btnStart" src="fdnltnovh6" fileName="Components/btnCommon1.xml" xy="1740,985" pivot="0.5,0.5" anchor="true" controller="color,2" pkg="msb8m4n5">
-      <Button title="开始战斗"/>
-    </component>
+    <component id="n40_gtmv" name="camp" src="gtmv14bg9x9" fileName="Components/Camp.xml" xy="647,774"/>
+    <text id="n41_gtmv" name="txtName" xy="688,772" size="218,47" fontSize="32" color="#ffffff" autoSize="none" autoClearText="true" text="阴影之王"/>
+    <text id="n42_gtmv" name="txtDesc" xy="455,821" size="583,64" fontSize="23" color="#ffffff" autoSize="none" autoClearText="true" text="诞生于神之王座的怪物"/>
+    <component id="n43_gtmv" name="btnDeck" src="h2rntnovi5" fileName="Components/IconInfo.xml" xy="1513,994" controller="type,1"/>
+    <component id="n44_gtmv" name="btnInfo" src="vsy2tnovjg" fileName="Components/Buttons/BtnInfo.xml" xy="837,273"/>
+    <list id="n50_gtmv" name="lstSkills" xy="1083,93" size="670,893" overflow="scroll" defaultItem="ui://6rc7w3nogtmv14bg9xa">
+      <item/>
+      <item/>
+      <item/>
+    </list>
   </displayList>
 </component>

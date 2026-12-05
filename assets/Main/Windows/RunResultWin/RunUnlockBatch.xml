@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1205,54" extention="Button" opaque="false">
+  <displayList>
+    <image id="n0_vfxp" name="badge" xy="526,1" size="166,48" src="vfxp14bga18" fileName="Pictures/2_resultWin/unlocks/batch-badge-blank.png" touchable="false"/>
+    <text id="n1_vfxp" name="title" xy="547,5" size="124,39" fontSize="26" color="#efdfbb" align="center" vAlign="middle" autoSize="shrink" singleLine="true" text="拼点" bold="true"/>
+  </displayList>
+  <Button title="拼点"/>
+</component>

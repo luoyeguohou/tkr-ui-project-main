@@ -1,0 +1,308 @@
+{
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "layers": {
+    "type-card": {
+      "file": "unlocks/type-card.png",
+      "x": 415,
+      "y": 598,
+      "width": 71,
+      "height": 60
+    },
+    "type-skill": {
+      "file": "unlocks/type-skill.png",
+      "x": 413,
+      "y": 662,
+      "width": 74,
+      "height": 57
+    },
+    "type-battle": {
+      "file": "unlocks/type-battle.png",
+      "x": 414,
+      "y": 723,
+      "width": 73,
+      "height": 59
+    },
+    "type-event": {
+      "file": "unlocks/type-event.png",
+      "x": 410,
+      "y": 785,
+      "width": 77,
+      "height": 60
+    },
+    "inspect": {
+      "file": "unlocks/inspect.png",
+      "x": 1497,
+      "y": 605,
+      "width": 38,
+      "height": 40
+    },
+    "result-divider": {
+      "file": "frames/result-divider.png",
+      "x": 528,
+      "y": 126,
+      "width": 865,
+      "height": 26
+    },
+    "xp-milestone": {
+      "file": "xp/milestone.png",
+      "x": 815,
+      "y": 351,
+      "width": 25,
+      "height": 70,
+      "position": "thresholdXP / barUnlockXp.max"
+    },
+    "background": {
+      "file": "art/mountain-background.png",
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080
+    },
+    "main-panel": {
+      "file": "frames/main-panel.png",
+      "x": 264,
+      "y": 172,
+      "width": 1393,
+      "height": 877,
+      "scale9": {
+        "left": 24,
+        "top": 24,
+        "right": 24,
+        "bottom": 24
+      }
+    },
+    "unlock-panel": {
+      "file": "unlocks/list-panel.png",
+      "x": 319,
+      "y": 486,
+      "width": 1283,
+      "height": 438,
+      "scale9": {
+        "left": 24,
+        "top": 24,
+        "right": 24,
+        "bottom": 24
+      }
+    },
+    "result-brush-defeat": {
+      "file": "art/result-brush-defeat.png",
+      "x": 620,
+      "y": 1,
+      "width": 640,
+      "height": 136
+    },
+    "xp-track": {
+      "file": "xp/track.png",
+      "x": 370,
+      "y": 361,
+      "width": 1180,
+      "height": 61,
+      "includesFrame": true
+    },
+    "xp-frame": {
+      "file": "xp/frame.png",
+      "x": 370,
+      "y": 361,
+      "width": 1180,
+      "height": 61,
+      "optional": true
+    },
+    "xp-fill": {
+      "file": "xp/fill.png",
+      "x": 384,
+      "y": 374,
+      "width": 1154,
+      "height": 38,
+      "fillMethod": "horizontal",
+      "previewPercent": 0.6,
+      "clipByTrack": true
+    },
+    "batch-badge": {
+      "file": "unlocks/batch-badge-blank.png",
+      "x": 879,
+      "y": 542,
+      "width": 166,
+      "height": 48
+    },
+    "list-row": {
+      "file": "unlocks/content-row-blank.png",
+      "x": 353,
+      "y": 595,
+      "width": 1205,
+      "height": 62,
+      "repeatY": [
+        657,
+        719,
+        781
+      ]
+    },
+    "notice-divider": {
+      "file": "unlocks/notice-divider.png",
+      "x": 567,
+      "y": 878,
+      "width": 210,
+      "height": 10,
+      "repeatAt": {
+        "x": 1143,
+        "y": 878
+      }
+    },
+    "unlock-title-ornament": {
+      "file": "unlocks/title-ornament.png",
+      "x": 487,
+      "y": 505,
+      "width": 950,
+      "height": 31
+    },
+    "confirm-button": {
+      "file": "controls/confirm-button-blank.png",
+      "x": 736,
+      "y": 944,
+      "width": 448,
+      "height": 85,
+      "scale9": {
+        "left": 24,
+        "top": 16,
+        "right": 24,
+        "bottom": 16
+      }
+    },
+    "scroll-track": {
+      "file": "controls/scroll-track.png",
+      "x": 1567,
+      "y": 586,
+      "width": 20,
+      "height": 270,
+      "stretch": "vertical"
+    },
+    "scroll-thumb": {
+      "file": "controls/scroll-thumb.png",
+      "x": 1570,
+      "y": 591,
+      "width": 14,
+      "height": 123
+    },
+    "all-unlocked-mark": {
+      "file": "unlocks/all-unlocked-mark.png",
+      "x": 745,
+      "y": 579,
+      "width": 92,
+      "height": 101,
+      "optional": true
+    },
+    "xp-mask": {
+      "file": "xp/fill-mask.png",
+      "x": 384,
+      "y": 374,
+      "width": 1154,
+      "height": 38,
+      "optional": true,
+      "usage": "mask clipped within xp track"
+    }
+  },
+  "drawOrder": [
+    "background",
+    "main-panel",
+    "result-brush-defeat",
+    "result-divider",
+    "xp-track",
+    "xp-fill",
+    "xp-milestone",
+    "unlock-panel",
+    "unlock-title-ornament",
+    "batch-badge",
+    "list-row",
+    "notice-divider",
+    "type-card",
+    "type-skill",
+    "type-battle",
+    "type-event",
+    "inspect",
+    "scroll-track",
+    "scroll-thumb",
+    "confirm-button"
+  ],
+  "textOwnedByFairyGUI": true,
+  "xp": {
+    "min": 0,
+    "max": 50,
+    "value": 30,
+    "thresholds": [
+      20
+    ],
+    "fill": "xp-fill",
+    "frame": "xp-frame",
+    "mask": "xp-mask",
+    "milestone": "xp-milestone",
+    "fillMode": "horizontal-clipping",
+    "fillLocalPosition": {
+      "x": 14,
+      "y": 13
+    }
+  },
+  "textSlots": {
+    "txtResult": {
+      "x": 480,
+      "y": 0,
+      "width": 960,
+      "height": 136
+    },
+    "txtScenario": {
+      "x": 620,
+      "y": 158,
+      "width": 680,
+      "height": 46
+    },
+    "txtProgress": {
+      "x": 620,
+      "y": 207,
+      "width": 680,
+      "height": 40
+    },
+    "txtXpGain": {
+      "x": 420,
+      "y": 270,
+      "width": 1080,
+      "height": 84
+    },
+    "txtXpTotal": {
+      "x": 400,
+      "y": 430,
+      "width": 470,
+      "height": 42
+    },
+    "txtNextUnlock": {
+      "x": 940,
+      "y": 430,
+      "width": 600,
+      "height": 42
+    },
+    "txtUnlockHeading": {
+      "x": 500,
+      "y": 495,
+      "width": 920,
+      "height": 48
+    },
+    "txtBatchName": {
+      "x": 902,
+      "y": 547,
+      "width": 123,
+      "height": 39
+    },
+    "txtUnlockNotice": {
+      "x": 540,
+      "y": 862,
+      "width": 840,
+      "height": 42
+    },
+    "btnConfirmTitle": {
+      "x": 762,
+      "y": 952,
+      "width": 396,
+      "height": 65
+    }
+  }
+}

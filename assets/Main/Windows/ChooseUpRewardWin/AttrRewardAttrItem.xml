@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1004,44" designImage="ui://6rc7w3no81t314bg9zz" designImageOffsetX="-851" designImageOffsetY="-299" designImageAlpha="21" designImageLayer="1">
+  <controller name="type" pages="0,odd,1,even" selected="0"/>
+  <displayList>
+    <loader id="n62_81t3" name="n62" xy="0,0" size="1004,44" url="ui://6rc7w3no81t314bg9zl" fill="scaleFree">
+      <gearIcon controller="type" pages="1" values="ui://6rc7w3no81t314bg9zk" default="ui://6rc7w3no81t314bg9zl"/>
+    </loader>
+    <text id="n63_81t3" name="txtAttr" xy="24,7" size="177,34" fontSize="20" color="#f3e8bf" vAlign="middle" autoSize="none" autoClearText="true" text="Strength"/>
+    <text id="n64_81t3" name="txtNum" xy="334,5" size="120,38" fontSize="27" color="#f3e8bf" align="center" vAlign="middle" autoSize="none" autoClearText="true" text="0"/>
+    <text id="n65_81t3" name="txtAddon" xy="512,6" size="120,38" fontSize="27" color="#f3e8bf" align="center" vAlign="middle" autoSize="none" autoClearText="true" text="--"/>
+    <text id="n66_81t3" name="txtCont" xy="652,3" size="349,38" fontSize="27" color="#f3e8bf" vAlign="middle" autoSize="shrink" singleLine="true" autoClearText="true" text="Attack Damage 0"/>
+  </displayList>
+</component>

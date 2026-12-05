@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="210,334">
+  <displayList>
+    <component id="n0_hqaj" name="card" src="hke214bg9wv" fileName="Components/CardNew.xml" xy="105,167" pivot="0.5,0.5" anchor="true" touchable="false"/>
+  </displayList>
+  <transition name="idle">
+    <item time="0" type="ColorFilter" target="n0_hqaj" value="0,0,0,0"/>
+    <item time="0" type="Scale" target="n0_hqaj" tween="true" startValue="1,1" endValue="1.18,1.18" duration="10" ease="Quad.Out"/>
+    <item time="2" type="ColorFilter" target="n0_hqaj" tween="true" startValue="0,0,0,0" endValue="1,0,0,0" duration="8" ease="Quad.In"/>
+    <item time="12" type="Scale" target="n0_hqaj" value="1.18,1.18" label="changeCard"/>
+    <item time="14" type="ColorFilter" target="n0_hqaj" tween="true" startValue="1,0,0,0" endValue="0,0,0,0" duration="8" ease="Quad.Out"/>
+    <item time="14" type="Scale" target="n0_hqaj" tween="true" startValue="1.18,1.18" endValue="1,1" duration="10" ease="Quad.Out"/>
+  </transition>
+</component>
