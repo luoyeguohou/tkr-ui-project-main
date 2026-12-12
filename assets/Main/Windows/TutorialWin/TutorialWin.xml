@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1920,1080" opaque="true">
+  <displayList>
+    <image id="overlayMask" name="overlayMask" src="6ek11xkf8do" fileName="Pictures/2_tutorialOverlay/assets/overlay-mask.png" xy="0,0" size="1920,1080" touchable="false">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+    <component id="cont" name="cont" src="6ek11xkf8e6" fileName="Windows/TutorialWin/TutorialPanel.xml" xy="309,84">
+      <relation target="" sidePair="center-center,middle-middle"/>
+    </component>
+  </displayList>
+</component>

@@ -9,7 +9,7 @@
     <graph id="n85_gie4" name="handsEnd" xy="1867,126" pivot="0.5,0.5" anchor="true" size="100,100" visible="false" touchable="false" type="rect" lineSize="2" lineColor="#ff987744" fillColor="#f0262932" corner="8">
       <relation target="" sidePair="right-right"/>
     </graph>
-    <image id="n99_701g" name="n99" src="vsy2tnovjh" fileName="bgBox.png" xy="420,-196" size="1082,114">
+    <image id="n99_701g" name="n99" src="vsy2tnovjh" fileName="Pictures/1_common/bgBox.png" xy="420,-196" size="1082,114">
       <gearDisplay controller="choosingCard" pages="1"/>
       <gearXY controller="longChoice" pages="0,1" values="420,-196|669,-373"/>
       <gearSize controller="longChoice" pages="0,1" values="1082,114,1,1|586,323,1,1"/>
@@ -30,11 +30,11 @@
       <item/>
       <item/>
     </list>
-    <image id="n96_vsy2" name="mask1" src="vsy2tnovir" fileName="Pictures/common/line01.png" xy="960,420" pivot="0.5,1" anchor="true" size="1920,420" alpha="0.8" color="#000000">
+    <image id="n96_vsy2" name="mask1" src="vsy2tnovir" fileName="Pictures/1_common/line01.png" xy="960,420" pivot="0.5,1" anchor="true" size="1920,420" alpha="0.8" color="#000000">
       <gearDisplay controller="playerTurn" pages="0"/>
       <relation target="" sidePair="width-width,height-height"/>
     </image>
-    <image id="n95_vsy2" name="mask2" src="fdnltnovg7" fileName="Pictures/common/bgMaskTurnOut.png" xy="960,420" pivot="0.5,1" anchor="true">
+    <image id="n95_vsy2" name="mask2" src="fdnltnovg7" fileName="Pictures/1_common/bgMaskTurnOut.png" xy="960,420" pivot="0.5,1" anchor="true">
       <gearDisplay controller="playerTurn" pages="0"/>
       <relation target="" sidePair="center-center,bottom-bottom"/>
     </image>

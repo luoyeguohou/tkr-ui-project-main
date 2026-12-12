@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<component size="1920,1080">
+<component size="1920,1080" opaque="false">
   <displayList>
     <loader id="n14_o5tm" name="bg" xy="0,0" size="1920,1080" url="ui://6rc7w3nosqwi14bg9xi" align="center" vAlign="middle" fill="scaleNoBorder" color="#c6c6c6">
       <relation target="" sidePair="width-width,height-height"/>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="56,56" mask="n1_mptp" opaque="false">
+  <displayList>
+    <loader id="n0_mptp" name="portrait" xy="-23,0" size="102,108" align="center" vAlign="top" fill="scale" touchable="false"/>
+    <graph id="n1_mptp" name="portraitMask" xy="0,0" size="56,56" type="ellipse" lineSize="0" fillColor="#ffffffff" touchable="false"/>
+  </displayList>
+</component>

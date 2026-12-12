@@ -1,0 +1,211 @@
+{
+  "canvas": [
+    1976,
+    1139
+  ],
+  "origin": "top-left",
+  "unit": "px",
+  "windowBounds": [
+    245,
+    114,
+    1524,
+    883
+  ],
+  "comboGlobalBounds": [
+    1470,
+    134,
+    260,
+    58
+  ],
+  "comboWindowLocalBounds": [
+    1225,
+    20,
+    260,
+    58
+  ],
+  "dropdownGlobalBounds": [
+    1470,
+    198,
+    260,
+    216
+  ],
+  "dropdownGap": 6,
+  "popupPadding": 8,
+  "itemSize": [
+    244,
+    50
+  ],
+  "assets": [
+    {
+      "file": "assets/arrow-down.png",
+      "width": 18,
+      "height": 12
+    },
+    {
+      "file": "assets/arrow-up.png",
+      "width": 18,
+      "height": 12
+    },
+    {
+      "file": "assets/combo-disabled.png",
+      "width": 260,
+      "height": 58
+    },
+    {
+      "file": "assets/combo-hover.png",
+      "width": 260,
+      "height": 58
+    },
+    {
+      "file": "assets/combo-normal.png",
+      "width": 260,
+      "height": 58
+    },
+    {
+      "file": "assets/combo-open.png",
+      "width": 260,
+      "height": 58
+    },
+    {
+      "file": "assets/dropdown-panel.png",
+      "width": 260,
+      "height": 216
+    },
+    {
+      "file": "assets/option-divider.png",
+      "width": 244,
+      "height": 1
+    },
+    {
+      "file": "assets/option-hover.png",
+      "width": 244,
+      "height": 50
+    },
+    {
+      "file": "assets/option-selected.png",
+      "width": 244,
+      "height": 50
+    },
+    {
+      "file": "assets/selected-check.png",
+      "width": 18,
+      "height": 16
+    }
+  ],
+  "instances": [
+    {
+      "component": "cmbSort.background",
+      "file": "assets/combo-normal.png",
+      "rect": [
+        1470,
+        134,
+        260,
+        58
+      ]
+    },
+    {
+      "component": "cmbSort.arrow",
+      "file": "assets/arrow-down.png",
+      "rect": [
+        1694,
+        157,
+        18,
+        12
+      ]
+    },
+    {
+      "component": "dropdown.background",
+      "file": "assets/dropdown-panel.png",
+      "rect": [
+        1470,
+        198,
+        260,
+        216
+      ]
+    },
+    {
+      "component": "dropdown.selectedBackground",
+      "file": "assets/option-selected.png",
+      "rect": [
+        1478,
+        206,
+        244,
+        50
+      ]
+    },
+    {
+      "component": "dropdown.selectedCheck",
+      "file": "assets/selected-check.png",
+      "rect": [
+        1696,
+        223,
+        18,
+        16
+      ]
+    }
+  ],
+  "texts": [
+    {
+      "name": "cmbSort.title",
+      "localRect": [
+        18,
+        8,
+        184,
+        42
+      ],
+      "font": "Microsoft YaHei UI",
+      "fontSize": 27,
+      "color": "#F3E4B9",
+      "text": "排序：颜色",
+      "align": "center / middle"
+    },
+    {
+      "name": "dropdown.item.title",
+      "itemLocalRect": [
+        16,
+        7,
+        182,
+        36
+      ],
+      "font": "Microsoft YaHei UI",
+      "fontSize": 26,
+      "normalColor": "#F3E4B9",
+      "selectedColor": "#F2D18B",
+      "hoverColor": "#FFF1C9",
+      "disabledColor": "#7B8178",
+      "align": "left / middle"
+    }
+  ],
+  "items": [
+    {
+      "value": "color",
+      "label": "颜色"
+    },
+    {
+      "value": "suit",
+      "label": "花色"
+    },
+    {
+      "value": "rank",
+      "label": "点数"
+    },
+    {
+      "value": "category",
+      "label": "类别"
+    }
+  ],
+  "nineSlice": {
+    "combo": [
+      12,
+      12,
+      12,
+      12
+    ],
+    "dropdownPanel": [
+      12,
+      12,
+      12,
+      12
+    ]
+  }
+}

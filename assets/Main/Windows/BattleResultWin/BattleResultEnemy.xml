@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="674,93">
+  <displayList>
+    <loader id="n0_brsl" name="icon" xy="10,1" size="99,86" touchable="false" url="ui://6rc7w3nou2qi1uw4wnp" align="center" vAlign="middle" fill="scale" />
+    <text id="n1_brsl" name="txtName" xy="124,15" size="365,56" fontSize="28" color="#f3e8bf" align="left" vAlign="middle" autoSize="shrink" singleLine="true" touchable="false" text="" />
+    <text id="n2_brsl" name="txtXp" xy="495,15" size="158,56" fontSize="29" color="#ffda88" align="right" vAlign="middle" autoSize="shrink" singleLine="true" touchable="false" text="+0 XP" />
+    <image id="n3_brsl" name="divider" xy="118,84" size="542,8" src="u2qi1uw4wnn" fileName="Pictures/2_battleResultWin/enemy-row-divider.png" touchable="false" />
+  </displayList>
+</component>

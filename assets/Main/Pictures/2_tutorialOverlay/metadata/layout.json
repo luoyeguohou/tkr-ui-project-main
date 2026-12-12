@@ -1,0 +1,316 @@
+{
+  "canvas": [
+    1920,
+    1080
+  ],
+  "origin": "top-left",
+  "units": "px",
+  "panelBounds": [
+    309,
+    84,
+    1304,
+    913
+  ],
+  "assets": [
+    {
+      "file": "assets/overlay-mask.png",
+      "x": 0,
+      "y": 0,
+      "width": 16,
+      "height": 16,
+      "note": "Stretch to1920x1080; black60% opacity. Do not apply another60% alpha."
+    },
+    {
+      "file": "assets/window-panel-empty.png",
+      "x": 309,
+      "y": 84,
+      "width": 1304,
+      "height": 913,
+      "note": "Opaque deep teal interior; all child controls are separate.",
+      "nineSliceInsets": [
+        32,
+        32,
+        32,
+        32
+      ]
+    },
+    {
+      "file": "assets/header-book-icon.png",
+      "x": 349,
+      "y": 106,
+      "width": 85,
+      "height": 59,
+      "note": ""
+    },
+    {
+      "file": "assets/header-divider.png",
+      "x": 325,
+      "y": 171,
+      "width": 1270,
+      "height": 7,
+      "note": ""
+    },
+    {
+      "file": "assets/footer-divider.png",
+      "x": 325,
+      "y": 893,
+      "width": 1270,
+      "height": 7,
+      "note": ""
+    },
+    {
+      "file": "assets/subtitle-rule-left.png",
+      "x": 572,
+      "y": 739,
+      "width": 279,
+      "height": 26,
+      "note": ""
+    },
+    {
+      "file": "assets/subtitle-rule-right.png",
+      "x": 1071,
+      "y": 739,
+      "width": 280,
+      "height": 26,
+      "note": ""
+    },
+    {
+      "file": "assets/page-marker.png",
+      "x": 859,
+      "y": 934,
+      "width": 18,
+      "height": 18,
+      "note": ""
+    },
+    {
+      "file": "assets/image-frame.png",
+      "x": 371,
+      "y": 194,
+      "width": 1179,
+      "height": 520,
+      "note": "Transparent interior; place above loader.",
+      "nineSliceInsets": [
+        32,
+        32,
+        32,
+        32
+      ]
+    },
+    {
+      "file": "assets/image-slot-background.png",
+      "x": 371,
+      "y": 194,
+      "width": 1179,
+      "height": 520,
+      "note": "Optional opaque placeholder when no tutorial image is loaded.",
+      "nineSliceInsets": [
+        32,
+        32,
+        32,
+        32
+      ]
+    },
+    {
+      "file": "assets/tutorial-image-example.png",
+      "x": 375,
+      "y": 201,
+      "width": 1168,
+      "height": 509,
+      "note": "Example tutorial content, including game art text; replace per tutorial page."
+    },
+    {
+      "file": "assets/nav-prev-background.png",
+      "x": 362,
+      "y": 913,
+      "width": 223,
+      "height": 60,
+      "note": "No arrows or labels baked in.",
+      "nineSliceInsets": [
+        16,
+        12,
+        16,
+        12
+      ]
+    },
+    {
+      "file": "assets/nav-prev-background-disabled.png",
+      "x": 362,
+      "y": 913,
+      "width": 223,
+      "height": 60,
+      "note": "Use on first/last page as appropriate.",
+      "nineSliceInsets": [
+        16,
+        12,
+        16,
+        12
+      ]
+    },
+    {
+      "file": "assets/nav-next-background.png",
+      "x": 1337,
+      "y": 913,
+      "width": 223,
+      "height": 60,
+      "note": "No arrows or labels baked in.",
+      "nineSliceInsets": [
+        16,
+        12,
+        16,
+        12
+      ]
+    },
+    {
+      "file": "assets/nav-next-background-disabled.png",
+      "x": 1337,
+      "y": 913,
+      "width": 223,
+      "height": 60,
+      "note": "Use on first/last page as appropriate.",
+      "nineSliceInsets": [
+        16,
+        12,
+        16,
+        12
+      ]
+    },
+    {
+      "file": "assets/arrow-left.png",
+      "x": 403,
+      "y": 928,
+      "width": 34,
+      "height": 30,
+      "note": ""
+    },
+    {
+      "file": "assets/arrow-right.png",
+      "x": 1486,
+      "y": 928,
+      "width": 34,
+      "height": 30,
+      "note": ""
+    },
+    {
+      "file": "assets/close-x.png",
+      "x": 1535,
+      "y": 115,
+      "width": 31,
+      "height": 31,
+      "note": ""
+    },
+    {
+      "file": "assets/close-background.png",
+      "x": 1510,
+      "y": 90,
+      "width": 82,
+      "height": 82,
+      "note": "Blank diamond; overlay close-x."
+    }
+  ],
+  "texts": [
+    {
+      "name": "txtTitle",
+      "rect": [
+        454,
+        107,
+        300,
+        57
+      ],
+      "text": "新手教程",
+      "fontSize": 40,
+      "color": "#F3E4B9"
+    },
+    {
+      "name": "txtTutorialTitle",
+      "rect": [
+        873,
+        726,
+        185,
+        55
+      ],
+      "text": "认识手牌",
+      "fontSize": 39,
+      "color": "#F2D18B"
+    },
+    {
+      "name": "txtDescription",
+      "rect": [
+        378,
+        786,
+        1168,
+        92
+      ],
+      "text": "手牌位于界面下方，卡牌上的名称与描述会说明其作用。了解每张卡牌的效果，规划你的行动。",
+      "fontSize": 29,
+      "color": "#F3E4B9",
+      "lineHeight": 43
+    },
+    {
+      "name": "btnPrev.title",
+      "rect": [
+        448,
+        926,
+        104,
+        38
+      ],
+      "text": "上一条",
+      "fontSize": 30,
+      "color": "#F3E4B9"
+    },
+    {
+      "name": "btnNext.title",
+      "rect": [
+        1379,
+        926,
+        104,
+        38
+      ],
+      "text": "下一条",
+      "fontSize": 30,
+      "color": "#F3E4B9"
+    },
+    {
+      "name": "txtPage",
+      "rect": [
+        902,
+        928,
+        118,
+        38
+      ],
+      "text": "02 / 06",
+      "fontSize": 29,
+      "color": "#F3E4B9"
+    }
+  ],
+  "instances": [
+    {
+      "file": "assets/page-marker.png",
+      "rect": [
+        1038,
+        934,
+        18,
+        18
+      ]
+    }
+  ],
+  "layerOrder": [
+    "overlay-mask",
+    "window-panel-empty",
+    "image-slot-background or tutorial-image-example",
+    "image-frame",
+    "header-book-icon",
+    "divider rules",
+    "navigation backgrounds and arrows",
+    "close background and close-x",
+    "FairyGUI texts"
+  ],
+  "controllers": {
+    "pageState": [
+      "first",
+      "middle",
+      "last",
+      "single"
+    ]
+  },
+  "note": "Allx/y are screen-global coordinates. Subtract panel309,84 when nesting inside TutorialWin. Asset dimensions are PNG size; mask is16x16 stretched to1920x1080. Blank UI paint may differ slightly due to generation restoration."
+}

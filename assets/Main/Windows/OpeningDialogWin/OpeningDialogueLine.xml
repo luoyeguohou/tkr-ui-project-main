@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <component size="1095,246" extention="Label">
   <displayList>
-    <image id="n0_opdg" name="speakerPlate" src="lc4f1uw4wmc" fileName="Pictures/2_openingDialogWin/panels/speaker-nameplate-blank.png" xy="-12,0" touchable="false"/>
-    <image id="n1_opdg" name="speakerDivider" src="lc4f1uw4wmd" fileName="Pictures/2_openingDialogWin/panels/speaker-divider.png" xy="256,28" touchable="false"/>
-    <text id="n2_opdg" name="txtSpeaker" xy="30,6" size="192,50" text="神秘精灵" touchable="false" fontSize="36" color="#ebc77e" align="center" vAlign="middle" singleLine="true" autoSize="shrink" bold="true"/>
-    <text id="n3_opdg" name="title" xy="20,69" size="1020,170" text="" touchable="false" fontSize="36" color="#f1d7a4" autoSize="height" leading="15"/>
+    <image id="n0_opdg" name="speakerPlate" src="lc4f1uw4wmc" fileName="Pictures/2_openingDialogWin/panels/speaker-nameplate-blank.png" xy="-12,0"/>
+    <image id="n1_opdg" name="speakerDivider" src="lc4f1uw4wmd" fileName="Pictures/2_openingDialogWin/panels/speaker-divider.png" xy="256,28"/>
+    <text id="n2_opdg" name="txtSpeaker" xy="30,6" size="192,50" fontSize="36" color="#ebc77e" align="center" vAlign="middle" autoSize="shrink" bold="true" singleLine="true" text="神秘精灵"/>
+    <text id="n3_opdg" name="title" xy="20,69" size="1020,49" fontSize="36" color="#f1d7a4" leading="15" ubb="true" autoSize="height" text=""/>
   </displayList>
-  <Label/>
 </component>

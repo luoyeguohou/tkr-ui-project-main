@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="580,206" designImage="ui://6rc7w3nohke214bg9ww" designImageOffsetY="-878" designImageAlpha="0">
+  <controller name="state" pages="0,idle,1,chosen,2,dead" selected="0"/>
+  <controller name="hasVirtual" pages="0,,1," selected="0"/>
+  <controller name="revealSkills" pages="0,,1," selected="0"/>
+  <controller name="actingState" pages="0,none,1,skipped,2,acting,3,finished" selected="0"/>
+  <displayList>
+    <component id="n52_fdnl" name="headRole" src="fdnltnovh1" fileName="Components/HeadRole.xml" xy="86,163">
+      <relation target="" sidePair="middle-middle,left-left"/>
+    </component>
+    <list id="n28_ku8v" name="lstEquip" xy="250,55" size="272,118" layout="flow_hz" lineGap="2" colGap="-16" defaultItem="ui://6rc7w3nopcqv7" renderOrder="arch" autoClearItems="true">
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <loader id="n61_hke2" name="portrait" xy="120,202" pivot="0.5,1" anchor="true" size="200,200" aspect="true" url="ui://6rc7w3nofdnltnovh2" vAlign="middle" fill="scale" clearOnPublish="true"/>
+    <text id="n62_hke2" name="lv" xy="208,164" pivot="0.5,0.5" anchor="true" size="45,29" font="Sthginkra" fontSize="20" color="#ffffff" vars="true" text="LV.{lv=0}"/>
+    <component id="n54_h2rn" name="sel" src="h2rntnovi1" fileName="Components/AniSel.xml" xy="100,123" pivot="0.5,0.5" anchor="true">
+      <gearDisplay controller="state" pages="1"/>
+    </component>
+    <list id="n35_fl7z" name="lstToken" xy="246,1" size="284,45" scale="1.1,1.1" touchable="false" layout="row" overflow="scroll" lineGap="3" defaultItem="ui://6rc7w3nofl7z3a" autoItemSize="false" autoClearItems="true">
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <component id="n51_fdnl" name="lstHP" src="pcqv6" fileName="Windows/CombatWin/HP.xml" xy="38,157" restrictSize="33,270,32,32">
+      <ProgressBar max="100"/>
+    </component>
+    <graph id="n43_aiaf" name="btnCheckInfo" xy="104,102" pivot="0.5,0.5" anchor="true" size="151,151" type="rect" lineColor="#00000000" fillColor="#00ffffff"/>
+    <component id="n66_w7of" name="btnInfo" src="vsy2tnovjg" fileName="Components/Buttons/BtnInfo.xml" xy="187,-5" visible="false"/>
+    <text id="n32_jlk1" name="txtSkill" xy="-282,116" size="246,78" alpha="0" fontSize="36" color="#efdfbb" align="center" vAlign="middle" vars="true" autoSize="shrink" strokeColor="#151922" text="发动技能{name=观星}"/>
+    <list id="n67_ghoj" name="lstSkill" xy="570,11" size="578,156" layout="flow_hz" overflow="scroll" scroll="horizontal" lineGap="-17" colGap="-9" defaultItem="ui://6rc7w3now7of14bg9x2">
+      <gearDisplay controller="revealSkills" pages="1"/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <component id="n68_ghoj" name="btnVoid" src="fdnltnovh6" fileName="Components/Buttons/BtnCommon2.xml" xy="252,166" scale="0.5,0.5">
+      <Button title="虚空区"/>
+    </component>
+    <loader id="n69_azgf" name="imgActingState" xy="-4,-2" size="61,61" align="center" vAlign="middle" fill="scale">
+      <gearIcon controller="actingState" pages="0,2,3" values="|ui://6rc7w3noazgf1xkf8de|ui://6rc7w3noazgf1xkf8dg" default="ui://6rc7w3noazgf1xkf8df"/>
+    </loader>
+    <component id="n70_azgf" name="btnHand" src="h2rntnovi5" fileName="Components/IconInfo.xml" xy="190,62" controller="type,1"/>
+  </displayList>
+  <transition name="useSkill">
+    <item time="0" type="Alpha" target="n32_jlk1" tween="true" startValue="0" endValue="1" duration="13"/>
+    <item time="0" type="XY" target="n32_jlk1" tween="true" startValue="-254,90.5" endValue="28,90.5" duration="13"/>
+    <item time="21" type="Alpha" target="n32_jlk1" tween="true" startValue="1" endValue="0" duration="8"/>
+    <item time="21" type="XY" target="n32_jlk1" tween="true" startValue="28,90.5" endValue="350,90.5" duration="8"/>
+  </transition>
+  <transition name="loseHP"/>
+</component>

@@ -6,17 +6,17 @@
   <controller name="gameMode" pages="0,single,1,multiplayer" selected="0"/>
   <displayList>
     <image id="n83_hke2" name="n83" src="hke214bg9wd" fileName="Pictures/1_combat/bgCombatFrame.png" xy="0,0"/>
-    <component id="n0_pcqv" name="hand" src="pcqv1" fileName="Windows/CombatWin/MainHand.xml" xy="1,1080" pivot="0,1" anchor="true" size="1920,280">
+    <component id="n0_pcqv" name="hand" src="pcqv1" fileName="Windows/CombatWin/MainHand.xml" xy="-2,1080" pivot="0,1" anchor="true" size="1920,280">
       <relation target="" sidePair="width-width,bottom-bottom"/>
     </component>
-    <list id="n58_mjv1" name="lstAlly" xy="-3,73" size="418,745" scale="0.75,0.75" lineGap="5" defaultItem="ui://6rc7w3nofdnltnovgz" align="center" vAlign="bottom" autoClearItems="true">
+    <list id="n58_mjv1" name="lstAlly" xy="3,112" size="252,633" scale="0.75,0.75" lineGap="5" defaultItem="ui://6rc7w3noghoj1xkf8cj" autoItemSize="false" autoClearItems="true">
       <gearDisplay controller="gameMode" pages="1"/>
       <relation target="" sidePair="left-left,bottom-bottom"/>
       <item/>
       <item/>
       <item/>
     </list>
-    <list id="n77_h2rn" name="lstPlayerInfo" xy="970,83" pivot="0.5,1" anchor="true" size="1920,72" layout="row" margin="5,0,0,0" colGap="19" defaultItem="ui://6rc7w3noh2rntnovi5" vAlign="middle">
+    <list id="n77_h2rn" name="lstPlayerInfo" xy="969,83" pivot="0.5,1" anchor="true" size="1920,72" layout="row" margin="5,0,0,0" colGap="19" defaultItem="ui://6rc7w3noh2rntnovi5" vAlign="middle">
       <relation target="" sidePair="center-center,bottom-bottom"/>
       <item title="attackNum" controllers="type,0"/>
       <item title="rageNum" controllers="type,6"/>
@@ -80,22 +80,7 @@
       <item/>
       <item/>
     </list>
-    <text id="n59_mjv1" name="txtPhase" xy="1110,6" size="216,35" fontSize="23" color="#efdfbb" vars="true" autoSize="shrink" strokeColor="#151922" autoClearText="true" text="攻击次数">
-      <gearDisplay controller="gameMode" pages="1"/>
-    </text>
-    <text id="n60_mjv1" name="txtWaiting" xy="1344,6" size="218,35" fontSize="23" color="#efdfbb" vars="true" autoSize="shrink" strokeColor="#151922" autoClearText="true" text="攻击次数">
-      <gearDisplay controller="gameMode" pages="1"/>
-    </text>
-    <text id="n61_mjv1" name="txtActionNotice" xy="1573,1" size="169,36" fontSize="23" color="#efdfbb" vars="true" autoSize="shrink" strokeColor="#151922" autoClearText="true" text="攻击次数">
-      <gearDisplay controller="gameMode" pages="1"/>
-    </text>
-    <list id="n71_mjv1" name="lstActionQueue" xy="1238,616" size="664,115" overflow="scroll" defaultItem="ui://6rc7w3nomjv1tnovfx" autoClearItems="true">
-      <gearDisplay controller="gameMode" pages="1"/>
-      <item/>
-      <item/>
-      <item/>
-    </list>
-    <component id="n76_fdnl" name="player" src="fdnltnovgz" fileName="Windows/CombatWin/Player.xml" xy="23,1055" pivot="0,1" anchor="true"/>
+    <component id="n76_fdnl" name="player" src="fdnltnovgz" fileName="Windows/CombatWin/Player.xml" xy="22,1055" pivot="0,1" anchor="true"/>
     <component id="n78_vsy2" name="turnNum" src="vsy2tnovis" fileName="Windows/CombatWin/turnNum.xml" xy="951,52" pivot="0.5,0.5" anchor="true" touchable="false"/>
     <component id="n84_hke2" name="btnEndTurn" src="hke214bg9wy" fileName="Components/Buttons/BtnEndTurn.xml" xy="1606,827">
       <Button title="结束&#xA;回合"/>
@@ -103,5 +88,6 @@
     <component id="n85_hke2" name="btnDrawPile" src="hke214bg9wz" fileName="Components/Buttons/BtnDrawPile.xml" xy="1763,821"/>
     <component id="n86_hke2" name="btnDiscardPile" src="hke214bg9x0" fileName="Components/Buttons/BtnDiscardPile.xml" xy="1802,747"/>
     <component id="n87_hke2" name="btnAutoPlay" src="hke214bg9x1" fileName="Components/Buttons/BtnAutoPlay.xml" xy="1783,946"/>
+    <component id="n88_sxsp" name="btnExaust" src="sxsp1xkf8dd" fileName="Components/Buttons/BtnExaust.xml" xy="1723,773" size="77,77"/>
   </displayList>
 </component>

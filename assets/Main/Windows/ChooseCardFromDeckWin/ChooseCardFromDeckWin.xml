@@ -8,11 +8,11 @@
     </component>
     <component id="n4_109um" name="n0" src="hqaj14bga0j" fileName="Components/Buttons/BtnHide.xml" xy="0,511">
       <gearDisplay controller="hide" pages="1"/>
-      <Button title="    显示" titleFontSize="30" controller="hide" page="0"/>
+      <Button title="显示" titleFontSize="30" controller="hide" page="0"/>
     </component>
-    <component id="n5_109um" name="n1" src="hqaj14bga0j" fileName="Components/Buttons/BtnHide.xml" xy="0,511">
+    <component id="n5_109um" name="n1" src="hqaj14bga0j" fileName="Components/Buttons/BtnHide.xml" xy="-1,511">
       <gearDisplay controller="hide" pages="0"/>
-      <Button title="    隐藏" titleFontSize="30" controller="hide" page="1"/>
+      <Button title="隐藏" titleFontSize="30" controller="hide" page="1"/>
     </component>
   </displayList>
 </component>

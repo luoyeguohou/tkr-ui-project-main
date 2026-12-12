@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <component size="1095,88" extention="Label">
   <displayList>
-    <text id="n0_opdg" name="title" xy="20,6" size="1020,70" text="" touchable="false" fontSize="36" color="#a89572" autoSize="height" leading="15"/>
+    <text id="n0_opdg" name="title" xy="20,6" size="1020,49" fontSize="36" color="#a89572" leading="15" ubb="true" autoSize="height" text=""/>
   </displayList>
-  <Label/>
 </component>

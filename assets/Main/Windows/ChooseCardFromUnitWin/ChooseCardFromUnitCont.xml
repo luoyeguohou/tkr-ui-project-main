@@ -4,14 +4,14 @@
   <controller name="isPublic" pages="0,,1," selected="0"/>
   <controller name="type" pages="0,upTo,1,fixed" selected="0"/>
   <displayList>
-    <image id="n11_vsy2" name="n11" src="vsy2tnovjh" fileName="bgBox.png" xy="243,82" size="1433,863"/>
-    <list id="n3_jlk1" name="lstItem" xy="1330,235" size="118,254" scale="2,2" selectionMode="multipleSingleClick" overflow="scroll" lineGap="5" defaultItem="ui://6rc7w3nopcqv7" autoItemSize="false" align="center" autoClearItems="true">
+    <image id="n11_vsy2" name="n11" src="vsy2tnovjh" fileName="Pictures/1_common/bgBox.png" xy="243,82" size="1433,863"/>
+    <list id="n3_jlk1" name="lstItem" xy="1298,211" size="118,254" scale="2,2" selectionMode="multipleSingleClick" overflow="scroll" lineGap="5" defaultItem="ui://6rc7w3nopcqv7" autoItemSize="false" align="center" autoClearItems="true">
       <item/>
       <item/>
       <item/>
       <item/>
     </list>
-    <component id="n5_jlk1" name="btnConfirm" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" xy="1446,835" pivot="0.5,0.5" anchor="true" controller="color,2">
+    <component id="n5_jlk1" name="btnConfirm" src="fdnltnovh6" fileName="Components/Buttons/BtnCommon2.xml" xy="1446,835" pivot="0.5,0.5" anchor="true" controller="color,2">
       <gearXY controller="allowGiveUp" pages="0,1" values="1446,835|1436,785"/>
       <Button title="确定"/>
     </component>
@@ -31,7 +31,7 @@
       <item/>
       <item/>
     </list>
-    <component id="n7_ncrd" name="btnGiveUp" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" xy="1316,825">
+    <component id="n7_ncrd" name="btnGiveUp" src="fdnltnovh6" fileName="Components/Buttons/BtnCommon2.xml" xy="1316,825">
       <gearDisplay controller="allowGiveUp" pages="1"/>
       <Button title="放弃"/>
     </component>

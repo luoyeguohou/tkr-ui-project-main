@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<component size="31,44" opaque="true" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver,4,disabled,5,selectedDisabled" selected="0" />
+  <displayList>
+    <loader id="multi001" name="icon" xy="0,0" size="31,44" fill="scaleFree" align="center" vAlign="middle" touchable="false" url="ui://6rc7w3nov3zl1uw4wp2">
+      <relation target="" sidePair="width-width,height-height" />
+    </loader>
+  </displayList>
+  <Button downEffect="scale" downEffectValue="0.96" />
+</component>

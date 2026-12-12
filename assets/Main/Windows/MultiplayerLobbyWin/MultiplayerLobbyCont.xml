@@ -1,15 +1,17 @@
-<?xml version="1.0" encoding="utf-8"?>
-<component size="1920,1080">
-  <controller name="page" pages="0,connect,1,room" selected="0"/>
+<?xml version='1.0' encoding='utf-8'?>
+<component size="1920,1080" opaque="false">
+  <controller name="page" pages="0,connect,1,room" selected="0" />
   <displayList>
-    <image id="n0_incg" name="n0" src="vsy2tnovjh" fileName="bgBox.png" xy="-1,85" size="1905,975"/>
-    <text id="n24_xrqa" name="txtStatus" xy="455,124" size="949,75" fontSize="50" color="#efdfbb" align="center" autoSize="shrink" strokeColor="#151922" text="战斗预览"/>
-    <component id="n30_mjv1" name="connectPage" src="mjv1tnovg2" fileName="Windows/MultiplayerLobbyWin/ConnectPage.xml" xy="212,246">
-      <gearDisplay controller="page" pages="0"/>
+    <component id="n30_mjv1" name="connectPage" xy="0,0" size="1920,1080" src="mjv1tnovg2" fileName="Windows/MultiplayerLobbyWin/ConnectPage.xml">
+      <gearDisplay controller="page" pages="0" />
     </component>
-    <component id="n39_mjv1" name="roomPage" src="j1h0tnovg5" fileName="Windows/MultiplayerLobbyWin/RoomPage.xml" xy="60,233">
-      <gearDisplay controller="page" pages="1"/>
+    <component id="n39_mjv1" name="roomPage" xy="0,0" size="1920,1080" src="j1h0tnovg5" fileName="Windows/MultiplayerLobbyWin/RoomPage.xml">
+      <gearDisplay controller="page" pages="1" />
     </component>
-    <component id="n40_109um" name="btnClose" src="vsy2tnovj2" fileName="BtnClose/BtnClose.xml" xy="1799,112"/>
+    <text id="n24_xrqa" name="txtStatus" xy="350,966" size="709,65" fontSize="24" color="#f3d9a7" align="center" vAlign="middle" autoSize="shrink" text="" />
+    <component id="n40_109um" name="btnClose" xy="152,74" size="90,90" src="multilby001" fileName="Windows/MultiplayerLobbyWin/LobbyBackButton.xml">
+      <gearXY controller="page" pages="1" values="34,11" default="152,74" />
+      <gearSize controller="page" pages="1" values="82,82,1,1" default="90,90,1,1" />
+    </component>
   </displayList>
 </component>

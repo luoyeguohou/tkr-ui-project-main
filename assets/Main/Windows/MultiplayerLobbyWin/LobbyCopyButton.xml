@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<component size="108,48" opaque="true" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver,4,disabled,5,selectedDisabled" selected="0" />
+  <displayList>
+    <loader id="multi001" name="icon" xy="0,0" size="108,48" fill="scaleFree" align="center" vAlign="middle" touchable="false" url="ui://6rc7w3nov3zl1uw4wo7">
+      <relation target="" sidePair="width-width,height-height" />
+    </loader>
+    <text id="multi002" name="title" xy="8,0" size="92,48" fontSize="26" color="#fff1cb" align="center" vAlign="middle" autoSize="shrink" text="" bold="true" touchable="false">
+      <relation target="" sidePair="width-width,height-height" />
+    </text>
+  </displayList>
+  <Button downEffect="scale" downEffectValue="0.96" />
+</component>

@@ -1,31 +1,79 @@
 <?xml version="1.0" encoding="utf-8"?>
-<component size="1819,788">
+<component size="1920,1080" opaque="false">
+  <controller name="scenarioDetails" pages="0,hidden,1,shown" selected="0"/>
   <displayList>
-    <text id="n39_mjv1" name="txtRoomId" xy="152,26" size="949,75" fontSize="50" color="#efdfbb" align="center" autoSize="shrink" strokeColor="#151922" text="战斗预览"/>
-    <component id="n40_mjv1" name="btnCopyRoomId" src="fdnltnovh6" fileName="Components/btnCommon1.xml" xy="1127,3">
-      <Button title="复制房间编号"/>
+    <image id="multi001" name="background" src="v3zl1uw4wpi" fileName="Pictures/2_multi/room/background.png" xy="0,0" size="1920,1080"/>
+    <image id="multi002" name="partyPanel" src="v3zl1uw4wo0" fileName="Pictures/2_multi/room/party-panel.png" xy="32,111" size="1042,799"/>
+    <image id="multi003" name="settingsPanel" src="v3zl1uw4won" fileName="Pictures/2_multi/room/settings-panel.png" xy="1094,111" size="805,799"/>
+    <image id="multi004" name="bottomPanel" src="v3zl1uw4wox" fileName="Pictures/2_multi/room/bottom-action-panel.png" xy="0,924" size="1920,156"/>
+    <image id="multi005" name="partyIcon" src="v3zl1uw4wp0" fileName="Pictures/2_multi/common/party-icon.png" xy="82,129" size="66,50"/>
+    <image id="multi006" name="settingsIcon" src="v3zl1uw4woz" fileName="Pictures/2_multi/common/settings-icon.png" xy="1158,133" size="52,48"/>
+    <image id="multi007" name="partyLine" src="v3zl1uw4wo1" fileName="Pictures/2_multi/room/party-heading-rule.png" xy="490,151" size="454,18"/>
+    <image id="multi008" name="characterLine" src="v3zl1uw4wpd" fileName="Pictures/2_multi/room/character-heading-rule.png" xy="410,730" size="570,18"/>
+    <image id="multi009" name="settingsLine" src="v3zl1uw4woo" fileName="Pictures/2_multi/room/settings-heading-rule.png" xy="1450,151" size="223,18"/>
+    <image id="multi010" name="hostIcon" src="v3zl1uw4wp3" fileName="Pictures/2_multi/common/host-crown.png" xy="1678,133" size="52,42"/>
+    <image id="multi011" name="shelf" src="v3zl1uw4wop" fileName="Pictures/2_multi/room/scenario-shelf-empty.png" xy="1099,199" size="782,283"/>
+    <image id="multi012" name="openBook" src="v3zl1uw4woq" fileName="Pictures/2_multi/room/scenario-open-book-empty.png" xy="1101,492" size="784,348">
+      <gearDisplay controller="scenarioDetails" pages="1"/>
+    </image>
+    <image id="multi013" name="pageLeft" src="v3zl1uw4wo3" fileName="Pictures/2_multi/room/page-rule-left.png" xy="1210,577" size="246,20">
+      <gearDisplay controller="scenarioDetails" pages="1"/>
+    </image>
+    <image id="multi014" name="pageRight" src="v3zl1uw4wo2" fileName="Pictures/2_multi/room/page-rule-right.png" xy="1538,577" size="246,20">
+      <gearDisplay controller="scenarioDetails" pages="1"/>
+    </image>
+    <image id="multi015" name="footerLeft" src="v3zl1uw4wph" fileName="Pictures/2_multi/room/book-footer-rule-left.png" xy="1145,861" size="184,17"/>
+    <image id="multi016" name="footerRight" src="v3zl1uw4wpg" fileName="Pictures/2_multi/room/book-footer-rule-right.png" xy="1670,861" size="166,17"/>
+    <image id="multi017" name="roomCodePanel" src="v3zl1uw4wor" fileName="Pictures/2_multi/room/room-code-panel.png" xy="1407,16" size="495,70"/>
+    <text id="multi023" name="txtTitle" xy="136,14" size="400,64" fontSize="49" color="#f3d9a7" vAlign="middle" autoSize="shrink" text="联机房间"/>
+    <text id="multi024" name="txtCodeLabel" xy="1429,25" size="142,47" fontSize="26" color="#f3d9a7" align="center" vAlign="middle" autoSize="shrink" text="房间代码"/>
+    <text id="n39_mjv1" name="txtRoomId" xy="1571,18" size="196,62" fontSize="21" color="#f3d9a7" align="center" vAlign="middle" autoSize="shrink" text=""/>
+    <component id="n40_mjv1" name="btnCopyRoomId" src="multilby002" fileName="Windows/MultiplayerLobbyWin/LobbyCopyButton.xml" xy="1777,26" size="108,48">
+      <Button title="复制"/>
     </component>
-    <component id="n41_mjv1" name="btnChooseCharacter" src="fdnltnovh6" fileName="Components/btnCommon1.xml" xy="1495,137">
-      <Button title="选择本人角色"/>
+    <text id="multi027" name="txtParty" xy="160,124" size="330,62" fontSize="43" color="#f3d9a7" vAlign="middle" autoSize="shrink" text="冒险队伍"/>
+    <text id="multi028" name="txtMyCharacters" xy="87,709" size="306,52" fontSize="35" color="#f3d9a7" vAlign="middle" autoSize="shrink" text="选择我的角色"/>
+    <text id="multi029" name="txtSettings" xy="1217,124" size="233,62" fontSize="43" color="#f3d9a7" vAlign="middle" autoSize="shrink" text="冒险设置"/>
+    <text id="multi030" name="txtHostOnly" xy="1730,135" size="139,44" fontSize="26" color="#f3d9a7" align="center" vAlign="middle" autoSize="shrink" text="房主设置"/>
+    <text id="n46_mjv1" name="txtScenario" xy="1178,520" size="316,57" fontSize="39" color="#291d12" align="center" vAlign="middle" autoSize="shrink" text="">
+      <gearDisplay controller="scenarioDetails" pages="1"/>
+    </text>
+    <text id="multi032" name="txtScenarioDescription" xy="1188,599" size="281,85" fontSize="25" color="#291d12" align="center" vAlign="middle" autoSize="shrink" text="">
+      <gearDisplay controller="scenarioDetails" pages="1"/>
+    </text>
+    <text id="multi033" name="txtDifficultyLabel" xy="1562,524" size="250,56" fontSize="35" color="#291d12" align="center" vAlign="middle" autoSize="shrink" text="进阶难度">
+      <gearDisplay controller="scenarioDetails" pages="1"/>
+    </text>
+    <text id="multi034" name="txtDifficulty" xy="1614,596" size="126,91" fontSize="66" color="#291d12" align="center" vAlign="middle" autoSize="shrink" bold="true" text="0">
+      <gearDisplay controller="scenarioDetails" pages="1"/>
+    </text>
+    <text id="multi035" name="txtDifficultyHint" xy="1543,690" size="288,49" fontSize="28" color="#291d12" align="center" vAlign="middle" autoSize="shrink" text="">
+      <gearDisplay controller="scenarioDetails" pages="1"/>
+    </text>
+    <text id="multi036" name="txtHostHint" xy="1334,844" size="333,50" fontSize="29" color="#f3d9a7" align="center" vAlign="middle" autoSize="shrink" text="由房主选择，队伍同步"/>
+    <list id="multi037" name="lstScenarios" xy="1168,218" size="652,241" layout="row" overflow="scroll" scroll="horizontal" scrollBar="hidden" colGap="10" autoItemSize="false" align="center" selectionMode="none" defaultItem="ui://6rc7w3nomultilby009"/>
+    <component id="multi041" name="btnDifficultyPrev" src="multilby006" fileName="Windows/MultiplayerLobbyWin/LobbyMinusButton.xml" xy="1560,617" size="39,59">
+      <gearDisplay controller="scenarioDetails" pages="1"/>
     </component>
-    <component id="n42_mjv1" name="btnChooseScenario" src="fdnltnovh6" fileName="Components/btnCommon1.xml" xy="958,667">
-      <Button title="选择剧本"/>
+    <component id="multi042" name="btnDifficultyNext" src="multilby007" fileName="Windows/MultiplayerLobbyWin/LobbyPlusButton.xml" xy="1726,617" size="39,59">
+      <gearDisplay controller="scenarioDetails" pages="1"/>
     </component>
-    <component id="n43_mjv1" name="btnReady" src="fdnltnovh6" fileName="Components/btnCommon1.xml" xy="1534,586">
-      <Button title="准备"/>
-    </component>
-    <component id="n44_mjv1" name="btnStart" src="fdnltnovh6" fileName="Components/btnCommon1.xml" xy="1539,692">
-      <Button title="开始游戏"/>
-    </component>
-    <component id="n45_mjv1" name="btnLeaveRoom" src="fdnltnovh6" fileName="Components/btnCommon1.xml" xy="1473,0">
-      <Button title="离开房间"/>
-    </component>
-    <text id="n46_mjv1" name="txtScenario" xy="0,679" size="949,75" fontSize="50" color="#efdfbb" align="center" autoSize="shrink" strokeColor="#151922" text="战斗预览"/>
-    <list id="n57_mjv1" name="lstSeats" xy="61,145" size="1370,488" overflow="scroll" defaultItem="ui://6rc7w3nomjv1tnovg3">
+    <list id="n57_mjv1" name="lstSeats" xy="61,201" size="996,503" layout="row" colGap="13" defaultItem="ui://6rc7w3nomjv1tnovg3" autoItemSize="false">
       <item/>
       <item/>
       <item/>
       <item/>
     </list>
+    <list id="multi044" name="lstCharacters" xy="87,767" size="935,122" layout="row" overflow="scroll" scroll="horizontal" scrollBar="hidden" colGap="12" autoItemSize="false" align="center" selectionMode="none" defaultItem="ui://6rc7w3nomultilby008"/>
+    <component id="n45_mjv1" name="btnLeaveRoom" src="multilby003" fileName="Windows/MultiplayerLobbyWin/LobbyLeaveButton.xml" xy="70,960" size="260,75">
+      <Button title="离开房间"/>
+    </component>
+    <component id="n43_mjv1" name="btnReady" src="multilby000" fileName="Windows/MultiplayerLobbyWin/LobbyGoldButton.xml" xy="1086,949" size="306,79">
+      <Button title="准备"/>
+    </component>
+    <component id="n44_mjv1" name="btnStart" src="multilby000" fileName="Windows/MultiplayerLobbyWin/LobbyGoldButton.xml" xy="1423,949" size="403,79">
+      <Button title="开始冒险"/>
+    </component>
+    <text id="multi051" name="txtStartHint" xy="1427,1031" size="397,42" fontSize="24" color="#f3d9a7" align="center" vAlign="middle" autoSize="shrink" text=""/>
   </displayList>
 </component>

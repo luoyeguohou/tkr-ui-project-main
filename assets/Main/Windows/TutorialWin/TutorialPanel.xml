@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1304,913">
+  <controller name="pageState" pages="0,first,1,middle,2,last,3,single" selected="0"/>
+  <displayList>
+    <image id="panelBackground" name="panelBackground" src="6ek11xkf8dj" fileName="Pictures/2_tutorialOverlay/assets/window-panel-empty.png" xy="0,0" size="1304,913"/>
+    <image id="bookIcon" name="bookIcon" src="6ek11xkf8dw" fileName="Pictures/2_tutorialOverlay/assets/header-book-icon.png" xy="40,22" size="85,59"/>
+    <image id="headerDivider" name="headerDivider" src="6ek11xkf8dv" fileName="Pictures/2_tutorialOverlay/assets/header-divider.png" xy="16,87" size="1270,7"/>
+    <image id="headerRuleLeft" name="headerRuleLeft" src="6ek11xkf8dv" fileName="Pictures/2_tutorialOverlay/assets/header-divider.png" xy="355,47" size="285,5"/>
+    <image id="headerRuleRight" name="headerRuleRight" src="6ek11xkf8dv" fileName="Pictures/2_tutorialOverlay/assets/header-divider.png" xy="670,47" size="285,5"/>
+    <image id="headerMarker" name="headerMarker" src="6ek11xkf8dn" fileName="Pictures/2_tutorialOverlay/assets/page-marker.png" xy="644,39" size="22,22"/>
+    <image id="imageSlot" name="imageSlot" src="6ek11xkf8dt" fileName="Pictures/2_tutorialOverlay/assets/image-slot-background.png" xy="62,110" size="1179,520"/>
+    <loader id="tutorialImage" name="imgTutorial" xy="66,117" size="1168,509" touchable="false" align="center" vAlign="middle" fill="scale"/>
+    <image id="imageFrame" name="imageFrame" src="6ek11xkf8du" fileName="Pictures/2_tutorialOverlay/assets/image-frame.png" xy="62,110" size="1179,520"/>
+    <image id="subtitleRuleLeft" name="subtitleRuleLeft" src="6ek11xkf8dm" fileName="Pictures/2_tutorialOverlay/assets/subtitle-rule-left.png" xy="263,655" size="279,26"/>
+    <image id="subtitleRuleRight" name="subtitleRuleRight" src="6ek11xkf8dl" fileName="Pictures/2_tutorialOverlay/assets/subtitle-rule-right.png" xy="762,655" size="280,26"/>
+    <image id="footerDivider" name="footerDivider" src="6ek11xkf8dx" fileName="Pictures/2_tutorialOverlay/assets/footer-divider.png" xy="16,809" size="1270,7"/>
+    <image id="pageMarkerLeft" name="pageMarkerLeft" src="6ek11xkf8dn" fileName="Pictures/2_tutorialOverlay/assets/page-marker.png" xy="550,850" size="18,18"/>
+    <image id="pageMarkerRight" name="pageMarkerRight" src="6ek11xkf8dn" fileName="Pictures/2_tutorialOverlay/assets/page-marker.png" xy="729,850" size="18,18"/>
+    <text id="txtTitle" name="txtTitle" xy="145,23" size="300,57" fontSize="40" color="#f3e4b9" vAlign="middle" autoSize="shrink" singleLine="true" text="新手教程"/>
+    <text id="txtTutorialTitle" name="txtTutorialTitle" xy="562,640" size="185,55" fontSize="39" color="#f2d18b" align="center" vAlign="middle" autoSize="shrink" singleLine="true" text="认识手牌"/>
+    <text id="txtDescription" name="txtDescription" xy="69,702" size="1168,92" fontSize="29" color="#f3e4b9" leading="4" autoSize="shrink" text="手牌位于界面下方，卡牌上的名称与描述会说明其作用。了解每张卡牌的效果，&#xA;规划你的行动。"/>
+    <text id="txtPage" name="txtPage" xy="593,844" size="118,38" fontSize="29" color="#f3e4b9" align="center" vAlign="middle" autoSize="shrink" singleLine="true" text="02 / 06"/>
+    <component id="btnPrev" name="btnPrev" src="6ek11xkf8e7" fileName="Windows/TutorialWin/TutorialPrevButton.xml" xy="53,829" touchable="false" grayed="true">
+      <gearLook controller="pageState" pages="0,3" values="1,0,1,0|1,0,1,0" default="1,0,0,1"/>
+      <Button title="上一条"/>
+    </component>
+    <component id="btnNext" name="btnNext" src="6ek11xkf8e8" fileName="Windows/TutorialWin/TutorialNextButton.xml" xy="1028,829">
+      <gearLook controller="pageState" pages="2,3" values="1,0,1,0|1,0,1,0" default="1,0,0,1"/>
+      <Button title="下一条"/>
+    </component>
+    <component id="btnClose" name="btnClose" src="6ek11xkf8e9" fileName="Windows/TutorialWin/TutorialCloseButton.xml" xy="1201,6"/>
+  </displayList>
+</component>

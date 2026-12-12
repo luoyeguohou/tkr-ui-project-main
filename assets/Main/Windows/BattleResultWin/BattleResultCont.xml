@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1920,1080">
+  <displayList>
+    <image id="n0_brsl" name="panel" xy="168,166" size="1584,774" src="u2qi1uw4wnb" fileName="Pictures/2_battleResultWin/window-panel.png" touchable="false" />
+    <image id="n1_brsl" name="decoration" xy="410,51" src="u2qi1uw4wnc" fileName="Pictures/2_battleResultWin/victory-decoration.png" touchable="false" />
+    <text id="n2_brsl" name="txtTitle" xy="565,128" size="790,70" fontSize="60" color="#f3e8bf" align="center" vAlign="middle" autoSize="shrink" singleLine="true" touchable="false" text="战斗胜利" />
+    <image id="n3_brsl" name="enemyPanel" xy="204,256" size="768,510" src="u2qi1uw4wnq" fileName="Pictures/2_battleResultWin/enemies-panel.png" touchable="false" />
+    <image id="n4_brsl" name="xpPanel" xy="984,256" size="732,510" src="u2qi1uw4wnk" fileName="Pictures/2_battleResultWin/experience-panel.png" touchable="false" />
+    <image id="n5_brsl" name="enemyDivider" xy="231,321" size="712,14" src="u2qi1uw4wne" fileName="Pictures/2_battleResultWin/section-divider.png" touchable="false" />
+    <image id="n6_brsl" name="xpDivider" xy="1006,321" size="686,14" src="u2qi1uw4wne" fileName="Pictures/2_battleResultWin/section-divider.png" touchable="false" />
+    <image id="n7_brsl" name="enemyHeadingMark" xy="249,276" size="30,30" src="u2qi1uw4wnd" fileName="Pictures/2_battleResultWin/section-marker.png" touchable="false" />
+    <image id="n8_brsl" name="xpHeadingMark" xy="1032,276" size="30,30" src="u2qi1uw4wnd" fileName="Pictures/2_battleResultWin/section-marker.png" touchable="false" />
+    <text id="n9_brsl" name="txtEnemies" xy="292,266" size="589,50" fontSize="34" color="#f3e8bf" align="left" vAlign="middle" autoSize="shrink" singleLine="true" touchable="false" text="击败的敌人" />
+    <text id="n10_brsl" name="txtXpHeading" xy="1074,266" size="563,50" fontSize="34" color="#f3e8bf" align="left" vAlign="middle" autoSize="shrink" singleLine="true" touchable="false" text="战斗经验" />
+    <list id="n11_brsl" name="lstEnemies" xy="248,346" size="674,387" overflow="scroll" lineGap="4" defaultItem="ui://6rc7w3nobrsl2r70004" autoItemSize="false" selectionMode="none" />
+    <image id="n12_brsl" name="badge" xy="1275,348" size="149,141" src="u2qi1uw4wnh" fileName="Pictures/2_battleResultWin/level-badge.png" touchable="false" />
+    <text id="n13_brsl" name="txtLevel" xy="1289,391" size="120,54" fontSize="34" color="#f3e8bf" align="center" vAlign="middle" autoSize="shrink" singleLine="true" touchable="false" text="Lv. 1" />
+    <text id="n14_brsl" name="txtXpGain" xy="1050,496" size="600,66" fontSize="56" color="#ffda88" align="center" vAlign="middle" autoSize="shrink" singleLine="true" touchable="false" text="+0 XP" />
+    <component id="n15_brsl" name="barXp" xy="1082,583" src="brsl2r70003" fileName="Windows/BattleResultWin/BattleResultXp.xml" />
+    <text id="n16_brsl" name="txtXpProgress" xy="1050,628" size="600,51" fontSize="32" color="#f3e8bf" align="center" vAlign="middle" autoSize="shrink" singleLine="true" touchable="false" text="0 / 100" />
+    <text id="n17_brsl" name="txtLevelGain" xy="1050,683" size="600,48" fontSize="28" color="#b2e98b" align="center" vAlign="middle" autoSize="shrink" singleLine="true" touchable="false" text="" />
+    <component id="n18_brsl" name="btnConfirm" xy="749,817" src="brsl2r70005" fileName="Windows/BattleResultWin/BattleResultConfirm.xml" />
+  </displayList>
+</component>

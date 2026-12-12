@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <component size="1920,1080" designImage="ui://6rc7w3now7of14bg9x3">
   <displayList>
-    <component id="n25_xrqa" name="btnAdjust" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" xy="1762,1024" pivot="0.5,0.5" anchor="true">
+    <component id="n25_xrqa" name="btnAdjust" src="fdnltnovh6" fileName="Components/Buttons/BtnCommon2.xml" xy="1812,898" pivot="0.5,0.5" anchor="true">
       <Button title="整理技能"/>
     </component>
-    <component id="n30_rxdy" name="btnStart" src="rxdy14bg9x6" fileName="Components/BtnBack.xml" xy="44,44"/>
-    <text id="n31_rxdy" name="n31" xy="150,66" size="161,51" fontSize="36" color="#ffffff" autoSize="none" text="查看详情"/>
-    <list id="n37_rxdy" name="lstUnits" xy="57,127" size="311,909" overflow="scroll" defaultItem="ui://6rc7w3norxdy14bg9x7" autoItemSize="false" vAlign="middle">
+    <text id="n31_rxdy" name="n31" xy="154,68" size="161,51" fontSize="36" color="#ffffff" autoSize="none" text="查看详情"/>
+    <list id="n37_rxdy" name="lstUnits" xy="127,130" size="311,909" overflow="scroll" defaultItem="ui://6rc7w3norxdy14bg9x7" autoItemSize="false" vAlign="middle">
       <item/>
       <item/>
       <item/>
@@ -29,5 +28,6 @@
       <item/>
       <item/>
     </list>
+    <component id="n51_q1i7" name="btnStart" src="q1i71uw4wn3" fileName="Windows/CombatReadyWin/Button4.xml" xy="1709,941" size="208,123"/>
   </displayList>
 </component>

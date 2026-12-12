@@ -33,9 +33,10 @@
       <gearDisplay controller="allowGiveUp" pages="1"/>
       <Button title="放弃"/>
     </component>
-    <text id="n10_aiaf" name="txtTitle" xy="281,85" size="486,77" fontSize="48" color="#efdfbb" vars="true" autoSize="shrink" strokeColor="#151922" singleLine="true" autoClearText="true" text="选择最多{curr=0}/{target=3}张牌">
+    <text id="n10_aiaf" name="txtTitle" xy="281,85" size="1210,77" fontSize="48" color="#efdfbb" vars="true" autoSize="shrink" strokeColor="#151922" singleLine="true" autoClearText="true" text="选择最多{curr=0}/{target=3}张牌">
       <gearText controller="type" pages="0" values="选择最多{curr=0}/{target=3}张牌" default="选择{curr=0}/{target=3}张牌"/>
     </text>
     <component id="n12_hqaj" name="btnComfirm" src="hqaj14bga0m" fileName="Components/Buttons/BtnCommon.xml" xy="809,900"/>
+    <component id="n13_dsrt" name="cmbSort" src="dsrtpick01" fileName="Windows/ChooseCardFromDeckWin/DeckSortCombo.xml" xy="1532,94"/>
   </displayList>
 </component>

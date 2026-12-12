@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="422,85" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0" />
+  <displayList>
+    <image id="n0_brsl" name="background" xy="0,0" size="422,85" src="u2qi1uw4wns" fileName="Pictures/2_battleResultWin/confirm-button.png" touchable="false">
+      <gearColor controller="button" pages="1,2,3" values="#ddc19b|#fff1c0|#fff1c0" default="#ffffff" />
+    </image>
+    <text id="n1_brsl" name="title" xy="25,10" size="372,64" fontSize="32" color="#27190f" align="center" vAlign="middle" autoSize="shrink" singleLine="true" touchable="false" text="确定" />
+  </displayList>
+  <Button title="确定" />
+</component>

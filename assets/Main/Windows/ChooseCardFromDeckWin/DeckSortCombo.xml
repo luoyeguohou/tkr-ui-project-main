@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="260,58" extention="ComboBox">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver,4,disabled" selected="0"/>
+  <displayList>
+    <image id="n0_dsrt" name="background0" src="mbne1xkf8cx" fileName="Pictures/1_card_sort/assets/combo-normal.png" xy="0,0" size="260,58" touchable="false"><gearDisplay controller="button" pages="0"/></image>
+    <image id="n1_dsrt" name="background1" src="mbne1xkf8cw" fileName="Pictures/1_card_sort/assets/combo-open.png" xy="0,0" size="260,58" touchable="false"><gearDisplay controller="button" pages="1,3"/></image>
+    <image id="n2_dsrt" name="background2" src="mbne1xkf8cy" fileName="Pictures/1_card_sort/assets/combo-hover.png" xy="0,0" size="260,58" touchable="false"><gearDisplay controller="button" pages="2"/></image>
+    <image id="n3_dsrt" name="background3" src="mbne1xkf8cz" fileName="Pictures/1_card_sort/assets/combo-disabled.png" xy="0,0" size="260,58" touchable="false"><gearDisplay controller="button" pages="4"/></image>
+    <image id="n4_dsrt" name="arrowDown" src="mbne1xkf8d1" fileName="Pictures/1_card_sort/assets/arrow-down.png" xy="224,23" size="18,12" touchable="false"><gearDisplay controller="button" pages="0,2,4"/></image>
+    <image id="n5_dsrt" name="arrowUp" src="mbne1xkf8d0" fileName="Pictures/1_card_sort/assets/arrow-up.png" xy="224,23" size="18,12" touchable="false"><gearDisplay controller="button" pages="1,3"/></image>
+    <text id="n6_dsrt" name="title" xy="18,8" size="192,42" fontSize="27" color="#f3e4b9" vAlign="middle" align="center" autoSize="shrink" singleLine="true" text="排序：颜色"/>
+  </displayList>
+  <ComboBox dropdown="ui://6rc7w3nodsrtpick02"/>
+</component>

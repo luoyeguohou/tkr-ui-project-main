@@ -6,15 +6,7 @@
     <component id="n52_fdnl" name="headRole" src="fdnltnovh1" fileName="Components/HeadRole.xml" xy="79,106">
       <relation target="" sidePair="middle-middle,left-left"/>
     </component>
-    <list id="n22_fl4x" name="lstSkill" xy="35,-335" pivot="0,0.5" anchor="true" size="242,538" restrictSize="56,265,0,0" layout="flow_vt" lineGap="-10" colGap="-15" defaultItem="ui://6rc7w3now7of14bg9x2" vAlign="bottom" renderOrder="descent">
-      <item/>
-      <item/>
-      <item/>
-      <item/>
-      <item/>
-      <item/>
-    </list>
-    <list id="n28_ku8v" name="lstEquip" xy="240,79" size="272,118" layout="flow_hz" lineGap="2" colGap="-16" defaultItem="ui://6rc7w3nopcqv7" renderOrder="arch" autoClearItems="true">
+    <list id="n28_ku8v" name="lstEquip" xy="240,79" size="272,118" touchable="false" layout="flow_hz" lineGap="2" colGap="-16" defaultItem="ui://6rc7w3nopcqv7" renderOrder="arch" autoClearItems="true">
       <item/>
       <item/>
       <item/>
@@ -22,9 +14,6 @@
     <component id="n54_h2rn" name="sel" src="h2rntnovi1" fileName="Components/AniSel.xml" xy="93,69" pivot="0.5,0.5" anchor="true">
       <gearDisplay controller="state" pages="1"/>
       <relation target="" sidePair="middle-middle,left-left"/>
-    </component>
-    <component id="n60_109um" name="btnVoid" src="fdnltnovh6" fileName="Components/Buttons/BtnCommon2.xml" xy="170,159" scale="0.5,0.5">
-      <Button title="虚拟区域"/>
     </component>
     <loader id="n61_hke2" name="portrait" xy="95,148" pivot="0.5,1" anchor="true" size="200,200" aspect="true" url="ui://6rc7w3nofdnltnovh2" vAlign="middle" fill="scale" clearOnPublish="true">
       <relation target="" sidePair="center-center,bottom-bottom"/>
@@ -42,6 +31,17 @@
     <graph id="n43_aiaf" name="btnCheckInfo" xy="95,46" pivot="0.5,0.5" anchor="true" size="151,151" type="rect" lineColor="#00000000" fillColor="#00ffffff"/>
     <component id="n66_w7of" name="btnInfo" src="vsy2tnovjg" fileName="Components/Buttons/BtnInfo.xml" xy="159,19" visible="false"/>
     <text id="n32_jlk1" name="txtSkill" xy="-289,62" size="246,78" alpha="0" fontSize="36" color="#efdfbb" align="center" vAlign="middle" vars="true" autoSize="shrink" strokeColor="#151922" text="发动技能{name=观星}"/>
+    <list id="n67_ghoj" name="lstSkill" xy="8,-293" size="515,240" layout="flow_hz" overflow="scroll" defaultItem="ui://6rc7w3now7of14bg9x2" vAlign="bottom">
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <component id="n69_ghoj" name="btnVoid" src="fdnltnovh6" fileName="Components/Buttons/BtnCommon2.xml" xy="110,154" scale="0.5,0.5">
+      <Button title="虚空区"/>
+    </component>
   </displayList>
   <transition name="useSkill">
     <item time="0" type="Alpha" target="n32_jlk1" tween="true" startValue="0" endValue="1" duration="13"/>

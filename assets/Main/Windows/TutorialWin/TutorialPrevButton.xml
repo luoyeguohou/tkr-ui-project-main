@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="223,60" extention="Button" opaque="true">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver,4,disabled,5,selectedDisabled" selected="0"/>
+  <displayList>
+    <image id="background" name="background" src="6ek11xkf8dp" fileName="Pictures/2_tutorialOverlay/assets/nav-prev-background.png" xy="0,0" size="223,60" touchable="false">
+      <gearDisplay controller="button" pages="0,1,2,3"/>
+      <gearColor controller="button" pages="1,2,3" values="#c4ab80|#ffe6b1|#c4ab80" default="#ffffff"/>
+    </image>
+    <image id="disabledBackground" name="disabledBackground" src="6ek11xkf8dq" fileName="Pictures/2_tutorialOverlay/assets/nav-prev-background-disabled.png" xy="0,0" size="223,60" touchable="false">
+      <gearDisplay controller="button" pages="4,5"/>
+    </image>
+    <image id="arrow" name="arrow" src="6ek11xkf8e1" fileName="Pictures/2_tutorialOverlay/assets/arrow-left.png" xy="41,15" size="34,30" touchable="false">
+      <gearLook controller="button" pages="4,5" values="0.55,0,0,0|0.55,0,0,0" default="1,0,0,0"/>
+    </image>
+    <text id="title" name="title" xy="86,13" size="104,38" fontSize="30" color="#f3e4b9" autoSize="shrink" touchable="false" align="center" vAlign="middle" singleLine="true" text="上一条">
+      <gearColor controller="button" pages="4,5" values="#9a916f|#9a916f" default="#f3e4b9"/>
+    </text>
+  </displayList>
+  <Button title="上一条"/>
+</component>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="260,216">
+  <displayList>
+    <image id="n0_dsrt" name="background" src="mbne1xkf8d2" fileName="Pictures/1_card_sort/assets/dropdown-panel.png" xy="0,0" size="260,216" touchable="false" />
+    <list id="n1_dsrt" name="list" xy="8,8" size="244,200" overflow="scroll" defaultItem="ui://6rc7w3nodsrtpick03"/>
+  </displayList>
+</component>

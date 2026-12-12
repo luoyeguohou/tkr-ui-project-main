@@ -1,16 +1,18 @@
-<?xml version="1.0" encoding="utf-8"?>
-<component size="1301,113">
+<?xml version='1.0' encoding='utf-8'?>
+<component size="235,503" opaque="false">
   <displayList>
-    <image id="n48_mjv1" name="bg" src="vsy2tnovjh" fileName="bgBox.png" xy="0,2" size="1301,107"/>
-    <image id="n49_mjv1" name="seatColor" src="vsy2tnovjh" fileName="bgBox.png" xy="21,1" size="106,107"/>
-    <text id="n50_mjv1" name="txtSeat" xy="150,17" size="248,75" fontSize="50" color="#efdfbb" align="center" autoSize="shrink" strokeColor="#151922" text="战斗预览"/>
-    <loader id="n51_mjv1" name="portrait" xy="422,24" size="100,89"/>
-    <text id="n52_mjv1" name="txtCharacter" xy="533,29" size="248,75" fontSize="50" color="#efdfbb" align="center" autoSize="shrink" strokeColor="#151922" text="战斗预览"/>
-    <text id="n53_mjv1" name="txtHost" xy="785,28" size="113,75" fontSize="50" color="#efdfbb" align="center" autoSize="shrink" strokeColor="#151922" text="战斗预览"/>
-    <text id="n54_mjv1" name="txtSelf" xy="910,32" size="92,67" fontSize="50" color="#efdfbb" align="center" autoSize="shrink" strokeColor="#151922" text="战斗预览"/>
-    <text id="n55_mjv1" name="txtReady" xy="1016,23" size="92,67" fontSize="50" color="#efdfbb" align="center" autoSize="shrink" strokeColor="#151922" text="战斗预览"/>
-    <component id="n56_mjv1" name="btnClaimSeat" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" xy="1124,25" scale="0.7,0.7">
-      <Button title="接管"/>
+    <loader id="n48_mjv1" name="bg" xy="0,0" size="235,503" fill="scale" align="center" vAlign="middle" touchable="false" url="ui://6rc7w3nov3zl1uw4wny" />
+    <image id="n49_mjv1" name="seatColor" xy="30,338" size="24,24" src="v3zl1uw4wnz" fileName="Pictures/2_multi/room/player-icon.png" touchable="false" visible="false" />
+    <loader id="n51_mjv1" name="portrait" xy="62,132" size="111,103" fill="scale" align="center" vAlign="middle" touchable="false" url="ui://6rc7w3nov3zl1uw4wo6" />
+    <loader id="multi004" name="nameplate" xy="17,3" size="201,47" fill="scale" align="center" vAlign="middle" touchable="false" visible="false" url="ui://6rc7w3nov3zl1uw4wo5" />
+    <loader id="multi005" name="statusPlate" xy="21,431" size="193,47" fill="scale" align="center" vAlign="middle" touchable="false" visible="false" url="ui://6rc7w3nov3zl1uw4wow" />
+    <text id="n50_mjv1" name="txtSeat" xy="60,329" size="154,42" fontSize="28" color="#f3d9a7" align="center" vAlign="middle" autoSize="shrink" text="" />
+    <text id="n52_mjv1" name="txtCharacter" xy="12,377" size="211,45" fontSize="30" color="#f3d9a7" align="center" vAlign="middle" autoSize="shrink" text="" />
+    <text id="n53_mjv1" name="txtHost" xy="20,7" size="195,38" fontSize="26" color="#f3d9a7" align="center" vAlign="middle" autoSize="shrink" text="" />
+    <text id="n54_mjv1" name="txtSelf" xy="20,44" size="195,32" fontSize="23" color="#f3d9a7" align="center" vAlign="middle" autoSize="shrink" text="" />
+    <text id="n55_mjv1" name="txtReady" xy="21,431" size="193,47" fontSize="24" color="#f3d9a7" align="center" vAlign="middle" autoSize="shrink" text="" />
+    <component id="n56_mjv1" name="btnClaimSeat" xy="49,433" size="137,43" src="multilby002" fileName="Windows/MultiplayerLobbyWin/LobbyCopyButton.xml" visible="false">
+      <Button title="接管" />
     </component>
   </displayList>
 </component>

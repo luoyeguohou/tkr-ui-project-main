@@ -9,7 +9,7 @@
     <loader id="n1_hqaj" name="n1" xy="24,11" size="50,36" url="ui://6rc7w3nohqaj14bga0k" align="center" vAlign="middle" fill="scale">
       <gearIcon controller="hiden" pages="0,1" values="ui://6rc7w3nohqaj14bga0k|ui://6rc7w3nohqaj14bga0l"/>
     </loader>
-    <text id="n2_hqaj" name="n2" xy="76,10" size="92,39" fontSize="24" color="#f3e4b9" align="center" vAlign="middle" autoSize="none" text="显示">
+    <text id="n2_hqaj" name="title" xy="62,10" size="123,39" fontSize="24" color="#f3e4b9" align="center" vAlign="middle" autoSize="none" text="显示">
       <gearText controller="hiden" pages="0" values="显示" default="隐藏"/>
     </text>
   </displayList>

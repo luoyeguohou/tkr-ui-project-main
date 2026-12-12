@@ -12,7 +12,7 @@
     <loader id="n21_pcqv" name="portrait" xy="153,213" pivot="0.5,0.5" anchor="true" size="251,247" url="ui://6rc7w3nofdnltnovh2" align="center" vAlign="middle" fill="scale">
       <relation target="" sidePair="center-center,bottom-bottom"/>
     </loader>
-    <list id="n35_fl7z" name="lstToken" xy="2,360" size="246,84" scale="1.1,1.1" layout="row" overflow="scroll" scroll="horizontal" lineGap="3" defaultItem="ui://6rc7w3nofl7z3a" autoClearItems="true">
+    <list id="n35_fl7z" name="lstToken" xy="2,365" size="246,84" scale="1.1,1.1" layout="row" overflow="scroll" scroll="horizontal" lineGap="3" defaultItem="ui://6rc7w3nofl7z3a" autoClearItems="true">
       <relation target="n21_pcqv" sidePair="left-left,top-top"/>
       <item/>
       <item/>

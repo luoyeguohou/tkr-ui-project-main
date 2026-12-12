@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="169,109" overflow="hidden" mask="multi002">
+  <displayList>
+    <loader id="multi001" name="portrait" xy="0,0" size="169,169" align="center" fill="scaleMatchWidth" touchable="false">
+      <relation target="" sidePair="width-width" />
+    </loader>
+    <graph id="multi002" name="mask" xy="0,0" size="169,109" type="rect" lineSize="0" corner="4" touchable="false">
+      <relation target="" sidePair="width-width,height-height" />
+    </graph>
+  </displayList>
+</component>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="66,94" opaque="false">
+  <displayList>
+    <image id="n0_mptk" name="frame" src="uisn1uw4wpy" fileName="Pictures/2_multi/base.png" xy="0,0" size="66,74" touchable="false"/>
+    <component id="n1_mptk" name="portraitClip" src="mapptk00002" fileName="Components/MapPartyPortrait.xml" xy="5,5"/>
+    <graph id="n2_mptk" name="seatBorder" xy="17,71" size="32,22" type="rect" lineSize="0" fillColor="#ffffffff" corner="4" touchable="false"/>
+    <graph id="n3_mptk" name="seatBackground" xy="19,73" size="28,18" type="rect" lineSize="0" fillColor="#ff0d1d21" corner="3" touchable="false"/>
+    <text id="n4_mptk" name="txtSeat" xy="17,71" size="32,22" fontSize="14" align="center" vAlign="middle" singleLine="true" bold="true" text="P1" touchable="false"/>
+  </displayList>
+</component>

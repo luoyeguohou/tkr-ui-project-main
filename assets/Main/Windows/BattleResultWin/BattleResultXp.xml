@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="535,39" extention="ProgressBar">
+  <displayList>
+    <image id="n0_brsl" name="track" xy="0,0" src="u2qi1uw4wnu" fileName="Pictures/2_battleResultWin/xp-track.png" touchable="false" />
+    <image id="n1_brsl" name="bar" xy="0,0" src="u2qi1uw4wn9" fileName="Pictures/2_battleResultWin/xp-fill.png" touchable="false" fillMethod="hz" fillOrigin="0" fillAmount="100" />
+    <image id="n2_brsl" name="frame" xy="0,0" src="u2qi1uw4wn8" fileName="Pictures/2_battleResultWin/xp-frame.png" touchable="false" />
+  </displayList>
+  <ProgressBar titleType="valueAndmax" />
+</component>

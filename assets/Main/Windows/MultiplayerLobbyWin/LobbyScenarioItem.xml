@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="106,241" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver,4,disabled,5,selectedDisabled" selected="0"/>
+  <displayList>
+    <loader id="scenicon" name="icon" xy="8,6" size="90,190" align="center" vAlign="bottom" fill="scale" touchable="false" url="ui://6rc7w3nov3zl1uw4woj"/>
+    <text id="scentitle" name="title" xy="0,196" size="106,43" fontSize="22" color="#f3d9a7" align="center" vAlign="middle" autoSize="shrink" touchable="false" text=""/>
+  </displayList>
+  <Button mode="check"/>
+</component>

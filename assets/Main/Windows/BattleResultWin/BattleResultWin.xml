@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1920,1080" opaque="false">
+  <displayList>
+    <loader id="n0_brsl" name="bg" xy="0,0" size="1920,1080" touchable="false" url="ui://6rc7w3nou2qi1uw4wn7" align="center" vAlign="middle" fill="scaleNoBorder">
+      <relation target="" sidePair="width-width,height-height" />
+    </loader>
+    <component id="n1_brsl" name="cont" xy="0,0" src="brsl2r70002" fileName="Windows/BattleResultWin/BattleResultCont.xml">
+      <relation target="" sidePair="center-center,middle-middle" />
+    </component>
+  </displayList>
+</component>

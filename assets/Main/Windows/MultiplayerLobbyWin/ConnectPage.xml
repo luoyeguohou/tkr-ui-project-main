@@ -1,26 +1,34 @@
 <?xml version="1.0" encoding="utf-8"?>
-<component size="997,571">
+<component size="1920,1080" opaque="false">
   <displayList>
-    <image id="n30_mjv1" name="n30" src="vsy2tnovjh" fileName="bgBox.png" xy="0,0" size="658,126"/>
-    <image id="n31_mjv1" name="n31" src="vsy2tnovjh" fileName="bgBox.png" xy="11,139" size="633,105"/>
-    <text id="n28_mjv1" name="inpAddress" xy="15,152" size="643,75" fontSize="50" color="#efdfbb" align="center" autoSize="shrink" strokeColor="#151922" text="战斗预览" input="true"/>
-    <text id="n29_mjv1" name="inpPort" xy="12,13" size="635,94" fontSize="50" color="#efdfbb" align="center" vAlign="middle" autoSize="shrink" strokeColor="#151922" text="战斗预览" input="true"/>
-    <component id="n32_mjv1" name="btnConnect" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" xy="42,269">
-      <Button title="连接服务器"/>
-    </component>
-    <component id="n33_mjv1" name="btnHost" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" xy="315,275">
-      <Button title="本机开服并连接"/>
-    </component>
-    <component id="n34_mjv1" name="btnCreateRoom" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" xy="688,264">
+    <image id="multi001" name="background" src="v3zl1uw4woy" fileName="Pictures/2_multi/entry/background.png" xy="0,0" size="1920,1080"/>
+    <image id="multi002" name="outerFrame" src="v3zl1uw4wpt" fileName="Pictures/2_multi/entry/outer-frame.png" xy="0,0" size="1920,1080"/>
+    <image id="multi003" name="createPanel" src="v3zl1uw4wpe" fileName="Pictures/2_multi/entry/create-panel.png" xy="199,215" size="746,680"/>
+    <image id="multi004" name="joinPanel" src="v3zl1uw4wpf" fileName="Pictures/2_multi/entry/join-panel.png" xy="990,215" size="746,680"/>
+    <image id="multi005" name="createBook" src="v3zl1uw4wp4" fileName="Pictures/2_multi/entry/create-book-illustration.png" xy="298,371" size="572,259"/>
+    <image id="multi006" name="mountains" src="v3zl1uw4wpm" fileName="Pictures/2_multi/entry/join-mountain-watermark.png" xy="1024,570" size="667,146"/>
+    <image id="multi007" name="roomCodeFrame" src="v3zl1uw4wps" fileName="Pictures/2_multi/entry/room-code-input.png" xy="1065,454" size="602,105"/>
+    <image id="multi008" name="headingLeft" src="v3zl1uw4wpc" fileName="Pictures/2_multi/common/heading-rule-left.png" xy="277,292" size="121,21"/>
+    <image id="multi009" name="headingRight" src="v3zl1uw4wp5" fileName="Pictures/2_multi/common/heading-rule-right.png" xy="768,292" size="116,21"/>
+    <image id="multi010" name="joinHeadingLeft" src="v3zl1uw4wpc" fileName="Pictures/2_multi/common/heading-rule-left.png" xy="1065,292" size="121,21"/>
+    <image id="multi011" name="joinHeadingRight" src="v3zl1uw4wp5" fileName="Pictures/2_multi/common/heading-rule-right.png" xy="1556,292" size="116,21"/>
+    <image id="multi012" name="footerLeft" src="v3zl1uw4wp7" fileName="Pictures/2_multi/common/footer-rule-left.png" xy="532,942" size="265,24"/>
+    <image id="multi013" name="footerRight" src="v3zl1uw4wp6" fileName="Pictures/2_multi/common/footer-rule-right.png" xy="1122,942" size="268,24"/>
+    <text id="multi014" name="txtTitle" xy="264,70" size="410,86" fontSize="57" color="#f3d9a7" vAlign="middle" autoSize="shrink" bold="true" text="多人联机"/>
+    <text id="multi015" name="txtCreateTitle" xy="402,256" size="370,89" fontSize="66" color="#f3d9a7" align="center" vAlign="middle" autoSize="shrink" bold="true" text="创建房间"/>
+    <text id="multi016" name="txtJoinTitle" xy="1190,256" size="370,89" fontSize="66" color="#f3d9a7" align="center" vAlign="middle" autoSize="shrink" bold="true" text="加入房间"/>
+    <text id="multi017" name="txtCodeLabel" xy="1155,375" size="420,60" fontSize="40" color="#f3d9a7" align="center" vAlign="middle" autoSize="shrink" text="输入房间代码"/>
+    <text id="n36_mjv1" name="inpRoomId" xy="1100,470" size="533,70" fontSize="40" color="#f3d9a7" align="center" vAlign="middle" autoSize="shrink" singleLine="true" text="" input="true" maxLength="32"/>
+    <text id="multi019" name="txtCreateHint" xy="295,633" size="560,65" fontSize="35" color="#f3d9a7" align="center" vAlign="middle" autoSize="shrink" text="与伙伴一同踏上弑神之路。"/>
+    <text id="multi020" name="txtCapacity" xy="807,927" size="306,54" fontSize="35" color="#f3d9a7" align="center" vAlign="middle" autoSize="shrink" text="最多4人同行"/>
+    <component id="n34_mjv1" name="btnCreateRoom" src="multilby000" fileName="Windows/MultiplayerLobbyWin/LobbyGoldButton.xml" xy="279,727" size="585,106">
       <Button title="创建房间"/>
     </component>
-    <image id="n35_mjv1" name="n36" src="vsy2tnovjh" fileName="bgBox.png" xy="0,370" size="633,105"/>
-    <text id="n36_mjv1" name="inpRoomId" xy="4,383" size="643,75" fontSize="50" color="#efdfbb" align="center" autoSize="shrink" strokeColor="#151922" text="战斗预览" input="true"/>
-    <component id="n37_mjv1" name="btnJoinRoom" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" xy="33,494">
+    <component id="n37_mjv1" name="btnJoinRoom" src="multilby000" fileName="Windows/MultiplayerLobbyWin/LobbyGoldButton.xml" xy="1075,727" size="585,106">
       <Button title="加入房间"/>
     </component>
-    <component id="n38_mjv1" name="btnContinue" src="fdnltnovh6" fileName="BtnCommon/BtnCommon.xml" xy="378,489">
-      <Button title="房主继续多人存档"/>
+    <component id="n38_mjv1" name="btnContinue" src="multilby002" fileName="Windows/MultiplayerLobbyWin/LobbyCopyButton.xml" xy="401,843" size="338,40">
+      <Button title="继续多人存档"/>
     </component>
   </displayList>
 </component>

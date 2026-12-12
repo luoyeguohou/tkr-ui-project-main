@@ -1,0 +1,1406 @@
+{
+  "version": 1,
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "origin": "top-left",
+    "unit": "px"
+  },
+  "assets": [
+    {
+      "file": "entry/background.png",
+      "screen": "entry",
+      "component": "imgBackground",
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "z": 0,
+      "note": "Hidden scenery restored by ImageGen."
+    },
+    {
+      "file": "room/background.png",
+      "screen": "room",
+      "component": "imgBackground",
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "z": 0,
+      "note": "Hidden scenery restored by ImageGen."
+    },
+    {
+      "file": "common/back-button.png",
+      "screen": "entry",
+      "width": 90,
+      "height": 90,
+      "component": "btnBack",
+      "note": "Room placement: x34,y11,w82,h82; scale to match.",
+      "x": 153,
+      "y": 74,
+      "z": 2
+    },
+    {
+      "file": "common/button-gold-wide.png",
+      "screen": "entry",
+      "width": 585,
+      "height": 106,
+      "component": "btnCreate",
+      "note": "Reuse at entry btnJoin: x1075,y727. Text must be added in FairyGUI.",
+      "x": 279,
+      "y": 727,
+      "z": 3,
+      "nineSliceInsets": [
+        55,
+        18,
+        55,
+        18
+      ]
+    },
+    {
+      "file": "common/heading-rule-left.png",
+      "screen": "entry",
+      "width": 121,
+      "height": 21,
+      "component": "heading-rule-left",
+      "note": "",
+      "x": 277,
+      "y": 292,
+      "z": 4
+    },
+    {
+      "file": "common/heading-rule-right.png",
+      "screen": "entry",
+      "width": 116,
+      "height": 21,
+      "component": "heading-rule-right",
+      "note": "",
+      "x": 768,
+      "y": 292,
+      "z": 5
+    },
+    {
+      "file": "common/footer-rule-left.png",
+      "screen": "entry",
+      "width": 265,
+      "height": 24,
+      "component": "footer-rule-left",
+      "note": "",
+      "x": 532,
+      "y": 942,
+      "z": 6
+    },
+    {
+      "file": "common/footer-rule-right.png",
+      "screen": "entry",
+      "width": 268,
+      "height": 24,
+      "component": "footer-rule-right",
+      "note": "",
+      "x": 1122,
+      "y": 942,
+      "z": 7
+    },
+    {
+      "file": "common/host-crown.png",
+      "screen": "room",
+      "width": 52,
+      "height": 42,
+      "component": "host-crown",
+      "note": "",
+      "x": 1678,
+      "y": 133,
+      "z": 8
+    },
+    {
+      "file": "common/party-icon.png",
+      "screen": "room",
+      "width": 66,
+      "height": 50,
+      "component": "party-icon",
+      "note": "",
+      "x": 82,
+      "y": 129,
+      "z": 9
+    },
+    {
+      "file": "common/settings-icon.png",
+      "screen": "room",
+      "width": 52,
+      "height": 48,
+      "component": "settings-icon",
+      "note": "",
+      "x": 1158,
+      "y": 133,
+      "z": 10
+    },
+    {
+      "file": "common/difficulty-prev.png",
+      "screen": "room",
+      "width": 39,
+      "height": 59,
+      "component": "difficulty-prev",
+      "note": "",
+      "x": 1563,
+      "y": 618,
+      "z": 11
+    },
+    {
+      "file": "common/difficulty-next.png",
+      "screen": "room",
+      "width": 39,
+      "height": 59,
+      "component": "difficulty-next",
+      "note": "",
+      "x": 1726,
+      "y": 618,
+      "z": 12
+    },
+    {
+      "file": "common/list-prev.png",
+      "screen": "room",
+      "width": 32,
+      "height": 44,
+      "component": "list-prev",
+      "note": "",
+      "x": 1183,
+      "y": 334,
+      "z": 13
+    },
+    {
+      "file": "common/list-next.png",
+      "screen": "room",
+      "width": 31,
+      "height": 44,
+      "component": "list-next",
+      "note": "",
+      "x": 1767,
+      "y": 334,
+      "z": 14
+    },
+    {
+      "file": "entry/create-panel.png",
+      "screen": "entry",
+      "width": 746,
+      "height": 680,
+      "component": "create-panel",
+      "note": "",
+      "x": 199,
+      "y": 215,
+      "z": 15,
+      "nineSliceInsets": [
+        40,
+        40,
+        40,
+        40
+      ]
+    },
+    {
+      "file": "entry/join-panel.png",
+      "screen": "entry",
+      "width": 746,
+      "height": 680,
+      "component": "join-panel",
+      "note": "",
+      "x": 990,
+      "y": 215,
+      "z": 16,
+      "nineSliceInsets": [
+        40,
+        40,
+        40,
+        40
+      ]
+    },
+    {
+      "file": "entry/room-code-input.png",
+      "screen": "entry",
+      "width": 602,
+      "height": 105,
+      "component": "inputRoomCode",
+      "note": "",
+      "x": 1065,
+      "y": 454,
+      "z": 17,
+      "nineSliceInsets": [
+        30,
+        20,
+        30,
+        20
+      ]
+    },
+    {
+      "file": "entry/create-book-illustration.png",
+      "screen": "entry",
+      "width": 572,
+      "height": 259,
+      "component": "create-book-illustration",
+      "note": "No text. Illustration contains crown and four adventurer symbols.",
+      "x": 298,
+      "y": 371,
+      "z": 18
+    },
+    {
+      "file": "entry/join-mountain-watermark.png",
+      "screen": "entry",
+      "width": 667,
+      "height": 146,
+      "component": "join-mountain-watermark",
+      "note": "Low contrast gold/grey decorative ink pattern.",
+      "x": 1024,
+      "y": 570,
+      "z": 19
+    },
+    {
+      "file": "entry/outer-frame.png",
+      "screen": "entry",
+      "width": 1920,
+      "height": 1080,
+      "component": "outer-frame",
+      "note": "",
+      "x": 0,
+      "y": 0,
+      "z": 20,
+      "nineSliceInsets": [
+        60,
+        60,
+        60,
+        60
+      ]
+    },
+    {
+      "file": "room/party-panel.png",
+      "screen": "room",
+      "width": 1042,
+      "height": 799,
+      "component": "party-panel",
+      "note": "",
+      "x": 32,
+      "y": 111,
+      "z": 21,
+      "nineSliceInsets": [
+        35,
+        35,
+        35,
+        35
+      ]
+    },
+    {
+      "file": "room/settings-panel.png",
+      "screen": "room",
+      "width": 805,
+      "height": 799,
+      "component": "settings-panel",
+      "note": "",
+      "x": 1094,
+      "y": 111,
+      "z": 22,
+      "nineSliceInsets": [
+        35,
+        35,
+        35,
+        35
+      ]
+    },
+    {
+      "file": "room/player-slot-normal.png",
+      "screen": "room",
+      "width": 232,
+      "height": 499,
+      "component": "player-slot-normal",
+      "note": "Reusable normal player slot background.",
+      "x": 341,
+      "y": 204,
+      "z": 23,
+      "nineSliceInsets": [
+        22,
+        22,
+        22,
+        22
+      ]
+    },
+    {
+      "file": "room/player-slot-empty.png",
+      "screen": "room",
+      "width": 226,
+      "height": 499,
+      "component": "player-slot-empty",
+      "note": "",
+      "x": 827,
+      "y": 204,
+      "z": 24,
+      "nineSliceInsets": [
+        22,
+        22,
+        22,
+        22
+      ]
+    },
+    {
+      "file": "room/player-slot-selected.png",
+      "screen": "room",
+      "width": 272,
+      "height": 503,
+      "component": "player-slot-selected",
+      "note": "Selected gold border. Host nameplate is a separate overlay.",
+      "x": 62,
+      "y": 201,
+      "z": 25,
+      "nineSliceInsets": [
+        24,
+        24,
+        24,
+        24
+      ]
+    },
+    {
+      "file": "room/status-selected.png",
+      "screen": "room",
+      "width": 193,
+      "height": 47,
+      "component": "status-selected",
+      "note": "",
+      "x": 100,
+      "y": 635,
+      "z": 26,
+      "nineSliceInsets": [
+        12,
+        9,
+        12,
+        9
+      ]
+    },
+    {
+      "file": "room/status-ready.png",
+      "screen": "room",
+      "width": 194,
+      "height": 47,
+      "component": "status-ready",
+      "note": "",
+      "x": 367,
+      "y": 635,
+      "z": 27,
+      "nineSliceInsets": [
+        12,
+        9,
+        12,
+        9
+      ]
+    },
+    {
+      "file": "room/status-unready.png",
+      "screen": "room",
+      "width": 192,
+      "height": 47,
+      "component": "status-unready",
+      "note": "",
+      "x": 610,
+      "y": 635,
+      "z": 28,
+      "nineSliceInsets": [
+        12,
+        9,
+        12,
+        9
+      ]
+    },
+    {
+      "file": "room/host-nameplate.png",
+      "screen": "room",
+      "width": 201,
+      "height": 47,
+      "component": "host-nameplate",
+      "note": "",
+      "x": 98,
+      "y": 201,
+      "z": 29,
+      "nineSliceInsets": [
+        12,
+        9,
+        12,
+        9
+      ]
+    },
+    {
+      "file": "room/empty-player-icon.png",
+      "screen": "room",
+      "width": 111,
+      "height": 103,
+      "component": "empty-player-icon",
+      "note": "",
+      "x": 886,
+      "y": 334,
+      "z": 30
+    },
+    {
+      "file": "room/player-icon.png",
+      "screen": "room",
+      "width": 25,
+      "height": 26,
+      "component": "player-icon",
+      "note": "",
+      "x": 150,
+      "y": 546,
+      "z": 31
+    },
+    {
+      "file": "room/role-alchemist.png",
+      "screen": "room",
+      "width": 39,
+      "height": 42,
+      "component": "role-alchemist",
+      "note": "",
+      "x": 125,
+      "y": 585,
+      "z": 32
+    },
+    {
+      "file": "room/role-knight.png",
+      "screen": "room",
+      "width": 36,
+      "height": 41,
+      "component": "role-knight",
+      "note": "",
+      "x": 408,
+      "y": 585,
+      "z": 33
+    },
+    {
+      "file": "room/role-barbarian.png",
+      "screen": "room",
+      "width": 41,
+      "height": 40,
+      "component": "role-barbarian",
+      "note": "",
+      "x": 643,
+      "y": 585,
+      "z": 34
+    },
+    {
+      "file": "room/portrait-alchemist.png",
+      "screen": "room",
+      "width": 251,
+      "height": 292,
+      "component": "portrait-alchemist",
+      "note": "Example character art copied from reference; includes portrait backdrop, not character transparency.",
+      "x": 70,
+      "y": 248,
+      "z": 35
+    },
+    {
+      "file": "room/portrait-knight.png",
+      "screen": "room",
+      "width": 214,
+      "height": 325,
+      "component": "portrait-knight",
+      "note": "Example character art copied from reference; includes portrait backdrop, not character transparency.",
+      "x": 350,
+      "y": 215,
+      "z": 36
+    },
+    {
+      "file": "room/portrait-barbarian.png",
+      "screen": "room",
+      "width": 212,
+      "height": 325,
+      "component": "portrait-barbarian",
+      "note": "Example character art copied from reference; includes portrait backdrop, not character transparency.",
+      "x": 593,
+      "y": 215,
+      "z": 37
+    },
+    {
+      "file": "room/character-thumb-alchemist.png",
+      "screen": "room",
+      "width": 183,
+      "height": 119,
+      "component": "character-thumb-alchemist",
+      "note": "Example character art copied from reference; includes portrait backdrop, not character transparency.",
+      "x": 276,
+      "y": 769,
+      "z": 38
+    },
+    {
+      "file": "room/character-thumb-barbarian.png",
+      "screen": "room",
+      "width": 176,
+      "height": 119,
+      "component": "character-thumb-barbarian",
+      "note": "Example character art copied from reference; includes portrait backdrop, not character transparency.",
+      "x": 472,
+      "y": 769,
+      "z": 39
+    },
+    {
+      "file": "room/character-thumb-knight.png",
+      "screen": "room",
+      "width": 177,
+      "height": 119,
+      "component": "character-thumb-knight",
+      "note": "Example character art copied from reference; includes portrait backdrop, not character transparency.",
+      "x": 663,
+      "y": 769,
+      "z": 40
+    },
+    {
+      "file": "room/character-thumb-selected-empty.png",
+      "screen": "room",
+      "width": 183,
+      "height": 119,
+      "component": "character-thumb-selected-empty",
+      "note": "",
+      "x": 276,
+      "y": 769,
+      "z": 41
+    },
+    {
+      "file": "room/character-thumb-normal-empty.png",
+      "screen": "room",
+      "width": 176,
+      "height": 119,
+      "component": "character-thumb-normal-empty",
+      "note": "",
+      "x": 472,
+      "y": 769,
+      "z": 42
+    },
+    {
+      "file": "room/party-heading-rule.png",
+      "screen": "room",
+      "width": 454,
+      "height": 18,
+      "component": "party-heading-rule",
+      "note": "",
+      "x": 490,
+      "y": 151,
+      "z": 43
+    },
+    {
+      "file": "room/character-heading-rule.png",
+      "screen": "room",
+      "width": 638,
+      "height": 18,
+      "component": "character-heading-rule",
+      "note": "",
+      "x": 373,
+      "y": 730,
+      "z": 44
+    },
+    {
+      "file": "room/settings-heading-rule.png",
+      "screen": "room",
+      "width": 280,
+      "height": 18,
+      "component": "settings-heading-rule",
+      "note": "",
+      "x": 1400,
+      "y": 151,
+      "z": 45
+    },
+    {
+      "file": "room/book-footer-rule-left.png",
+      "screen": "room",
+      "width": 184,
+      "height": 17,
+      "component": "book-footer-rule-left",
+      "note": "",
+      "x": 1145,
+      "y": 861,
+      "z": 46
+    },
+    {
+      "file": "room/book-footer-rule-right.png",
+      "screen": "room",
+      "width": 166,
+      "height": 17,
+      "component": "book-footer-rule-right",
+      "note": "",
+      "x": 1670,
+      "y": 861,
+      "z": 47
+    },
+    {
+      "file": "room/scenario-shelf-empty.png",
+      "screen": "room",
+      "width": 782,
+      "height": 283,
+      "component": "scenario-shelf-empty",
+      "note": "Static shelf and lantern. Horizontal list of separate book spines goes inside.",
+      "x": 1099,
+      "y": 199,
+      "z": 48
+    },
+    {
+      "file": "room/spine-red.png",
+      "screen": "room",
+      "width": 78,
+      "height": 184,
+      "component": "spine-red",
+      "note": "No title text. Populate from scenario data; extra spines are art examples, not shipped scenario promises.",
+      "x": 1245,
+      "y": 272,
+      "z": 49
+    },
+    {
+      "file": "room/spine-blue.png",
+      "screen": "room",
+      "width": 65,
+      "height": 170,
+      "component": "spine-blue",
+      "note": "No title text. Populate from scenario data; extra spines are art examples, not shipped scenario promises.",
+      "x": 1324,
+      "y": 287,
+      "z": 50
+    },
+    {
+      "file": "room/spine-green.png",
+      "screen": "room",
+      "width": 72,
+      "height": 185,
+      "component": "spine-green",
+      "note": "No title text. Populate from scenario data; extra spines are art examples, not shipped scenario promises.",
+      "x": 1392,
+      "y": 272,
+      "z": 51
+    },
+    {
+      "file": "room/spine-selected.png",
+      "screen": "room",
+      "width": 95,
+      "height": 258,
+      "component": "spine-selected",
+      "note": "No title text. Populate from scenario data; extra spines are art examples, not shipped scenario promises.",
+      "x": 1470,
+      "y": 212,
+      "z": 52
+    },
+    {
+      "file": "room/spine-moon.png",
+      "screen": "room",
+      "width": 75,
+      "height": 185,
+      "component": "spine-moon",
+      "note": "No title text. Populate from scenario data; extra spines are art examples, not shipped scenario promises.",
+      "x": 1575,
+      "y": 272,
+      "z": 53
+    },
+    {
+      "file": "room/spine-trident.png",
+      "screen": "room",
+      "width": 76,
+      "height": 170,
+      "component": "spine-trident",
+      "note": "No title text. Populate from scenario data; extra spines are art examples, not shipped scenario promises.",
+      "x": 1650,
+      "y": 287,
+      "z": 54
+    },
+    {
+      "file": "room/scenario-open-book-empty.png",
+      "screen": "room",
+      "width": 784,
+      "height": 348,
+      "component": "scenario-open-book-empty",
+      "note": "Opaque parchment; mountain illustration retained. Text, divider rules and arrows are separate.",
+      "x": 1101,
+      "y": 492,
+      "z": 55
+    },
+    {
+      "file": "room/page-rule-left.png",
+      "screen": "room",
+      "width": 246,
+      "height": 20,
+      "component": "page-rule-left",
+      "note": "",
+      "x": 1210,
+      "y": 577,
+      "z": 56
+    },
+    {
+      "file": "room/page-rule-right.png",
+      "screen": "room",
+      "width": 246,
+      "height": 20,
+      "component": "page-rule-right",
+      "note": "",
+      "x": 1538,
+      "y": 577,
+      "z": 57
+    },
+    {
+      "file": "room/room-code-panel.png",
+      "screen": "room",
+      "width": 495,
+      "height": 70,
+      "component": "room-code-panel",
+      "note": "",
+      "x": 1407,
+      "y": 16,
+      "z": 58,
+      "nineSliceInsets": [
+        15,
+        10,
+        15,
+        10
+      ]
+    },
+    {
+      "file": "room/copy-button.png",
+      "screen": "room",
+      "width": 108,
+      "height": 48,
+      "component": "copy-button",
+      "note": "",
+      "x": 1777,
+      "y": 26,
+      "z": 59,
+      "nineSliceInsets": [
+        10,
+        8,
+        10,
+        8
+      ]
+    },
+    {
+      "file": "room/leave-button.png",
+      "screen": "room",
+      "width": 260,
+      "height": 75,
+      "component": "leave-button",
+      "note": "",
+      "x": 70,
+      "y": 960,
+      "z": 60,
+      "nineSliceInsets": [
+        15,
+        12,
+        15,
+        12
+      ]
+    },
+    {
+      "file": "room/start-button-disabled.png",
+      "screen": "room",
+      "width": 403,
+      "height": 79,
+      "component": "start-button-disabled",
+      "note": "",
+      "x": 1423,
+      "y": 949,
+      "z": 61,
+      "nineSliceInsets": [
+        15,
+        12,
+        15,
+        12
+      ]
+    },
+    {
+      "file": "room/bottom-action-panel.png",
+      "screen": "room",
+      "width": 1920,
+      "height": 156,
+      "component": "bottom-action-panel",
+      "note": "Bottom strip only; no buttons or text baked in.",
+      "x": 0,
+      "y": 924,
+      "z": 62
+    }
+  ],
+  "textComponents": [
+    {
+      "screen": "entry",
+      "name": "txtTitle",
+      "x": 264,
+      "y": 78,
+      "width": 410,
+      "height": 84,
+      "text": "多人联机",
+      "fontSize": 48,
+      "color": "#F3E4B9"
+    },
+    {
+      "screen": "entry",
+      "name": "txtCreateTitle",
+      "x": 438,
+      "y": 263,
+      "width": 310,
+      "height": 78,
+      "text": "创建房间",
+      "fontSize": 58,
+      "color": "#F3E4B9"
+    },
+    {
+      "screen": "entry",
+      "name": "txtCreateHint",
+      "x": 334,
+      "y": 641,
+      "width": 522,
+      "height": 60,
+      "text": "与伙伴一同踏上弑神之路。",
+      "fontSize": 32,
+      "color": "#F3E4B9"
+    },
+    {
+      "screen": "entry",
+      "name": "txtJoinTitle",
+      "x": 1237,
+      "y": 263,
+      "width": 312,
+      "height": 78,
+      "text": "加入房间",
+      "fontSize": 58,
+      "color": "#F3E4B9"
+    },
+    {
+      "screen": "entry",
+      "name": "txtCodeLabel",
+      "x": 1237,
+      "y": 378,
+      "width": 310,
+      "height": 58,
+      "text": "输入房间代码",
+      "fontSize": 34,
+      "color": "#F3E4B9"
+    },
+    {
+      "screen": "entry",
+      "name": "inputRoomCode",
+      "x": 1100,
+      "y": 470,
+      "width": 533,
+      "height": 70,
+      "text": "请输入房间代码",
+      "fontSize": 34,
+      "color": "#F3E4B9"
+    },
+    {
+      "screen": "entry",
+      "name": "btnCreate.title",
+      "x": 330,
+      "y": 742,
+      "width": 481,
+      "height": 68,
+      "text": "创建房间",
+      "fontSize": 46,
+      "color": "#211D18"
+    },
+    {
+      "screen": "entry",
+      "name": "btnJoin.title",
+      "x": 1120,
+      "y": 742,
+      "width": 481,
+      "height": 68,
+      "text": "加入房间",
+      "fontSize": 46,
+      "color": "#211D18"
+    },
+    {
+      "screen": "entry",
+      "name": "txtCapacity",
+      "x": 847,
+      "y": 930,
+      "width": 254,
+      "height": 53,
+      "text": "最多4人同行",
+      "fontSize": 34,
+      "color": "#F3E4B9"
+    },
+    {
+      "screen": "room",
+      "name": "txtTitle",
+      "x": 136,
+      "y": 14,
+      "width": 280,
+      "height": 64,
+      "text": "联机房间",
+      "fontSize": 44,
+      "color": "#F3E4B9"
+    },
+    {
+      "screen": "room",
+      "name": "txtCodeLabel",
+      "x": 1430,
+      "y": 26,
+      "width": 145,
+      "height": 45,
+      "text": "房间代码",
+      "fontSize": 30,
+      "color": "#F3E4B9"
+    },
+    {
+      "screen": "room",
+      "name": "txtRoomCode",
+      "x": 1576,
+      "y": 24,
+      "width": 185,
+      "height": 48,
+      "text": "A7K9Q2",
+      "fontSize": 38,
+      "color": "#F3E4B9"
+    },
+    {
+      "screen": "room",
+      "name": "btnCopyCode.title",
+      "x": 1790,
+      "y": 30,
+      "width": 81,
+      "height": 36,
+      "text": "复制",
+      "fontSize": 30,
+      "color": "#F3E4B9"
+    },
+    {
+      "screen": "room",
+      "name": "txtParty",
+      "x": 164,
+      "y": 127,
+      "width": 330,
+      "height": 61,
+      "text": "冒险队伍（3/4）",
+      "fontSize": 40,
+      "color": "#F3E4B9"
+    },
+    {
+      "screen": "room",
+      "name": "txtMyCharacters",
+      "x": 143,
+      "y": 715,
+      "width": 265,
+      "height": 49,
+      "text": "选择我的角色",
+      "fontSize": 32,
+      "color": "#F3E4B9"
+    },
+    {
+      "screen": "room",
+      "name": "txtSettings",
+      "x": 1217,
+      "y": 127,
+      "width": 256,
+      "height": 57,
+      "text": "冒险设置",
+      "fontSize": 40,
+      "color": "#F3E4B9"
+    },
+    {
+      "screen": "room",
+      "name": "txtHostOnly",
+      "x": 1726,
+      "y": 135,
+      "width": 138,
+      "height": 43,
+      "text": "房主设置",
+      "fontSize": 30,
+      "color": "#F3E4B9"
+    },
+    {
+      "screen": "room",
+      "name": "txtScenario",
+      "x": 1248,
+      "y": 528,
+      "width": 220,
+      "height": 55,
+      "text": "堕落之神",
+      "fontSize": 38,
+      "color": "#211D18"
+    },
+    {
+      "screen": "room",
+      "name": "txtScenarioDescription",
+      "x": 1220,
+      "y": 607,
+      "width": 242,
+      "height": 48,
+      "text": "毒雾笼罩神界山。",
+      "fontSize": 26,
+      "color": "#211D18"
+    },
+    {
+      "screen": "room",
+      "name": "txtDifficultyLabel",
+      "x": 1591,
+      "y": 533,
+      "width": 197,
+      "height": 49,
+      "text": "进阶难度",
+      "fontSize": 32,
+      "color": "#211D18"
+    },
+    {
+      "screen": "room",
+      "name": "txtDifficulty",
+      "x": 1636,
+      "y": 606,
+      "width": 81,
+      "height": 76,
+      "text": "0",
+      "fontSize": 60,
+      "color": "#211D18"
+    },
+    {
+      "screen": "room",
+      "name": "txtDifficultyHint",
+      "x": 1598,
+      "y": 692,
+      "width": 178,
+      "height": 49,
+      "text": "标准挑战",
+      "fontSize": 29,
+      "color": "#211D18"
+    },
+    {
+      "screen": "room",
+      "name": "txtHostHint",
+      "x": 1344,
+      "y": 848,
+      "width": 324,
+      "height": 50,
+      "text": "由房主选择，队伍同步",
+      "fontSize": 30,
+      "color": "#F3E4B9"
+    },
+    {
+      "screen": "room",
+      "name": "btnLeave.title",
+      "x": 105,
+      "y": 976,
+      "width": 190,
+      "height": 47,
+      "text": "离开房间",
+      "fontSize": 34,
+      "color": "#F3E4B9"
+    },
+    {
+      "screen": "room",
+      "name": "btnStart.title",
+      "x": 1478,
+      "y": 966,
+      "width": 300,
+      "height": 49,
+      "text": "开始冒险",
+      "fontSize": 40,
+      "color": "#F3E4B9"
+    },
+    {
+      "screen": "room",
+      "name": "txtStartHint",
+      "x": 1490,
+      "y": 1036,
+      "width": 365,
+      "height": 39,
+      "text": "等待所有队友准备完毕",
+      "fontSize": 28,
+      "color": "#F3E4B9"
+    },
+    {
+      "screen": "room",
+      "name": "lstPlayers[0].txtPlayer",
+      "x": 90,
+      "y": 543,
+      "width": 226,
+      "height": 36,
+      "text": "旅人",
+      "fontSize": 27,
+      "color": "#F3E4B9"
+    },
+    {
+      "screen": "room",
+      "name": "lstPlayers[0].txtRole",
+      "x": 90,
+      "y": 590,
+      "width": 226,
+      "height": 40,
+      "text": "炼金术士",
+      "fontSize": 28,
+      "color": "#F3E4B9"
+    },
+    {
+      "screen": "room",
+      "name": "lstPlayers[0].txtReady",
+      "x": 90,
+      "y": 642,
+      "width": 226,
+      "height": 36,
+      "text": "已选择",
+      "fontSize": 28,
+      "color": "#F3E4B9"
+    },
+    {
+      "screen": "room",
+      "name": "lstPlayers[1].txtPlayer",
+      "x": 370,
+      "y": 543,
+      "width": 189,
+      "height": 36,
+      "text": "守夜人",
+      "fontSize": 27,
+      "color": "#F3E4B9"
+    },
+    {
+      "screen": "room",
+      "name": "lstPlayers[1].txtRole",
+      "x": 370,
+      "y": 590,
+      "width": 189,
+      "height": 40,
+      "text": "骑士",
+      "fontSize": 28,
+      "color": "#F3E4B9"
+    },
+    {
+      "screen": "room",
+      "name": "lstPlayers[1].txtReady",
+      "x": 370,
+      "y": 642,
+      "width": 189,
+      "height": 36,
+      "text": "已准备",
+      "fontSize": 28,
+      "color": "#F3E4B9"
+    },
+    {
+      "screen": "room",
+      "name": "lstPlayers[2].txtPlayer",
+      "x": 613,
+      "y": 543,
+      "width": 187,
+      "height": 36,
+      "text": "赤岩",
+      "fontSize": 27,
+      "color": "#F3E4B9"
+    },
+    {
+      "screen": "room",
+      "name": "lstPlayers[2].txtRole",
+      "x": 613,
+      "y": 590,
+      "width": 187,
+      "height": 40,
+      "text": "狂战士",
+      "fontSize": 28,
+      "color": "#F3E4B9"
+    },
+    {
+      "screen": "room",
+      "name": "lstPlayers[2].txtReady",
+      "x": 613,
+      "y": 642,
+      "width": 187,
+      "height": 36,
+      "text": "未准备",
+      "fontSize": 28,
+      "color": "#F3E4B9"
+    },
+    {
+      "screen": "room",
+      "name": "lstPlayers[0].txtHost",
+      "x": 176,
+      "y": 210,
+      "width": 119,
+      "height": 32,
+      "text": "我（房主）",
+      "fontSize": 25,
+      "color": "#F3E4B9"
+    },
+    {
+      "screen": "room",
+      "name": "lstPlayers[3].txtWaiting",
+      "x": 851,
+      "y": 472,
+      "width": 182,
+      "height": 50,
+      "text": "等待玩家加入",
+      "fontSize": 26,
+      "color": "#F3E4B9"
+    },
+    {
+      "screen": "room",
+      "name": "lstScenarios.selected.txtTitle",
+      "x": 1501,
+      "y": 275,
+      "width": 40,
+      "height": 139,
+      "text": "堕落之神",
+      "fontSize": 30,
+      "color": "#E8C174",
+      "orientation": "vertical-Chinese; rotate whole line90deg for English"
+    }
+  ],
+  "controllers": [
+    {
+      "name": "role",
+      "pages": [
+        "host",
+        "member"
+      ],
+      "note": "Only host edits script/difficulty. Member main action is ready/unready."
+    },
+    {
+      "name": "playerState",
+      "pages": [
+        "empty",
+        "selecting",
+        "ready",
+        "disconnected"
+      ]
+    },
+    {
+      "name": "startState",
+      "pages": [
+        "waiting",
+        "available",
+        "starting"
+      ]
+    },
+    {
+      "name": "joinState",
+      "pages": [
+        "empty",
+        "typing",
+        "joining",
+        "error"
+      ]
+    }
+  ],
+  "listLayouts": [
+    {
+      "name": "lstPlayers",
+      "screen": "room",
+      "maxItems": 4,
+      "slots": [
+        [
+          62,
+          201,
+          272,
+          503
+        ],
+        [
+          341,
+          204,
+          232,
+          499
+        ],
+        [
+          584,
+          204,
+          232,
+          499
+        ],
+        [
+          827,
+          204,
+          226,
+          499
+        ]
+      ]
+    },
+    {
+      "name": "lstMyCharacters",
+      "screen": "room",
+      "rect": [
+        274,
+        767,
+        567,
+        122
+      ],
+      "layout": "horizontal",
+      "scroll": "horizontal",
+      "exampleCount": 3
+    },
+    {
+      "name": "lstScenarios",
+      "screen": "room",
+      "rect": [
+        1234,
+        211,
+        497,
+        256
+      ],
+      "layout": "horizontal",
+      "scroll": "horizontal",
+      "selectedExampleIndex": 3,
+      "note": "Align book bottoms. Enlarge selected item without changing the list height."
+    }
+  ],
+  "instances": [
+    {
+      "screen": "entry",
+      "name": "btnJoin",
+      "file": "common/button-gold-wide.png",
+      "x": 1075,
+      "y": 727,
+      "width": 585,
+      "height": 106,
+      "z": 20
+    },
+    {
+      "screen": "room",
+      "name": "btnBack",
+      "file": "common/back-button.png",
+      "x": 34,
+      "y": 11,
+      "width": 82,
+      "height": 82,
+      "z": 20
+    },
+    {
+      "screen": "room",
+      "name": "lstPlayers[2].background",
+      "file": "room/player-slot-normal.png",
+      "x": 584,
+      "y": 204,
+      "width": 232,
+      "height": 499,
+      "z": 5
+    },
+    {
+      "screen": "room",
+      "name": "lstPlayers[1].playerIcon",
+      "file": "room/player-icon.png",
+      "x": 404,
+      "y": 546,
+      "width": 25,
+      "height": 26,
+      "z": 20
+    },
+    {
+      "screen": "room",
+      "name": "lstPlayers[2].playerIcon",
+      "file": "room/player-icon.png",
+      "x": 659,
+      "y": 546,
+      "width": 25,
+      "height": 26,
+      "z": 20
+    },
+    {
+      "screen": "room",
+      "name": "imgCharacterHeadingIcon",
+      "file": "common/party-icon.png",
+      "x": 86,
+      "y": 721,
+      "width": 45,
+      "height": 37,
+      "z": 20
+    }
+  ],
+  "buildOrder": [
+    "background",
+    "outer frame / main panels",
+    "shelf / book / slot backgrounds / bottom action strip",
+    "portraits / book spines / icons",
+    "controls / status backgrounds",
+    "FairyGUI texts"
+  ],
+  "notes": [
+    "Reference coordinates use top-left origin,1920x1080 pixels.",
+    "Assets are images only; text is specified separately.",
+    "Backgrounds and blank panels are restored by ImageGen and may differ in small paint details.",
+    "PNG positions correspond to the intended parent screen, not to cropped parent panel coordinates. Subtract parent x/y when nesting in FairyGUI.",
+    "States/role/page switch descriptions are in FairyGUI-states.txt."
+  ]
+}

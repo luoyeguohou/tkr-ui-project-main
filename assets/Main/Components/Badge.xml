@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="44,28">
+  <controller name="player" pages="0,,1,,2,,3," selected="3"/>
+  <displayList>
+    <loader id="n25_mbne" name="n25" xy="0,0" size="44,28" url="ui://6rc7w3nombne1xkf8da">
+      <gearIcon controller="player" pages="1,2,3" values="ui://6rc7w3nombne1xkf8d8|ui://6rc7w3nombne1xkf8d9|ui://6rc7w3nombne1xkf8da" default="ui://6rc7w3nombne1xkf8d7"/>
+    </loader>
+  </displayList>
+</component>

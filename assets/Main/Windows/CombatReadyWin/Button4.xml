@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="698,412" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <displayList>
+    <image id="n0_q1i7" name="n0" src="q1i71uw4wn2" fileName="Windows/CombatReadyWin/exec-702221c7-6986-4c51-b40b-3de5cbac851d.png" xy="0,1" size="698,411">
+      <relation target="" sidePair="width-width,height-height"/>
+    </image>
+  </displayList>
+  <Button/>
+</component>

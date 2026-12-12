@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<component size="183,119" opaque="true" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver,4,disabled,5,selectedDisabled" selected="0" />
+  <displayList>
+    <image id="multi004" name="normalFrame" xy="0,0" size="183,119" src="v3zl1uw4wo9" fileName="Pictures/2_multi/room/character-thumb-normal-empty.png" touchable="false">
+      <gearDisplay controller="button" pages="0,2,4" />
+      <relation target="" sidePair="width-width,height-height" />
+    </image>
+    <image id="multi002" name="selectedFrame" xy="0,0" size="183,119" src="v3zl1uw4wo8" fileName="Pictures/2_multi/room/character-thumb-selected-empty.png" touchable="false">
+      <gearDisplay controller="button" pages="1,3,5" />
+      <relation target="" sidePair="width-width,height-height" />
+    </image>
+    <component id="multi001" name="icon" xy="7,5" src="ghoj1xkf8ck" fileName="Windows/MultiplayerLobbyWin/LobbyThumbPortrait.xml" touchable="false">
+      <relation target="" sidePair="width-width,height-height" />
+    </component>
+    <text id="multi003" name="title" xy="8,86" size="167,30" fontSize="20" color="#f3d9a7" align="center" vAlign="middle" autoSize="shrink" text="" bold="true" touchable="false">
+      <relation target="" sidePair="width-width" />
+    </text>
+  </displayList>
+  <Button downEffect="scale" downEffectValue="0.96" mode="check" />
+</component>
